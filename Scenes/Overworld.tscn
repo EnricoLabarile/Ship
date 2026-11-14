@@ -1,13 +1,28 @@
 [gd_scene format=3 uid="uid://cro5eyonlede1"]
 
+[ext_resource type="Shader" uid="uid://byqjledhiu4l7" path="res://PostProcess/Outline/Outline.gdshader" id="1_7xrvl"]
 [ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_te3kf"]
 [ext_resource type="PackedScene" uid="uid://cpiawhyw0tp4j" path="res://PostProcess/Dither/Dither.tscn" id="2_ctcok"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
+render_priority = 1
+shader = ExtResource("1_7xrvl")
+shader_parameter/outline_color = Color(0.106, 0.102, 0.09, 1)
+shader_parameter/outline_width = 2.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_flrxc"]
 
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1099426159]
 transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.8109677, 0, 8.839953, 9.601522)
 fov = 30.0
+
+[node name="Outline" type="MeshInstance3D" parent="Camera3D" unique_id=1981330985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+material_override = SubResource("ShaderMaterial_r8b4n")
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_flrxc")
 
 [node name="sm_boat_main_01_a" parent="." unique_id=1779922538 instance=ExtResource("1_te3kf")]
 transform = Transform3D(0.7681247, 0.021179348, -0.63995, -0.01887229, 0.99976754, 0.010435246, 0.6400223, 0.004061818, 0.76834565, 0.18922031, 0, -0.5752301)
