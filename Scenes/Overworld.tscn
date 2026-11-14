@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cro5eyonlede1"]
 
 [ext_resource type="Shader" uid="uid://byqjledhiu4l7" path="res://PostProcess/Outline/Outline.gdshader" id="1_7xrvl"]
-[ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_te3kf"]
 [ext_resource type="PackedScene" uid="uid://cpiawhyw0tp4j" path="res://PostProcess/Dither/Dither.tscn" id="2_ctcok"]
+[ext_resource type="PackedScene" uid="uid://d227ctkvq5cqp" path="res://Player/boat.tscn" id="3_7xrvl"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
 render_priority = 1
@@ -15,7 +15,7 @@ shader_parameter/outline_width = 5.0
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1099426159]
-transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.8109677, 0, 8.839953, 9.601522)
+transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.8109677, 0, 17.234371, 21.236635)
 fov = 30.0
 
 [node name="Outline" type="MeshInstance3D" parent="Camera3D" unique_id=1981330985]
@@ -25,10 +25,9 @@ cast_shadow = 0
 extra_cull_margin = 16384.0
 mesh = SubResource("QuadMesh_flrxc")
 
-[node name="sm_boat_main_01_a" parent="." unique_id=1779922538 instance=ExtResource("1_te3kf")]
-transform = Transform3D(0.7681247, 0.021179348, -0.63995, -0.01887229, 0.99976754, 0.010435246, 0.6400223, 0.004061818, 0.76834565, 0.18922031, 0, -0.5752301)
-
 [node name="Dither" parent="." unique_id=1320970104 instance=ExtResource("2_ctcok")]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Dither" unique_id=716228633]
 transform = Transform3D(-0.8997039, -0.102697566, -0.42424756, -0.3901575, -0.24661474, 0.88710666, -0.1957294, 0.96365666, 0.18181202, 5.4796104, 0, 0)
+
+[node name="boat" parent="." unique_id=973731671 instance=ExtResource("3_7xrvl")]

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d227ctkvq5cqp"]
+
+[ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_0x57a"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
+radius = 1.6713867
+height = 5.6220016
+
+[node name="boat" type="CharacterBody3D" unique_id=973731671]
+motion_mode = 1
+
+[node name="model" parent="." unique_id=1722030060 instance=ExtResource("1_0x57a")]
+
+[node name="Collision" type="CollisionShape3D" parent="." unique_id=1437385651]
+transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 0, 1, -4.371139e-08, 7.2402657e-09, 0.8982123, 0.4647264)
+shape = SubResource("CapsuleShape3D_flrxc")
