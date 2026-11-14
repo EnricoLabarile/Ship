@@ -7,8 +7,8 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
 render_priority = 1
 shader = ExtResource("1_7xrvl")
-shader_parameter/outline_color = Color(0.106, 0.102, 0.09, 1)
-shader_parameter/outline_width = 2.0
+shader_parameter/outline_color = Color(0.065745465, 0.06574573, 0.05376482, 1)
+shader_parameter/outline_width = 5.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_flrxc"]
 
@@ -19,8 +19,9 @@ transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.810
 fov = 30.0
 
 [node name="Outline" type="MeshInstance3D" parent="Camera3D" unique_id=1981330985]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+transform = Transform3D(1, 0, 0, 0, 1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 4.7683716e-07, -1)
 material_override = SubResource("ShaderMaterial_r8b4n")
+cast_shadow = 0
 extra_cull_margin = 16384.0
 mesh = SubResource("QuadMesh_flrxc")
 

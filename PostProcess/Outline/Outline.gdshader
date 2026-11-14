@@ -32,12 +32,14 @@ void fragment() {
 			near = true;
 		}
 		
+	}
+		
 	if (!near) {
 	discard;
 	}
 	ALBEDO = outline_color.rgb;	
 		
 	ALPHA = 1.0;
-	}
+	
 	
 }
