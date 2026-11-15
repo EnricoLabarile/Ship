@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://cro5eyonlede1"]
 
 [ext_resource type="PackedScene" uid="uid://d227ctkvq5cqp" path="res://Player/boat.tscn" id="3_7xrvl"]
+[ext_resource type="Script" uid="uid://0inpxhcalgei" path="res://Environment/Terrain/Terrain_Grid.gd" id="3_8lvve"]
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
+[ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
 
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
@@ -11,3 +13,16 @@
 transform = Transform3D(-0.8997039, -0.10269754, -0.42424765, -0.3901575, -0.24661475, 0.88710666, -0.1957294, 0.9636568, 0.18181203, 5.4796104, 0, 0)
 
 [node name="UserInterface" parent="." unique_id=581321119 instance=ExtResource("4_8lvve")]
+
+[node name="Terrain_Grid" type="Node3D" parent="." unique_id=1862761382]
+script = ExtResource("3_8lvve")
+grid_size = 32.0
+
+[node name="sm_island_edge_32x17" parent="Terrain_Grid" unique_id=737021846 instance=ExtResource("4_s3goe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32, 0, 32)
+
+[node name="sm_island_edge_32x16" parent="Terrain_Grid" unique_id=1609020238 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, 0)
+
+[node name="sm_island_edge_32x18" parent="Terrain_Grid" unique_id=1707771494 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -32)

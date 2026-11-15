@@ -12,7 +12,6 @@ shader_parameter/outline_width = 5.0
 [sub_resource type="QuadMesh" id="QuadMesh_flrxc"]
 
 [node name="Camera3D" type="Camera3D" unique_id=2078728515]
-transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.8109677, 0, 0, 0)
 fov = 30.0
 
 [node name="Outline" type="MeshInstance3D" parent="." unique_id=279742290]
