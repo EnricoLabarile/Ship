@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dmpt1jqpnd5ae"]
+
+[ext_resource type="Shader" uid="uid://byqjledhiu4l7" path="res://PostProcess/Outline/Outline.gdshader" id="1_88gwk"]
+[ext_resource type="PackedScene" uid="uid://cpiawhyw0tp4j" path="res://PostProcess/Dither/Dither.tscn" id="2_m7pi7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
+render_priority = 1
+shader = ExtResource("1_88gwk")
+shader_parameter/outline_color = Color(0.065745465, 0.06574573, 0.05376482, 1)
+shader_parameter/outline_width = 5.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_flrxc"]
+
+[node name="Camera3D" type="Camera3D" unique_id=2078728515]
+transform = Transform3D(1, 0, 0, 0, 0.8109677, 0.58509105, 0, -0.58509105, 0.8109677, 0, 0, 0)
+fov = 30.0
+
+[node name="Outline" type="MeshInstance3D" parent="." unique_id=279742290]
+transform = Transform3D(1, 0, 0, 0, 1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 4.7683716e-07, -1)
+material_override = SubResource("ShaderMaterial_r8b4n")
+cast_shadow = 0
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_flrxc")
+
+[node name="Dither" parent="." unique_id=1320970104 instance=ExtResource("2_m7pi7")]
