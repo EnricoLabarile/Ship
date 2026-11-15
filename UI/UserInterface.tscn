@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d4hlwbbup705t"]
+
+[ext_resource type="PackedScene" uid="uid://dxki4bnggjju4" path="res://UI/Wheel/wheel.tscn" id="1_pwec2"]
+
+[node name="UserInterface" type="CanvasLayer" unique_id=581321119]
+layer = 10
+
+[node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -1.0149994
+offset_top = -188.76001
+offset_right = 158.9851
+offset_bottom = -28.76001
+grow_horizontal = 2
+grow_vertical = 0
