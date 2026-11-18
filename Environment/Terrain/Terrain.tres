@@ -1,3 +1,8 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://w13crk325fm2"]
 
+[ext_resource type="Texture2D" uid="uid://b37lk7aoa5gtb" path="res://Environment/Terrain/T_Cliff_01_C.png" id="1_84kwj"]
+
 [resource]
+albedo_texture = ExtResource("1_84kwj")
+texture_filter = 0
+texture_repeat = false

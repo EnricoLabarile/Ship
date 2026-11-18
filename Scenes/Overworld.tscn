@@ -7,8 +7,6 @@
 
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
-[node name="boat" parent="." unique_id=973731671 instance=ExtResource("3_7xrvl")]
-
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=716228633]
 transform = Transform3D(-0.8997039, -0.10269754, -0.42424765, -0.3901575, -0.24661475, 0.88710666, -0.1957294, 0.9636568, 0.18181203, 5.4796104, 0, 0)
 
@@ -16,13 +14,19 @@ transform = Transform3D(-0.8997039, -0.10269754, -0.42424765, -0.3901575, -0.246
 
 [node name="Terrain_Grid" type="Node3D" parent="." unique_id=1862761382]
 script = ExtResource("3_8lvve")
-grid_size = 32.0
-
-[node name="sm_island_edge_32x17" parent="Terrain_Grid" unique_id=737021846 instance=ExtResource("4_s3goe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32, 0, 32)
-
-[node name="sm_island_edge_32x16" parent="Terrain_Grid" unique_id=1609020238 instance=ExtResource("4_s3goe")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, 0)
+grid_size = 16.0
 
 [node name="sm_island_edge_32x18" parent="Terrain_Grid" unique_id=1707771494 instance=ExtResource("4_s3goe")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -32)
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, -16, 0, -32)
+
+[node name="sm_island_edge_32x20" parent="Terrain_Grid" unique_id=1636549982 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -16)
+
+[node name="sm_island_edge_32x21" parent="Terrain_Grid" unique_id=266888886 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, 16)
+
+[node name="sm_island_edge_32x19" parent="Terrain_Grid" unique_id=1424606856 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 16, 0, -32)
+
+[node name="boat" parent="." unique_id=973731671 instance=ExtResource("3_7xrvl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)

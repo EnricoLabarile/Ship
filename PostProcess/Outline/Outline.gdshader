@@ -5,7 +5,7 @@ render_mode unshaded, depth_test_disabled, depth_draw_never, cull_disabled;
 uniform sampler2D depth_tex : hint_depth_texture, filter_nearest;
 
 uniform vec4 outline_color : source_color = vec4(0.106, 0.102, 0.090, 1.0);
-uniform float outline_width = 2.0;
+uniform float outline_width = 1.0;
 //////////////////////////////////////////
 
 void vertex() {
