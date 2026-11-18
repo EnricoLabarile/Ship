@@ -16,17 +16,22 @@ transform = Transform3D(-0.8997039, -0.10269754, -0.42424765, -0.3901575, -0.246
 script = ExtResource("3_8lvve")
 grid_size = 16.0
 
-[node name="sm_island_edge_32x18" parent="Terrain_Grid" unique_id=1707771494 instance=ExtResource("4_s3goe")]
-transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, -16, 0, -32)
-
 [node name="sm_island_edge_32x20" parent="Terrain_Grid" unique_id=1636549982 instance=ExtResource("4_s3goe")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -16)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -48)
+
+[node name="sm_island_edge_32x22" parent="Terrain_Grid" unique_id=101879126 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 32, 0, -48)
+
+[node name="sm_island_edge_32x23" parent="Terrain_Grid" unique_id=105842942 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-0.9999999, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.9999999, 32, 0, -16)
 
 [node name="sm_island_edge_32x21" parent="Terrain_Grid" unique_id=266888886 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, -16)
+
+[node name="sm_island_edge_32x24" parent="Terrain_Grid" unique_id=803937946 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 32, 0, 16)
+
+[node name="sm_island_edge_32x25" parent="Terrain_Grid" unique_id=1392422485 instance=ExtResource("4_s3goe")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -32, 0, 16)
 
-[node name="sm_island_edge_32x19" parent="Terrain_Grid" unique_id=1424606856 instance=ExtResource("4_s3goe")]
-transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 16, 0, -32)
-
 [node name="boat" parent="." unique_id=973731671 instance=ExtResource("3_7xrvl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)

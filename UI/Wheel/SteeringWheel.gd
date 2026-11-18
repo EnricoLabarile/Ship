@@ -1,4 +1,5 @@
 extends Control
+class_name SteeringWheel
 
 @export var max_angle := PI
 @export var return_speed := 6.0
@@ -26,3 +27,6 @@ func _gui_input(event: InputEvent) -> void:
 
 func finger_angle(point: Vector2) -> float:
 	return (point - size / 2.0).angle()
+	
+func rudder() -> float:
+	return wheel_angle / max_angle

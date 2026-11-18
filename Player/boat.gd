@@ -1,11 +1,13 @@
-extends Node3D
+extends CharacterBody3D
 
+@export var turn_rate := 1.5
 
-# Called when the node enters the scene tree for the first time.
+var ui
+
 func _ready() -> void:
-	pass # Replace with function body.
+	ui = get_tree().get_first_node_in_group("ui")
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _physics_process(delta: float) -> void:
+	if ui == null:
+		return
+	rotate_y(-ui.rudder * turn_rate * delta)

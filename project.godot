@@ -26,7 +26,8 @@ window/handheld/orientation=1
 [file_customization]
 
 folder_colors={
-"res://Scenes/": "red"
+"res://Scenes/": "red",
+"res://UI/": "yellow"
 }
 
 [importer_defaults]

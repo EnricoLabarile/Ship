@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d227ctkvq5cqp"]
 
 [ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_0x57a"]
+[ext_resource type="Script" uid="uid://dmp2heldxjwln" path="res://Player/boat.gd" id="1_q2evh"]
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
@@ -9,6 +10,7 @@ height = 5.6220016
 
 [node name="boat" type="CharacterBody3D" unique_id=973731671]
 motion_mode = 1
+script = ExtResource("1_q2evh")
 
 [node name="model" parent="." unique_id=1722030060 instance=ExtResource("1_0x57a")]
 
