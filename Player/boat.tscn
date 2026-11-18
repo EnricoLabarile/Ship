@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_0x57a"]
 [ext_resource type="Script" uid="uid://dmp2heldxjwln" path="res://Player/boat.gd" id="1_q2evh"]
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
+[ext_resource type="Script" uid="uid://dqso0yp6na1o7" path="res://Camera/boat_camera.gd" id="4_qf1ll"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
 radius = 1.6713867
@@ -24,3 +25,4 @@ top_level = true
 fov = 67.5
 size = 74.526
 near = 0.101
+script = ExtResource("4_qf1ll")

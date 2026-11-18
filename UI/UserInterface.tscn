@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dvcna0xk43fpn" path="res://UI/UserInterface.gd" id="1_njdwo"]
 [ext_resource type="PackedScene" uid="uid://dxki4bnggjju4" path="res://UI/Wheel/wheel.tscn" id="1_pwec2"]
 
-[node name="UserInterface" type="CanvasLayer" unique_id=581321119]
+[node name="UserInterface" type="CanvasLayer" unique_id=581321119 groups=["ui"]]
 layer = 10
 script = ExtResource("1_njdwo")
 

@@ -1,16 +1,32 @@
 extends CharacterBody3D
 
 @export var turn_rate := 1.5
-@export var top_speed := 5.0
-@export var acceleration := 1.0
+@export var top_speed := 7.0
+@export var acceleration := 1.5
 
 var ui
 var speed := 0.0
+var height := 0.0
 
 func _ready() -> void:
 	ui = get_tree().get_first_node_in_group("ui")
+	height = position.y
 
 func _physics_process(delta: float) -> void:
+	
+	steer(delta)
+	move(delta)
+
+
+func steer(delta: float) -> void:
 	if ui == null:
 		return
-	rotate_y(-ui.rudder * turn_rate * delta)
+	var rudder: float = ui.rudder()
+	rotate_y(-rudder * turn_rate * delta)
+
+func move(delta: float) -> void:
+	speed = move_toward(speed, top_speed, acceleration * delta)
+	velocity = -transform.basis.z * speed
+	move_and_slide()
+	
+	position.y = height
