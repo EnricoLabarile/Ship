@@ -8,8 +8,8 @@ void vertex() {
 POSITION = vec4(VERTEX.xy * 2.0, 0.5, 1.0);
 }
 
-global uniform vec3 boat_position;
-uniform float clear_radius = 20.0;
+uniform sampler2D fog_tex : filter_linear;
+uniform float world_size = 512.0;
 
 vec3 water_point(vec2 uv,mat4 inv_projection, mat4 inv_view) 
 {
@@ -26,8 +26,8 @@ return a + (b-a) * t;
 void fragment() {
 ALBEDO = fog_color.rgb;
 vec3 water = water_point(SCREEN_UV, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
-float distance_to_boat = length(water.xz - boat_position.xz);
-ALPHA = distance_to_boat > clear_radius ? 1.0 : 0.0;
+vec2 map_uv = (water.xz + world_size / 2.0) / world_size;
+ALPHA = texture(fog_tex, map_uv).r;
 }
 
 //void light() {

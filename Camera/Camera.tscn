@@ -3,6 +3,7 @@
 [ext_resource type="Shader" uid="uid://byqjledhiu4l7" path="res://PostProcess/Outline/Outline.gdshader" id="1_88gwk"]
 [ext_resource type="PackedScene" uid="uid://cpiawhyw0tp4j" path="res://PostProcess/Dither/Dither.tscn" id="2_m7pi7"]
 [ext_resource type="Shader" uid="uid://vipwu6a6i80u" path="res://PostProcess/Fog/Fog.gdshader" id="3_m7pi7"]
+[ext_resource type="Script" uid="uid://ci8e0485pwqxg" path="res://PostProcess/Fog/Fog.gd" id="4_j4sjc"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
 render_priority = 1
@@ -16,7 +17,7 @@ shader_parameter/outline_width = 5.0
 render_priority = 3
 shader = ExtResource("3_m7pi7")
 shader_parameter/fog_color = Color(0, 0, 0, 1)
-shader_parameter/clear_radius = 20.0
+shader_parameter/world_size = 512.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
 
@@ -39,3 +40,4 @@ visible = false
 material_override = SubResource("ShaderMaterial_flrxc")
 extra_cull_margin = 16384.0
 mesh = SubResource("QuadMesh_8ksrx")
+script = ExtResource("4_j4sjc")
