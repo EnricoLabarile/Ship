@@ -30,3 +30,5 @@ func move(delta: float) -> void:
 	move_and_slide()
 	
 	position.y = height
+	
+	RenderingServer.global_shader_parameter_set("boat_position", global_position)
