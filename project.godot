@@ -52,7 +52,7 @@ renderer/rendering_method="gl_compatibility"
 
 [shader_globals]
 
-boat.position={
+boat_position={
 "type": "vec3",
 "value": Vector3(0, 0, 0)
 }
