@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://d227ctkvq5cqp" path="res://Player/boat.tscn" id="3_7xrvl"]
 [ext_resource type="Script" uid="uid://0inpxhcalgei" path="res://Environment/Terrain/Terrain_Grid.gd" id="3_8lvve"]
+[ext_resource type="Material" uid="uid://3wjdglnevhof" path="res://Environment/Sea/Sea.tres" id="3_36n5q"]
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
@@ -13,16 +14,19 @@
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_8ksrx"]
 
+[sub_resource type="Environment" id="Environment_qaovu"]
+background_energy_multiplier = 0.5
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_flrxc"]
+
+[sub_resource type="Compositor" id="Compositor_r8b4n"]
+
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
 [node name="UserInterface" parent="." unique_id=581321119 instance=ExtResource("4_8lvve")]
 
 [node name="Terrain_Grid" type="Node3D" parent="." unique_id=1862761382]
 script = ExtResource("3_8lvve")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Terrain_Grid" unique_id=289892752]
-transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, -128)
-mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D5" type="MeshInstance3D" parent="Terrain_Grid" unique_id=428023645]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 384, 0, -128)
@@ -44,13 +48,29 @@ mesh = SubResource("PlaneMesh_8ksrx")
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, -384)
 mesh = SubResource("PlaneMesh_8ksrx")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1676585380]
-transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, -128)
-mesh = SubResource("PlaneMesh_8ksrx")
-
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1436007095]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 128)
 mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Terrain_Grid" unique_id=24590714]
+transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, 128)
+mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
+
+[node name="MeshInstance3D18" type="MeshInstance3D" parent="Terrain_Grid" unique_id=413973811]
+transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, -128)
+mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
+
+[node name="MeshInstance3D19" type="MeshInstance3D" parent="Terrain_Grid" unique_id=914404307]
+transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, -128)
+mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
+
+[node name="MeshInstance3D17" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1021636726]
+mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
 
 [node name="MeshInstance3D10" type="MeshInstance3D" parent="Terrain_Grid" unique_id=117905498]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, -384)
@@ -62,10 +82,6 @@ mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D12" type="MeshInstance3D" parent="Terrain_Grid" unique_id=330977732]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, 128)
-mesh = SubResource("PlaneMesh_8ksrx")
-
-[node name="MeshInstance3D4" type="MeshInstance3D" parent="Terrain_Grid" unique_id=2017226052]
-transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, 128)
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D13" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1513345758]
@@ -844,6 +860,15 @@ transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 96, 0, -216)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1402708609]
 transform = Transform3D(-0.49999997, -0.70710677, -0.5, -0.7071068, 3.0908623e-08, 0.7071067, -0.4999999, 0.70710677, -0.5, 0, 12, 0)
+shadow_enabled = true
+shadow_opacity = 0.9
+directional_shadow_mode = 1
+directional_shadow_max_distance = 300.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="DirectionalLight3D" unique_id=1471699721]
+environment = SubResource("Environment_qaovu")
+camera_attributes = SubResource("CameraAttributesPractical_flrxc")
+compositor = SubResource("Compositor_r8b4n")
 
 [node name="sm_island_corner_in_16x16" parent="." unique_id=1520626916 instance=ExtResource("9_36n5q")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 56, 0, 56)
