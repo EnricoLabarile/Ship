@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://d21v81j0n264e"]
+
+[ext_resource type="Texture2D" uid="uid://cemfrtr7qr0da" path="res://UI/Crank/T_UI_Crank_Arc.png" id="1_fn4xr"]
+[ext_resource type="Texture2D" uid="uid://xlgwyhv7psms" path="res://UI/Crank/T_UI_Crank_Lever.png" id="2_1cbmw"]
+[ext_resource type="Script" uid="uid://c266lt3oeccld" path="res://UI/Crank/Crank.gd" id="3_1cbmw"]
+
+[node name="Crank" type="Control" unique_id=1397255201]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 128.0
+script = ExtResource("3_1cbmw")
+
+[node name="Arc" type="TextureRect" parent="." unique_id=1149768260]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_fn4xr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Lever" type="TextureRect" parent="." unique_id=1379686653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.785)
+mouse_filter = 2
+texture = ExtResource("2_1cbmw")
+expand_mode = 1
+stretch_mode = 5
