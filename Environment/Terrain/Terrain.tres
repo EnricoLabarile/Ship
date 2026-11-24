@@ -4,5 +4,4 @@
 
 [resource]
 albedo_texture = ExtResource("1_84kwj")
-texture_filter = 0
 texture_repeat = false

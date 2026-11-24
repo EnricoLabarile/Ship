@@ -1,4 +1,5 @@
 shader_type spatial;
+render_mode specular_disabled;
 
 uniform sampler2D sea_texture : source_color, filter_nearest, repeat_enable;
 uniform float tile_size = 8.0;
