@@ -2,7 +2,7 @@ extends CharacterBody3D
 
 @export var turn_rate := 1.5
 @export var top_speed := 7.0
-@export var acceleration := 1.5
+@export var acceleration := 2.0
 
 var ui
 var speed := 0.0
@@ -29,7 +29,7 @@ func move(delta: float) -> void:
 	var throttle := 0.0
 	if ui != null:
 		throttle = ui.throttle()
-	speed = move_toward(speed, top_speed, acceleration * delta)
+	speed = move_toward(speed, top_speed * throttle, acceleration * delta)
 	velocity = -transform.basis.z * speed
 	move_and_slide()
 	

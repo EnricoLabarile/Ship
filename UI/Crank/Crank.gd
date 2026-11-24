@@ -18,6 +18,7 @@ func _gui_input(event: InputEvent) -> void:
 	elif event is InputEventScreenDrag and dragging:
 		lever_angle += event.relative.x * sensitivity
 		lever_angle = clampf(lever_angle, -max_angle, max_angle)
+		lever.rotation = lever_angle
 		
 func throttle() -> float:
 	return (lever_angle + max_angle) / (2.0 * max_angle)
