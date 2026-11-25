@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://0052xrbkmu4r"]
+
+[ext_resource type="Script" uid="uid://5xu23rg20a1o" path="res://UI/Wheel/SteeringWheel.gd" id="1_d3niq"]
+[ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="2_ibiyp"]
+
+[node name="ActionButton" type="Control" unique_id=695293437]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 160.0
+offset_bottom = 160.0
+script = ExtResource("1_d3niq")
+
+[node name="Picture" type="TextureRect" parent="." unique_id=49671191]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("2_ibiyp")
+expand_mode = 1

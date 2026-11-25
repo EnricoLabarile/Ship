@@ -26,6 +26,7 @@ fov = 30.0
 
 [node name="Outline" type="MeshInstance3D" parent="." unique_id=279742290]
 transform = Transform3D(1, 0, 0, 0, 1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 4.7683716e-07, -1)
+visible = false
 material_override = SubResource("ShaderMaterial_r8b4n")
 cast_shadow = 0
 extra_cull_margin = 16384.0

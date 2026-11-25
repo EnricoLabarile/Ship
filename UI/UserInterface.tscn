@@ -3,9 +3,11 @@
 [ext_resource type="Script" uid="uid://dvcna0xk43fpn" path="res://UI/UserInterface.gd" id="1_njdwo"]
 [ext_resource type="PackedScene" uid="uid://dxki4bnggjju4" path="res://UI/Wheel/wheel.tscn" id="1_pwec2"]
 [ext_resource type="PackedScene" uid="uid://d21v81j0n264e" path="res://UI/Crank/Crank.tscn" id="3_u0rg0"]
+[ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
+[ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
 
 [node name="UserInterface" type="CanvasLayer" unique_id=581321119 groups=["ui"]]
-layer = 10
+layer = 110
 script = ExtResource("1_njdwo")
 
 [node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
@@ -21,8 +23,22 @@ offset_bottom = -28.76001
 grow_horizontal = 2
 grow_vertical = 0
 
+[node name="ActionButton" parent="Wheel" unique_id=568730305 instance=ExtResource("4_7b8bc")]
+layout_mode = 0
+offset_left = 46.015
+offset_top = 45.76001
+offset_right = 114.015
+offset_bottom = 113.76001
+script = null
+
 [node name="Crank" parent="." unique_id=1397255201 instance=ExtResource("3_u0rg0")]
-offset_left = 29.0
-offset_top = 649.0
-offset_right = 157.0
-offset_bottom = 777.0
+offset_left = 60.0
+offset_top = 652.0
+offset_right = 124.0
+offset_bottom = 716.0
+
+[node name="LogBook" parent="." unique_id=74466089 instance=ExtResource("5_5numv")]
+offset_left = 67.0
+offset_top = 719.0
+offset_right = 114.0
+offset_bottom = 766.0

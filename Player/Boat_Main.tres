@@ -1,0 +1,5 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1r0br8r8tg1x"]
+
+[resource]
+stencil_flags = 2
+stencil_outline_thickness = 0.0
