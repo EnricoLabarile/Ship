@@ -9,7 +9,7 @@ extends CharacterBody3D
 @export var bob_height := 0.05
 @export var wave_period := 3.0
 
-@export var turn_tilt_degrees := 8.0
+@export var turn_tilt_degrees := 15.0
 @export var tilt_speed := 3.0
 
 
