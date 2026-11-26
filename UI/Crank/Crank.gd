@@ -3,6 +3,8 @@ extends Control
 @export var max_angle := 0.8
 @export var sensitivity := 0.05
 
+@export var snap_zone := 0.15
+
 @onready var lever: TextureRect = $Lever
 
 var lever_angle := 0.0
@@ -15,10 +17,20 @@ func _ready() -> void:
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		dragging = event.pressed
+		if not event.pressed:
+			lever_angle = snapped_angle()
 	elif event is InputEventScreenDrag and dragging:
 		lever_angle += event.relative.x * sensitivity
 		lever_angle = clampf(lever_angle, -max_angle, max_angle)
-		lever.rotation = lever_angle
+		lever.rotation = snapped_angle()
 		
 func throttle() -> float:
-	return (lever_angle + max_angle) / (2.0 * max_angle)
+	return (snapped_angle() + max_angle) / (2.0 * max_angle)
+
+func snapped_angle() -> float:
+	var zone := max_angle * 2.0 * snap_zone
+	if lever_angle > max_angle - zone:
+		return max_angle
+	if lever_angle < -max_angle + zone:
+		return -max_angle
+	return lever_angle
