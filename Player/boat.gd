@@ -17,8 +17,9 @@ var ui
 var speed := 0.0
 var height := 0.0
 
-
 @onready var model: Node3D = $model
+@onready var wake: CPUParticles3D = $Wake
+
 var model_height := 0.0
 
 var rudder_now := 0.0
@@ -64,4 +65,4 @@ func _process(delta: float) -> void:
 	model.rotation.x = sin(seconds * TAU / (wave_period * 1.2)) * deg_to_rad(pitch_degrees)
 	model.position.y = model_height + sin(seconds * TAU / wave_period * 3) * bob_height
 	
-	
+	wake.emitting = speed > top_speed * 0.06

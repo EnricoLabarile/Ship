@@ -4,10 +4,33 @@
 [ext_resource type="Script" uid="uid://dmp2heldxjwln" path="res://Player/boat.gd" id="1_q2evh"]
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
 [ext_resource type="Script" uid="uid://dqso0yp6na1o7" path="res://Camera/boat_camera.gd" id="4_qf1ll"]
+[ext_resource type="Texture2D" uid="uid://cnkvwh3qbueh3" path="res://Player/Boat_Wake_01_A.png" id="5_1baf1"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
 radius = 1.6713867
 height = 5.6220016
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxc"]
+transparency = 1
+shading_mode = 0
+disable_specular_occlusion = true
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("5_1baf1")
+texture_filter = 0
+
+[sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
+material = SubResource("StandardMaterial3D_flrxc")
+size = Vector2(15, 15)
+orientation = 1
+
+[sub_resource type="Curve" id="Curve_qaovu"]
+_limits = [0.0, 1.0, 0.0, 2.0]
+_data = [Vector2(0, 0.120000005), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_1baf1"]
+offsets = PackedFloat32Array(0, 0.2369403, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
 
 [node name="boat" type="CharacterBody3D" unique_id=973731671]
 motion_mode = 1
@@ -26,3 +49,12 @@ fov = 50.0
 size = 92.152
 near = 0.101
 script = ExtResource("4_qf1ll")
+
+[node name="Wake" type="CPUParticles3D" parent="." unique_id=1009850584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23627782, 0.7838211)
+amount = 15
+lifetime = 3.0
+mesh = SubResource("QuadMesh_8ksrx")
+gravity = Vector3(0, 0, 0)
+scale_amount_curve = SubResource("Curve_qaovu")
+color_ramp = SubResource("Gradient_1baf1")
