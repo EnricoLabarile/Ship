@@ -2,7 +2,7 @@ extends CharacterBody3D
 
 @export var turn_rate := 1.5
 @export var top_speed := 7.0
-@export var acceleration := 2.0
+@export var acceleration := 5.0
 
 @export var roll_degrees := 3.0
 @export var pitch_degrees := 2.0
@@ -12,18 +12,24 @@ extends CharacterBody3D
 @export var turn_tilt_degrees := 15.0
 @export var tilt_speed := 3.0
 
+@export var bump_shake := 0.4
+@export var bump_shake_time := 0.25
+
+
+@onready var model: Node3D = $model
+@onready var wake: CPUParticles3D = $Wake
+@onready var camera = $Camera3D
+
 
 var ui
 var speed := 0.0
 var height := 0.0
 
-@onready var model: Node3D = $model
-@onready var wake: CPUParticles3D = $Wake
-
 var model_height := 0.0
 
 var rudder_now := 0.0
 var tilt := 0.0
+var was_touching := false
 
 func _ready() -> void:
 	
@@ -52,6 +58,11 @@ func move(delta: float) -> void:
 	velocity = -transform.basis.z * speed
 	move_and_slide()
 	
+	var touching := get_slide_collision_count() > 0
+	if touching and not was_touching and speed > top_speed * 0.2:
+		camera.shake(bump_shake * speed / top_speed, bump_shake_time)
+	was_touching = touching
+	
 	position.y = height
 	
 	RenderingServer.global_shader_parameter_set("boat_position", global_position)
@@ -66,3 +77,5 @@ func _process(delta: float) -> void:
 	model.position.y = model_height + sin(seconds * TAU / wave_period * 3) * bob_height
 	
 	wake.emitting = speed > top_speed * 0.06
+	
+	
