@@ -29,7 +29,8 @@ var model_height := 0.0
 
 var rudder_now := 0.0
 var tilt := 0.0
-var was_touching := false
+
+var was_touching := false #needed for screenshake
 
 func _ready() -> void:
 	
