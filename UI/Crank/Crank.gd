@@ -27,10 +27,12 @@ func _gui_input(event: InputEvent) -> void:
 		lever.rotation = snapped_angle()
 		
 		#haptics
-	var snapped_now := absf(snapped_angle()) >= max_angle
-	if snapped_now and not was_snapped:
-		Haptics.snap()
-	was_snapped = snapped_now
+		var snapped_now := absf(snapped_angle()) >= max_angle
+		if snapped_now and not was_snapped:
+			Haptics.snap()
+		elif not snapped_now:
+			Haptics.buzz()
+		was_snapped = snapped_now
 		
 func throttle() -> float:
 	return (snapped_angle() + max_angle) / (2.0 * max_angle)
