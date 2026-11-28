@@ -2,7 +2,7 @@ extends MeshInstance3D
 
 @export var world_size := 512.0
 @export var cell_size := 4.0
-@export var sight := 20.0
+@export var sight := 10.0
 
 var cells: int
 var image: Image
