@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://coqquvdyp4qro"]
+
+[ext_resource type="Texture2D" uid="uid://by15mo5w5lg7d" path="res://Common/Textures/T_Gradient_Linear_01_A.tga" id="1_2bitg"]
+
+[resource]
+albedo_texture = ExtResource("1_2bitg")

@@ -9,10 +9,19 @@ extends Control
 
 var lever_angle := 0.0
 var dragging := false
+var was_snapped := true
 
 func _ready() -> void:
 	lever_angle = -max_angle
 	lever.rotation = lever_angle
+	
+	#haptics
+	var snapped_now := absf(snapped_angle()) >= max_angle
+	if snapped_now and not was_snapped:
+		Haptics.snap()
+	was_snapped = snapped_now
+	
+	
 	
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:

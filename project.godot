@@ -15,6 +15,10 @@ run/main_scene="uid://cro5eyonlede1"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Haptics="*uid://cxekskfyix3l"
+
 [display]
 
 window/size/viewport_width=360
