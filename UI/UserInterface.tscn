@@ -11,34 +11,55 @@ layer = 110
 script = ExtResource("1_njdwo")
 
 [node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
-anchors_preset = 7
-anchor_left = 0.5
+anchors_preset = 3
+anchor_left = 1.0
 anchor_top = 1.0
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -16.0
-offset_top = -195.0
-offset_right = 179.00015
-offset_bottom = 0.0
-grow_horizontal = 2
+offset_left = -208.0
+offset_top = -209.0
+offset_right = -12.999878
+offset_bottom = -14.0
+grow_horizontal = 0
 grow_vertical = 0
 
 [node name="ActionButton" parent="Wheel" unique_id=568730305 instance=ExtResource("4_7b8bc")]
-layout_mode = 0
-offset_left = 57.0
-offset_top = 57.0
-offset_right = 138.0
-offset_bottom = 138.0
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -138.00015
+offset_top = -138.0
+offset_right = -57.000153
+offset_bottom = -57.0
+grow_horizontal = 0
+grow_vertical = 0
 script = null
 
 [node name="Crank" parent="." unique_id=1397255201 instance=ExtResource("3_u0rg0")]
-offset_left = 60.0
-offset_top = 652.0
-offset_right = 124.0
-offset_bottom = 716.0
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -280.0
+offset_top = -181.0
+offset_right = -216.0
+offset_bottom = -117.0
+grow_horizontal = 0
+grow_vertical = 0
 
 [node name="LogBook" parent="." unique_id=74466089 instance=ExtResource("5_5numv")]
-offset_left = 67.0
-offset_top = 719.0
-offset_right = 114.0
-offset_bottom = 766.0
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -271.0
+offset_top = -73.0
+offset_right = -224.0
+offset_bottom = -26.0
+grow_horizontal = 0
+grow_vertical = 0
