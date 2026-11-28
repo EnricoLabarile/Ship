@@ -26,7 +26,7 @@ func snap() -> void:
 	vibrate(30,0.6, true)
 	
 func buzz() -> void:
-	vibrate(40, 0.08)
+	vibrate(40, 0.15)
 	
 func shake(shake_strength: float, duration: float) -> void:
 	vibrate(int(duration * 1000.0), shake_strength * shake_to_vibration)			
