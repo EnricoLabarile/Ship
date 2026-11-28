@@ -15,14 +15,7 @@ func _ready() -> void:
 	lever_angle = -max_angle
 	lever.rotation = lever_angle
 	
-	#haptics
-	var snapped_now := absf(snapped_angle()) >= max_angle
-	if snapped_now and not was_snapped:
-		Haptics.snap()
-	was_snapped = snapped_now
-	
-	
-	
+		
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		dragging = event.pressed
@@ -32,6 +25,12 @@ func _gui_input(event: InputEvent) -> void:
 		lever_angle += event.relative.x * sensitivity
 		lever_angle = clampf(lever_angle, -max_angle, max_angle)
 		lever.rotation = snapped_angle()
+		
+		#haptics
+	var snapped_now := absf(snapped_angle()) >= max_angle
+	if snapped_now and not was_snapped:
+		Haptics.snap()
+	was_snapped = snapped_now
 		
 func throttle() -> float:
 	return (snapped_angle() + max_angle) / (2.0 * max_angle)
