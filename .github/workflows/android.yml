@@ -71,3 +71,20 @@ jobs:
             gh release create android-latest --prerelease --title "Android (latest build)" \
               --notes "The newest Android build of the game."
           gh release upload android-latest build/android/ship.apk --clobber
+
+
+      - name: Tell my phone the APK is ready
+        run: |
+          curl -s \
+            -H "Title: Ship: APK ready" \
+            -H "Click: https://github.com/EnricoLabarile/Ship/releases/tag/android-latest" \
+            -d "Build ${{ github.run_number }} is ready to install." \
+            ntfy.sh/ship-enrico-k7q2x9
+      - name: Tell my phone the build failed
+        if: failure()
+        run: |
+          curl -s \
+            -H "Title: Ship: build failed" \
+            -H "Tags: warning" \
+            -d "Build ${{ github.run_number }} failed." \
+            ntfy.sh/ship-enrico-k7q2x9
