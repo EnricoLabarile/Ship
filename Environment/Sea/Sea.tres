@@ -1,7 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://3wjdglnevhof"]
 
 [ext_resource type="Shader" uid="uid://cclcchff1hryd" path="res://Environment/Sea/Sea.gdshader" id="1_846d8"]
-[ext_resource type="Texture2D" uid="uid://ss5wtwlyrp3g" path="res://Environment/Sea/T_Sea_Waves_01_C.png" id="2_5b4wa"]
+[ext_resource type="Texture2D" uid="uid://yfcxm5gjjd0h" path="res://Common/Textures/T_Noise_Waves_01_A.png" id="2_5b4wa"]
 
 [resource]
 render_priority = 0

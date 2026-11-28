@@ -4,7 +4,7 @@ uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
 
 uniform vec4 paper_color : source_color = vec4(0.922, 0.906, 0.863, 1.0);
 uniform vec4 ink_color : source_color = vec4(0.106, 0.102, 0.090, 1.0);
-uniform float dots_across = 360.0;
+uniform float dots_across = 600.0;
 
 const float BAYER[16] = float[16](
 	 0.0,  8.0,  2.0, 10.0,
