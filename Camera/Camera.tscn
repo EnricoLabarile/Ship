@@ -35,7 +35,7 @@ mesh = SubResource("QuadMesh_flrxc")
 
 [node name="Dither" parent="." unique_id=1320970104 instance=ExtResource("2_m7pi7")]
 
-[node name="Fog" type="MeshInstance3D" parent="." unique_id=1960493194]
+[node name="Fog" type="MeshInstance3D" parent="." unique_id=1960493194 groups=["fog"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 visible = false
 material_override = SubResource("ShaderMaterial_flrxc")

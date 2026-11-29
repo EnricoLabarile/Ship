@@ -11,6 +11,7 @@
 shader = ExtResource("2_b5cu7")
 shader_parameter/land_color = Color(1, 1, 1, 1)
 shader_parameter/sea_color = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/fog_color = Color(0, 0, 0, 1)
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_8ksrx"]
 viewport_path = NodePath("MapView")
@@ -112,4 +113,4 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1
 cull_mask = 2
 projection = 1
 current = true
-size = 512.0
+size = 1024.0
