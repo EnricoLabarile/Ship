@@ -38,22 +38,27 @@ script = ExtResource("3_8lvve")
 
 [node name="MeshInstance3D5" type="MeshInstance3D" parent="Terrain_Grid" unique_id=428023645]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 384, 0, -128)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D9" type="MeshInstance3D" parent="Terrain_Grid" unique_id=780721478]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 384, 0, 128)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D6" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1671531176]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 384, 0, -384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D7" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1170303019]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, -384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="Terrain_Grid" unique_id=775771851]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, -384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1436007095]
@@ -82,30 +87,37 @@ surface_material_override/0 = ExtResource("3_36n5q")
 
 [node name="MeshInstance3D10" type="MeshInstance3D" parent="Terrain_Grid" unique_id=117905498]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, -384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D11" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1372589780]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, -128)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D12" type="MeshInstance3D" parent="Terrain_Grid" unique_id=330977732]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, 128)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D13" type="MeshInstance3D" parent="Terrain_Grid" unique_id=1513345758]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 384, 0, 384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D14" type="MeshInstance3D" parent="Terrain_Grid" unique_id=2000224552]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D15" type="MeshInstance3D" parent="Terrain_Grid" unique_id=578913976]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -384, 0, 384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D16" type="MeshInstance3D" parent="Terrain_Grid" unique_id=488787169]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, 128, 0, 384)
+material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="sm_island_center_32x32" parent="Terrain_Grid" unique_id=936691785 instance=ExtResource("4_d6kyl")]
@@ -706,7 +718,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -112
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -112, 0, 208)
 
 [node name="sm_island_corner_in_32x80" parent="Terrain_Grid" unique_id=1365277842 instance=ExtResource("6_vd8s3")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -240, 0, 224)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -240, 0, 224)
 
 [node name="sm_island_corner_in_32x82" parent="Terrain_Grid" unique_id=553866226 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -304, 0, 352)

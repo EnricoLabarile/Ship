@@ -10,6 +10,7 @@ func _post_import(scene: Node) -> Object:
 	for node in scene.find_children("*", "MeshInstance3D", true, false):
 		set_material(node)
 		add_collision(node, scene)
+		node.layers = 3
 	return scene
 
 func set_material(mesh_node: MeshInstance3D) -> void:

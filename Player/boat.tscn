@@ -30,7 +30,7 @@ point_count = 2
 
 [sub_resource type="Gradient" id="Gradient_1baf1"]
 offsets = PackedFloat32Array(0, 0.2369403, 1)
-colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+colors = PackedColorArray(0, 0, 0, 0, 0.57430285, 0.57430285, 0.57430285, 1, 0, 0, 0, 0)
 
 [node name="boat" type="CharacterBody3D" unique_id=973731671]
 motion_mode = 1
@@ -43,7 +43,7 @@ transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 
 shape = SubResource("CapsuleShape3D_flrxc")
 
 [node name="Camera3D" parent="." unique_id=2078728515 instance=ExtResource("2_qo7r5")]
-transform = Transform3D(1, 0, 0, 0, 0.38467228, 0.9230533, 0, -0.9230533, 0.38467228, 0, 90.03921, 36.122513)
+transform = Transform3D(1, 0, 0, 0, 0.51380605, 0.85790646, 0, -0.85790646, 0.51380605, 0, 91.08313, 54.02088)
 top_level = true
 fov = 50.0
 size = 92.152
@@ -52,6 +52,7 @@ script = ExtResource("4_qf1ll")
 
 [node name="Wake" type="CPUParticles3D" parent="." unique_id=1009850584]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23627782, 0.7838211)
+layers = 2
 amount = 15
 lifetime = 3.0
 mesh = SubResource("QuadMesh_8ksrx")

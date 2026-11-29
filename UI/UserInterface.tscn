@@ -10,6 +10,19 @@
 layer = 110
 script = ExtResource("1_njdwo")
 
+[node name="Menu" type="ColorRect" parent="." unique_id=224406639]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 24.0
+offset_right = 150.0
+offset_bottom = 324.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
 [node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
 anchors_preset = 3
 anchor_left = 1.0

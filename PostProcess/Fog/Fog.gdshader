@@ -11,6 +11,9 @@ POSITION = vec4(VERTEX.xy * 2.0, 0.5, 1.0);
 uniform sampler2D fog_tex : filter_linear;
 uniform float world_size = 512.0;
 
+uniform sampler2D fog_pattern : source_color, filter_nearest, repeat_enable;
+uniform float pattern_size = 8.0;
+
 vec3 water_point(vec2 uv,mat4 inv_projection, mat4 inv_view) 
 {
 vec2 ndc = uv * 2.0 - 1.0;

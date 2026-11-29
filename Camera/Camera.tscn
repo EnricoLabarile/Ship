@@ -18,6 +18,7 @@ render_priority = 3
 shader = ExtResource("3_m7pi7")
 shader_parameter/fog_color = Color(0, 0, 0, 1)
 shader_parameter/world_size = 512.0
+shader_parameter/pattern_size = 8.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
 
