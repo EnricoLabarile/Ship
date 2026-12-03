@@ -1,14 +1,21 @@
 extends MeshInstance3D
 
+signal ink_changed(ink: float, max_ink: float)
+
 @export var world_size := 1024.0
 @export var cell_size := 4.0
 @export var sight := 20.0
 
+@export var max_ink := 100.0
+@export var ink_per_cell := 1.0
+
 var cells: int
 var image: Image
 var texture: ImageTexture
+var ink:= 0.0 
 
 func _ready() -> void:
+	
 	cells = int(world_size / cell_size)
 	image = Image.create(cells, cells, false, Image.FORMAT_L8)
 	image.fill(Color.WHITE)
@@ -16,7 +23,7 @@ func _ready() -> void:
 	var fog_material: ShaderMaterial = material_override
 	fog_material.set_shader_parameter("fog_tex", texture)
 	fog_material.set_shader_parameter("world_size", world_size)
-	
+	ink = max_ink #set initial ink amount
 	
 func _physics_process(_delta: float) -> void:
 	var camera = get_parent()
@@ -25,7 +32,7 @@ func _physics_process(_delta: float) -> void:
 
 
 
-func reveal(point: Vector3) -> void:
+func reveal(point: Vector3) -> void: #masking out the fog
 	var changed := false
 	var reach := int(ceil(sight / cell_size))
 	var center_x := int((point.x + world_size / 2.0) / cell_size)
@@ -37,8 +44,18 @@ func reveal(point: Vector3) -> void:
 			var middle := Vector2(x + 0.5, z + 0.5) * cell_size - Vector2(world_size, world_size) / 2.0
 			if middle.distance_to(Vector2(point.x, point.z)) > sight:
 				continue
-			if image.get_pixel(x, z).r > 0.0:
+			if image.get_pixel(x, z).r > 0.0: 
+				
+				if ink < ink_per_cell: #if ink is too low, skip the function that draws the level and masks out the fog
+					continue
+				ink -= ink_per_cell
+				
 				image.set_pixel(x, z, Color.BLACK)
 				changed = true
 	if changed:
 		texture.update(image)
+		ink_changed.emit(ink, max_ink)
+
+func add_ink(amount:float) -> void:
+	ink = minf(ink + amount, max_ink)
+	ink_changed.emit(ink, max_ink)
