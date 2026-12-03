@@ -23,14 +23,14 @@ func _ready() -> void:
 	var fog_material: ShaderMaterial = material_override
 	fog_material.set_shader_parameter("fog_tex", texture)
 	fog_material.set_shader_parameter("world_size", world_size)
-	ink = max_ink #set initial ink amount
 	
+	ink = max_ink #set initial ink amount
+	fog_material.set_shader_parameter("boat_sight", sight - 5.0) # sight radius is small when we run out of ink
+		
 func _physics_process(_delta: float) -> void:
 	var camera = get_parent()
 	reveal(camera.boat.global_position)
-
-
-
+	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
 func reveal(point: Vector3) -> void: #masking out the fog
 	var changed := false
@@ -46,7 +46,7 @@ func reveal(point: Vector3) -> void: #masking out the fog
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				
-				if ink < ink_per_cell: #if ink is too low, skip the function that draws the level and masks out the fog
+				if ink < ink_per_cell: #if ink is too low, skip drawing the current cell (that belongs to the fog)
 					continue
 				ink -= ink_per_cell
 				

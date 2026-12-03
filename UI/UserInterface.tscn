@@ -114,3 +114,10 @@ cull_mask = 2
 projection = 1
 current = true
 size = 1024.0
+
+[node name="InkBar" type="ProgressBar" parent="." unique_id=1756749285]
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 148.0
+offset_bottom = 42.0
+show_percentage = false
