@@ -7,15 +7,14 @@
 [node name="SeaImp" type="CharacterBody3D" unique_id=702812648]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1821477289]
-transform = Transform3D(11.325, 0, 0, 0, -4.950315e-07, 11.325, 0, -11.325, -4.950315e-07, 0, 0.54644394, 0)
+transform = Transform3D(11.325, 0, 0, 0, -4.950315e-07, 11.325, 0, -11.325, -4.950315e-07, 0, 4.0074196, 0)
 shape = SubResource("SphereShape3D_8ksrx")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=165897573]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.591835, 0)
 cast_shadow = 0
+offset = Vector2(0, 80)
 pixel_size = 0.08
-axis = 1
-billboard = 2
+billboard = 1
 double_sided = false
-texture_filter = 0
 texture = ExtResource("1_kdbnk")

@@ -36,6 +36,10 @@ folder_colors={
 "res://UI/": "yellow"
 }
 
+[filesystem]
+
+import/blender/enabled=false
+
 [importer_defaults]
 
 scene={
