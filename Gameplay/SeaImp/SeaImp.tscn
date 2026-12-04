@@ -4,23 +4,18 @@
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxc"]
-transparency = 1
-shading_mode = 0
-albedo_texture = ExtResource("1_kdbnk")
-billboard_mode = 1
-billboard_keep_scale = true
-
-[sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
-
-[node name="SeaImp" type="Node3D" unique_id=10141384]
+[node name="SeaImp" type="CharacterBody3D" unique_id=702812648]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1821477289]
-transform = Transform3D(14.255, 0, 0, 0, -6.2310585e-07, 14.255, 0, -14.255, -6.2310585e-07, 0, 3.818119, 0)
+transform = Transform3D(11.325, 0, 0, 0, -4.950315e-07, 11.325, 0, -11.325, -4.950315e-07, 0, 0.54644394, 0)
 shape = SubResource("SphereShape3D_8ksrx")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1480915446]
-transform = Transform3D(20, 0, 0, 0, -8.742278e-07, 10, 0, -20, -4.371139e-07, 0, 5.5979958, 0)
-material_override = SubResource("StandardMaterial3D_flrxc")
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=165897573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.591835, 0)
 cast_shadow = 0
-mesh = SubResource("QuadMesh_8ksrx")
+pixel_size = 0.08
+axis = 1
+billboard = 2
+double_sided = false
+texture_filter = 0
+texture = ExtResource("1_kdbnk")
