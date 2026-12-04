@@ -58,8 +58,3 @@ mesh = SubResource("QuadMesh_8ksrx")
 gravity = Vector3(0, 0, 0)
 scale_amount_curve = SubResource("Curve_qaovu")
 color_ramp = SubResource("Gradient_1baf1")
-
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=143695885]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3028698, -1.7158118)
-light_specular = 0.0
-omni_range = 10.0

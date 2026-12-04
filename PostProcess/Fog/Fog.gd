@@ -4,10 +4,13 @@ signal ink_changed(ink: float, max_ink: float)
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 20.0
+@export var sight := 15.0
 
-@export var max_ink := 100.0
+@export var max_ink := 50000.0
 @export var ink_per_cell := 1.0
+
+@export var see_through = true
+@export var see_through_alpha = 0.95
 
 var cells: int
 var image: Image
@@ -26,7 +29,9 @@ func _ready() -> void:
 	
 	ink = max_ink #set initial ink amount
 	fog_material.set_shader_parameter("boat_sight", sight - 5.0) # sight radius is small when we run out of ink
-		
+	if see_through :
+		fog_material.set_shader_parameter("fog_strength", see_through_alpha)
+			
 func _physics_process(_delta: float) -> void:
 	var camera = get_parent()
 	reveal(camera.boat.global_position)

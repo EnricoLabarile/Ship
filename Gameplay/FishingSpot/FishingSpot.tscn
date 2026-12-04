@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://gv7tajcxt334"]
+
+[ext_resource type="Texture2D" uid="uid://badl0ntiavvor" path="res://Gameplay/FishingSpot/FishingSpot.png" id="1_7ofa5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxc"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("1_7ofa5")
+
+[sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
+
+[node name="FishingSpot" type="Node3D" unique_id=531622689]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=637956312]
+transform = Transform3D(15, 0, 0, 0, -6.556708e-07, 15, 0, -15, -6.556708e-07, 0, 0.17843866, 0)
+material_override = SubResource("StandardMaterial3D_flrxc")
+mesh = SubResource("QuadMesh_8ksrx")
