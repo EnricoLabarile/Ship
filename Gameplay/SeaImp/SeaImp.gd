@@ -8,7 +8,7 @@ const FIREBALL_SCENE := preload("res://Gameplay/SeaImp/FireBall.tscn")
 @export var wait_after_spit := 1.5
 @export var under_time := 2.0
 
-@export var fireball_speed := 0.0
+@export var fireball_speed := 8.0
 @export var fireball_hit_radius := 3.0
 @export var fireball_life := 6.0
 @export var aim_ahead := 0.5

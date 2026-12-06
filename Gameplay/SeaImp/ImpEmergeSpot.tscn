@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://p0wmnd0esks1"]
+
+[ext_resource type="Texture2D" uid="uid://cy1u126vxom1s" path="res://Gameplay/SeaImp/t_seaimp_emergespot_icon.png" id="1_hnc1p"]
+
+[node name="ImpEmergeSpot" type="Marker3D" unique_id=128924337]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1419698613]
+layers = 524288
+pixel_size = 0.5
+billboard = 1
+no_depth_test = true
+texture = ExtResource("1_hnc1p")

@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://cy5a4ylhq4o7g" path="res://Gameplay/SeaImp/fire_ball.gd" id="1_vn3ru"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_8ksrx"]
-radius = 0.6
-height = 1.2
+radius = 2.0
+height = 4.0
+radial_segments = 4
+rings = 1
 
 [node name="FireBall" type="Node3D" unique_id=196797562]
 script = ExtResource("1_vn3ru")

@@ -30,6 +30,6 @@ double_sided = false
 texture = ExtResource("1_kdbnk")
 
 [node name="DarkSpot" type="MeshInstance3D" parent="." unique_id=550121112]
-transform = Transform3D(15, 0, 0, 0, -6.556708e-07, 15, 0, -15, -6.556708e-07, 0, 0.17843866, 0)
+transform = Transform3D(19.785, 0, 0, 0, -8.648298e-07, 19.785, 0, -19.785, -8.648298e-07, 0, 0.17843866, 0)
 material_override = SubResource("StandardMaterial3D_xc8m6")
 mesh = SubResource("QuadMesh_i6k8y")

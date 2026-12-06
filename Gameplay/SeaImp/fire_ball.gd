@@ -15,7 +15,7 @@ func launch (start: Vector3, target: Vector3, speed: float, radius: float, secon
 	life = seconds
 	boat = get_tree().get_first_node_in_group("player")
 	
-func process (delta:float) -> void:
+func _process (delta:float) -> void:
 	time += delta
 	global_position += velocity * delta
 	if time >= life:
@@ -26,6 +26,6 @@ func process (delta:float) -> void:
 	var off := boat.global_position - global_position
 	off.y = 0.0
 	if off.length() < hit_radius:
-		queue_free
+		queue_free()
 		
-		
+	
