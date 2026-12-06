@@ -22,7 +22,6 @@
 [ext_resource type="PackedScene" uid="uid://cuf1xx63jeb6i" path="res://Environment/Terrain/sm_island_spire_02_a.fbx" id="19_age8n"]
 [ext_resource type="PackedScene" uid="uid://dmsq5o3c1m4s0" path="res://Environment/Buildings/sm_bridge_01_a.fbx" id="21_umvct"]
 [ext_resource type="PackedScene" uid="uid://cf7r14cop47cc" path="res://Gameplay/SeaImp/SeaImp.tscn" id="23_56v6n"]
-[ext_resource type="PackedScene" uid="uid://p0wmnd0esks1" path="res://Gameplay/SeaImp/ImpEmergeSpot.tscn" id="23_l8mt4"]
 [ext_resource type="PackedScene" uid="uid://b0ilot863a3iv" path="res://Gameplay/Bomb/Bomb.tscn" id="24_l8mt4"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
@@ -1253,6 +1252,9 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 32, 
 [node name="sm_island_spire_02_a" parent="Landscape" unique_id=645398960 instance=ExtResource("19_age8n")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 0, 24)
 
+[node name="sm_island_spire_02_a3" parent="Landscape" unique_id=943361954 instance=ExtResource("19_age8n")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -44, 0, 88)
+
 [node name="sm_island_spire_02_a2" parent="Landscape" unique_id=574722041 instance=ExtResource("19_age8n")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 92, 0, 24)
 
@@ -1334,23 +1336,10 @@ transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.707
 [node name="sm_bridge_01_a12" parent="." unique_id=711818381 instance=ExtResource("21_umvct")]
 transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 38.343147, 0, 48.56854)
 
-[node name="SeaImp" parent="." unique_id=10141384 instance=ExtResource("23_56v6n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.808, 0, 73.214)
-
-[node name="ImpEmergeSpot" parent="SeaImp" unique_id=128924337 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.999998, 0, -4)
-
-[node name="ImpEmergeSpot2" parent="SeaImp" unique_id=950649059 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.999998, 0, 28)
-
-[node name="ImpEmergeSpot3" parent="SeaImp" unique_id=250948640 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.000002, 0, 28)
-
-[node name="ImpEmergeSpot4" parent="SeaImp" unique_id=1427681716 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9073486e-06, 0, 12)
-
-[node name="ImpEmergeSpot5" parent="SeaImp" unique_id=1099376285 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.000002, 0, -12)
-
 [node name="Bomb" parent="." unique_id=1925778082 instance=ExtResource("24_l8mt4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1721344, 0, 86.26135)
+
+[node name="Dangers" type="Node" parent="." unique_id=641643123]
+
+[node name="SeaImp" parent="Dangers" unique_id=10141384 instance=ExtResource("23_56v6n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.808, 0, 85.214)
