@@ -19,10 +19,15 @@ shader = ExtResource("3_m7pi7")
 shader_parameter/fog_color = Color(0, 0, 0, 1)
 shader_parameter/world_size = 512.0
 shader_parameter/pattern_size = 8.0
+shader_parameter/fog_strength = 1.0
+shader_parameter/boat_spot = Vector2(100000, 10000)
+shader_parameter/boat_sight = 20.0
+shader_parameter/boat_edge = 4.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
 
 [node name="Camera3D" type="Camera3D" unique_id=2078728515]
+cull_mask = 524287
 fov = 30.0
 
 [node name="Outline" type="MeshInstance3D" parent="." unique_id=279742290]
