@@ -1,10 +1,20 @@
 [gd_scene format=3 uid="uid://cf7r14cop47cc"]
 
 [ext_resource type="Texture2D" uid="uid://btuhlv3co0bkb" path="res://Gameplay/SeaImp/t_SeaImp.png" id="1_kdbnk"]
+[ext_resource type="Script" uid="uid://fp546pwrlvxi" path="res://Gameplay/SeaImp/SeaImp.gd" id="1_xc8m6"]
+[ext_resource type="Texture2D" uid="uid://badl0ntiavvor" path="res://Gameplay/FishingSpot/FishingSpot.png" id="2_nqhf5"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xc8m6"]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("2_nqhf5")
+
+[sub_resource type="QuadMesh" id="QuadMesh_i6k8y"]
+
 [node name="SeaImp" type="CharacterBody3D" unique_id=702812648]
+script = ExtResource("1_xc8m6")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1821477289]
 transform = Transform3D(11.325, 0, 0, 0, -4.950315e-07, 11.325, 0, -11.325, -4.950315e-07, 0, 4.0074196, 0)
@@ -18,3 +28,8 @@ pixel_size = 0.08
 billboard = 1
 double_sided = false
 texture = ExtResource("1_kdbnk")
+
+[node name="DarkSpot" type="MeshInstance3D" parent="." unique_id=550121112]
+transform = Transform3D(15, 0, 0, 0, -6.556708e-07, 15, 0, -15, -6.556708e-07, 0, 0.17843866, 0)
+material_override = SubResource("StandardMaterial3D_xc8m6")
+mesh = SubResource("QuadMesh_i6k8y")

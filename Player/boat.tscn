@@ -32,7 +32,7 @@ point_count = 2
 offsets = PackedFloat32Array(0, 0.2369403, 1)
 colors = PackedColorArray(0, 0, 0, 0, 0.57430285, 0.57430285, 0.57430285, 1, 0, 0, 0, 0)
 
-[node name="boat" type="CharacterBody3D" unique_id=973731671]
+[node name="boat" type="CharacterBody3D" unique_id=973731671 groups=["player"]]
 motion_mode = 1
 script = ExtResource("1_q2evh")
 
