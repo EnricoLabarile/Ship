@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-@export var turn_rate := 1.5
+@export var turn_rate := 2.0
 @export var top_speed := 7.0
 @export var acceleration := 5.0
 

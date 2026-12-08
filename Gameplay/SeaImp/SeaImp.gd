@@ -2,11 +2,11 @@ extends CharacterBody3D
 
 const FIREBALL_SCENE := preload("res://Gameplay/SeaImp/FireBall.tscn")
 
-@export var wake_radius := 25.0
-@export var surface_time := 1.5
-@export var wait_before_spit := 1.0
+@export var wake_radius := 15.0
+@export var surface_time := 0.5
+@export var wait_before_spit := 0.5
 @export var wait_after_spit := 1.5
-@export var under_time := 2.0
+@export var under_time := 1.0
 
 @export var fireball_speed := 8.0
 @export var fireball_hit_radius := 3.0
@@ -45,7 +45,7 @@ func pick_spot() -> void:
 	has_target = true
 	
 func swim(delta: float) -> void:
-	global_position.move_toward(swim_target, swim_speed * delta)
+	global_position = global_position.move_toward(swim_target, swim_speed * delta)
 	if global_position.distance_to(swim_target) < 0.01:
 		has_target = false
 		time = 0.0
@@ -116,7 +116,7 @@ func _process(delta: float) -> void:
 				go_under()
 
 		State.UNDER:
-			if has target:
+			if has_target:
 				swim(delta)
 			elif time >= under_time:
 				if boat_is_near():

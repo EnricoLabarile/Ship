@@ -1,8 +1,5 @@
 extends Camera3D
 
-
-
-
 var boat: Node3D
 var offset: Vector3
 var shake_strength := 0.0

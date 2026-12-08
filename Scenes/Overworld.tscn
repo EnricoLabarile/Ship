@@ -40,7 +40,7 @@ albedo_texture = ExtResource("14_76uc8")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_56v6n"]
 resource_local_to_scene = true
-size = Vector3(30, 10, 30)
+size = Vector3(60, 10, 30)
 
 [node name="Node3D" type="Node3D" unique_id=1164691668]
 
@@ -1256,9 +1256,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 32, 
 [node name="sm_island_spire_02_a" parent="Landscape" unique_id=645398960 instance=ExtResource("19_age8n")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 0, 24)
 
-[node name="sm_island_spire_02_a3" parent="Landscape" unique_id=943361954 instance=ExtResource("19_age8n")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -44, 0, 88)
-
 [node name="sm_island_spire_02_a2" parent="Landscape" unique_id=574722041 instance=ExtResource("19_age8n")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 92, 0, 24)
 
@@ -1346,9 +1343,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1721344, 0, 86.26135)
 [node name="Dangers" type="Node" parent="." unique_id=641643123]
 
 [node name="SeaImp" parent="Dangers" unique_id=10141384 instance=ExtResource("23_56v6n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 69.214)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
 shape = SubResource("BoxShape3D_56v6n")
 
 [editable path="Dangers/SeaImp"]
