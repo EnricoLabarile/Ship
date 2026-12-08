@@ -13,6 +13,7 @@ const FIREBALL_SCENE := preload("res://Gameplay/SeaImp/FireBall.tscn")
 @export var fireball_life := 6.0
 @export var aim_ahead := 0.5
 @export var spit_height := 3.0
+@export var swim_speed := 6.0
 
 enum State { HIDDEN, SURFACING, UP, UNDER }
 
@@ -21,9 +22,15 @@ var time := 0.0
 var has_spat := false
 var boat: Node3D
 
+var home := Vector3.ZERO
+var has_target := false
+var swim_target := Vector3.ZERO
+var area_half := Vector3.ZERO
+
 @onready var sprite: Sprite3D = $Sprite3D
 @onready var dark_spot: MeshInstance3D = $DarkSpot
 @onready var body_shape: CollisionShape3D = $CollisionShape3D
+@onready var swim_box: CollisionShape3D = $SwimArea/CollisionShape3D
 
 
 func boat_is_near() -> bool:
@@ -31,6 +38,19 @@ func boat_is_near() -> bool:
 	off.y = 0.0
 	return off.length() <= wake_radius
 	
+func pick_spot() -> void:
+	var x := randf_range(-area_half.x, area_half.x)
+	var z := randf_range(-area_half.z, area_half.z)
+	swim_target = Vector3(home.x + x, global_position.y, home.z + z)
+	has_target = true
+	
+func swim(delta: float) -> void:
+	global_position.move_toward(swim_target, swim_speed * delta)
+	if global_position.distance_to(swim_target) < 0.01:
+		has_target = false
+		time = 0.0
+		
+
 func hide_all() -> void:
 	state = State.HIDDEN
 	time = 0.0
@@ -57,6 +77,7 @@ func go_under() -> void:
 	sprite.visible = false
 	dark_spot.visible = true
 	body_shape.set_deferred("disabled", true)
+	pick_spot()
 	 
 func spit() -> void:
 	var forward: Vector3 = -boat.global_transform.basis.z
@@ -66,10 +87,12 @@ func spit() -> void:
 	get_parent().add_child(ball)
 	ball.launch(start, target, fireball_speed, fireball_hit_radius, fireball_life)
 
-	
 func _ready() -> void:
 	boat = get_tree().get_first_node_in_group("player")
 	hide_all()
+	home = swim_box.global_position
+	var box := swim_box.shape as BoxShape3D
+	area_half = box.size / 2.0 * swim_box.global_transform.basis.get_scale()
 
 func _process(delta: float) -> void:
 	if boat == null:
@@ -93,8 +116,13 @@ func _process(delta: float) -> void:
 				go_under()
 
 		State.UNDER:
-			if time >= under_time:
+			if has target:
+				swim(delta)
+			elif time >= under_time:
 				if boat_is_near():
 					start_surfacing()
 				else:
 					hide_all()
+			
+			
+	

@@ -4,7 +4,7 @@
 
 [node name="ImpEmergeSpot" type="Marker3D" unique_id=128924337]
 
-[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1419698613]
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1419698613 groups=["imp_emerge"]]
 layers = 524288
 pixel_size = 0.5
 billboard = 1

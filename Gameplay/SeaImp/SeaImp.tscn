@@ -13,8 +13,23 @@ albedo_texture = ExtResource("2_nqhf5")
 
 [sub_resource type="QuadMesh" id="QuadMesh_i6k8y"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
+resource_local_to_scene = true
+size = Vector3(30, 10, 30)
+
 [node name="SeaImp" type="CharacterBody3D" unique_id=702812648]
 script = ExtResource("1_xc8m6")
+wake_radius = null
+surface_time = null
+wait_before_spit = null
+wait_after_spit = null
+under_time = null
+fireball_speed = null
+fireball_hit_radius = null
+fireball_life = null
+aim_ahead = null
+spit_height = null
+swim_speed = null
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1821477289]
 transform = Transform3D(11.325, 0, 0, 0, -4.950315e-07, 11.325, 0, -11.325, -4.950315e-07, 0, 4.0074196, 0)
@@ -33,3 +48,14 @@ texture = ExtResource("1_kdbnk")
 transform = Transform3D(19.785, 0, 0, 0, -8.648298e-07, 19.785, 0, -19.785, -8.648298e-07, 0, 0.17843866, 0)
 material_override = SubResource("StandardMaterial3D_xc8m6")
 mesh = SubResource("QuadMesh_i6k8y")
+
+[node name="SwimArea" type="Area3D" parent="." unique_id=20999373]
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SwimArea" unique_id=994384661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.969452, 0)
+shape = SubResource("BoxShape3D_8ksrx")
+debug_color = Color(18.892157, 18.892157, 18.892157, 1)
