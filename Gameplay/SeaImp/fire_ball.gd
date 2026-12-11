@@ -1,10 +1,13 @@
 extends Node3D
 
+@export var hit_shake = 0.5
+@export var hit_shake_time = 0.3
+
 var velocity := Vector3.ZERO
 var hit_radius := 3.0
 var life := 6.0
 var time := 0.0
-var boat: Node3D
+var boat: Node3D 
 
 func launch (start: Vector3, target: Vector3, speed: float, radius: float, seconds: float) -> void:
 	global_position = start
@@ -26,6 +29,8 @@ func _process (delta:float) -> void:
 	var off := boat.global_position - global_position
 	off.y = 0.0
 	if off.length() < hit_radius:
-		queue_free()
+		impact()
 		
-	
+func impact () -> void:
+	queue_free()
+	boat.camera.shake(hit_shake, hit_shake_time)

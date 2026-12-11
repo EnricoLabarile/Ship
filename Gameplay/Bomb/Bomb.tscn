@@ -1,11 +1,92 @@
 [gd_scene format=3 uid="uid://b0ilot863a3iv"]
 
+[ext_resource type="Script" uid="uid://nthj44x62luo" path="res://Gameplay/Bomb/bomb.gd" id="1_f1rqo"]
 [ext_resource type="Texture2D" uid="uid://dqcen74ahcgtc" path="res://Gameplay/Bomb/t_Bomb.png" id="1_lmqui"]
+[ext_resource type="Texture2D" uid="uid://e8un6b8kgtet" path="res://Gameplay/Bomb/t_Bomb_Explosion.png" id="2_kmeqs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1rqo"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fj4ca"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyu6m"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oevl3"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnbcd"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivrb2"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yo0u"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03q2k"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wi14"]
+atlas = ExtResource("2_kmeqs")
+region = Rect2(128, 128, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lmqui"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1rqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fj4ca")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyu6m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oevl3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnbcd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ivrb2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0yo0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03q2k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wi14")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}]
 
 [node name="Bomb" type="Area3D" unique_id=1925778082]
+script = ExtResource("1_f1rqo")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=18157689]
 transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
 offset = Vector2(0, 13.715)
 billboard = 1
 texture = ExtResource("1_lmqui")
+
+[node name="explosion" type="AnimatedSprite3D" parent="." unique_id=2096019683]
+pixel_size = 0.5
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_lmqui")
+frame = 8
+frame_progress = 1.0

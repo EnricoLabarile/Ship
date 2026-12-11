@@ -14,6 +14,7 @@ const FIREBALL_SCENE := preload("res://Gameplay/SeaImp/FireBall.tscn")
 @export var aim_ahead := 0.5
 @export var spit_height := 3.0
 @export var swim_speed := 6.0
+@export var give_up_time := 5.0
 
 enum State { HIDDEN, SURFACING, UP, UNDER }
 
@@ -26,6 +27,7 @@ var home := Vector3.ZERO
 var has_target := false
 var swim_target := Vector3.ZERO
 var area_half := Vector3.ZERO
+var away_time := 0.0
 
 @onready var sprite: Sprite3D = $Sprite3D
 @onready var dark_spot: MeshInstance3D = $DarkSpot
@@ -37,6 +39,10 @@ func boat_is_near() -> bool:
 	var off := boat.global_position - global_position
 	off.y = 0.0
 	return off.length() <= wake_radius
+	
+func boat_in_box() -> bool:
+	var off := boat.global_position - home
+	return absf(off.x) <= area_half.x and absf(off.z) <= area_half.z
 	
 func pick_spot() -> void:
 	var x := randf_range(-area_half.x, area_half.x)
@@ -98,7 +104,14 @@ func _process(delta: float) -> void:
 	if boat == null:
 		return
 
-	time += delta
+	time += delta #timer, we use to time actions
+	
+	if boat_is_near() or boat_in_box():
+		away_time = 0.0
+	else:
+		away_time += delta #second timer,  we use it to check how long since the player has left the area.
+	
+	
 	match state:
 		State.HIDDEN:
 			if boat_is_near():
@@ -119,9 +132,9 @@ func _process(delta: float) -> void:
 			if has_target:
 				swim(delta)
 			elif time >= under_time:
-				if boat_is_near():
+				if boat_is_near() or  boat_in_box():
 					start_surfacing()
-				else:
+				elif away_time >+ give_up_time:
 					hide_all()
 			
 			
