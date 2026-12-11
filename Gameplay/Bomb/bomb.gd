@@ -15,4 +15,4 @@ func _process(delta: float) -> void:
 func explosion() -> void:
 	
 	$explosion.play("explosion")
-	$explosion.animation_finished.connect(get_parent().queue_free)
+	$explosion.animation_finished.connect(queue_free)
