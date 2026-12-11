@@ -22,7 +22,6 @@
 [ext_resource type="PackedScene" uid="uid://cuf1xx63jeb6i" path="res://Environment/Terrain/sm_island_spire_02_a.fbx" id="19_age8n"]
 [ext_resource type="PackedScene" uid="uid://dmsq5o3c1m4s0" path="res://Environment/Buildings/sm_bridge_01_a.fbx" id="21_umvct"]
 [ext_resource type="PackedScene" uid="uid://cf7r14cop47cc" path="res://Gameplay/SeaImp/SeaImp.tscn" id="23_56v6n"]
-[ext_resource type="PackedScene" uid="uid://b0ilot863a3iv" path="res://Gameplay/Bomb/Bomb.tscn" id="24_l8mt4"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
 background_energy_multiplier = 0.5
@@ -38,7 +37,7 @@ albedo_texture = ExtResource("14_76uc8")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_8ksrx"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_56v6n"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_p2q4w"]
 resource_local_to_scene = true
 size = Vector3(60, 10, 30)
 
@@ -1344,9 +1343,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
-shape = SubResource("BoxShape3D_56v6n")
-
-[node name="Bomb" parent="Dangers" unique_id=1925778082 instance=ExtResource("24_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 88)
+shape = SubResource("BoxShape3D_p2q4w")
 
 [editable path="Dangers/SeaImp"]
