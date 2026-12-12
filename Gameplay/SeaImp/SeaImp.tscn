@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cf7r14cop47cc"]
 
 [ext_resource type="Texture2D" uid="uid://btuhlv3co0bkb" path="res://Gameplay/SeaImp/t_SeaImp.png" id="1_kdbnk"]
-[ext_resource type="Script" uid="uid://fp546pwrlvxi" path="res://Gameplay/SeaImp/SeaImp.gd" id="1_xc8m6"]
+[ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="1_xc8m6"]
 [ext_resource type="Texture2D" uid="uid://badl0ntiavvor" path="res://Gameplay/FishingSpot/FishingSpot.png" id="2_nqhf5"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
@@ -48,3 +48,7 @@ monitorable = false
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.969452, 0)
 shape = SubResource("BoxShape3D_8ksrx")
 debug_color = Color(18.892157, 18.892157, 18.892157, 1)
+
+[node name="Health" type="Node" parent="." unique_id=460320372]
+script = ExtResource("1_xc8m6")
+metadata/_custom_type_script = "uid://g40au4wbco4l"

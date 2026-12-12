@@ -1,6 +1,6 @@
 extends Area3D
 
-
+@export var damage := 1
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -16,3 +16,8 @@ func explosion() -> void:
 	
 	$explosion.play("explosion")
 	$explosion.animation_finished.connect(queue_free)
+
+	for body in get_overlapping_bodies():
+		var health = body.get_node_or_null("Health")
+		if health != null:
+			health.take_damage(damage)
