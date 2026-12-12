@@ -75,6 +75,9 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
+size = Vector3(20, 4, 5)
+
 [node name="Bomb" type="Area3D" unique_id=1925778082]
 script = ExtResource("1_f1rqo")
 
@@ -89,3 +92,12 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0
 pixel_size = 0.5
 sprite_frames = SubResource("SpriteFrames_lmqui")
 animation = &"explosion"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=342204840]
+shape = SubResource("BoxShape3D_8ksrx")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1967101706]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+shape = SubResource("BoxShape3D_8ksrx")
+debug_color = Color(0, 0.6, 0.69803923, 1)
