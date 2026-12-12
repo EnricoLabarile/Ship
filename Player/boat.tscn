@@ -62,4 +62,5 @@ color_ramp = SubResource("Gradient_1baf1")
 
 [node name="Health" type="Node" parent="." unique_id=2100049034]
 script = ExtResource("6_gsd6c")
+free_parent = false
 metadata/_custom_type_script = "uid://g40au4wbco4l"
