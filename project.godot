@@ -32,6 +32,9 @@ window/handheld/orientation=1
 [file_customization]
 
 folder_colors={
+"res://Environment/": "green",
+"res://Player/": "blue",
+"res://PostProcess/": "purple",
 "res://Scenes/": "red",
 "res://UI/": "yellow"
 }

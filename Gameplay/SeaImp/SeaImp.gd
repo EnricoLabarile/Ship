@@ -136,6 +136,3 @@ func _process(delta: float) -> void:
 					start_surfacing()
 				elif away_time >+ give_up_time:
 					hide_all()
-			
-			
-	
