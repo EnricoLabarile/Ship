@@ -22,7 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://cuf1xx63jeb6i" path="res://Environment/Terrain/sm_island_spire_02_a.fbx" id="19_age8n"]
 [ext_resource type="PackedScene" uid="uid://dmsq5o3c1m4s0" path="res://Environment/Buildings/sm_bridge_01_a.fbx" id="21_umvct"]
 [ext_resource type="PackedScene" uid="uid://cf7r14cop47cc" path="res://Gameplay/SeaImp/SeaImp.tscn" id="23_56v6n"]
-[ext_resource type="PackedScene" uid="uid://bg3u47rtvhn5f" path="res://Gameplay/Crate/sm_destructible_crate_01_a.fbx" id="23_l8mt4"]
+[ext_resource type="PackedScene" uid="uid://877t6gcj3w7l" path="res://Gameplay/Crate/destructible_crate.tscn" id="23_l8mt4"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
 background_energy_multiplier = 0.5
@@ -38,7 +38,7 @@ albedo_texture = ExtResource("14_76uc8")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_8ksrx"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_7qh7o"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_56v6n"]
 resource_local_to_scene = true
 size = Vector3(60, 10, 30)
 
@@ -1325,16 +1325,16 @@ size = Vector3(16, 12, 16)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.5, 0, 93.5)
 size = Vector3(16, 1, 28)
 
-[node name="sm_bridge_01_a7" parent="." unique_id=1402920540 instance=ExtResource("21_umvct")]
+[node name="sm_bridge_01_a7" parent="Buildings" unique_id=1402920540 instance=ExtResource("21_umvct")]
 transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 10.058877, 0, 20.284275)
 
-[node name="sm_bridge_01_a8" parent="." unique_id=66068328 instance=ExtResource("21_umvct")]
+[node name="sm_bridge_01_a8" parent="Buildings" unique_id=66068328 instance=ExtResource("21_umvct")]
 transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 15.715732, 0, 25.941128)
 
-[node name="sm_bridge_01_a11" parent="." unique_id=1475925742 instance=ExtResource("21_umvct")]
+[node name="sm_bridge_01_a11" parent="Buildings" unique_id=1475925742 instance=ExtResource("21_umvct")]
 transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 32.686295, 0, 42.911686)
 
-[node name="sm_bridge_01_a12" parent="." unique_id=711818381 instance=ExtResource("21_umvct")]
+[node name="sm_bridge_01_a12" parent="Buildings" unique_id=711818381 instance=ExtResource("21_umvct")]
 transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 38.343147, 0, 48.56854)
 
 [node name="Dangers" type="Node" parent="." unique_id=641643123]
@@ -1344,9 +1344,26 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
-shape = SubResource("BoxShape3D_7qh7o")
+shape = SubResource("BoxShape3D_56v6n")
 
-[node name="sm_destructible_crate_01_a" parent="." unique_id=1654031841 instance=ExtResource("23_l8mt4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 56)
+[node name="Crate" parent="." unique_id=1837213971 instance=ExtResource("23_l8mt4")]
+
+[node name="Crate2" parent="." unique_id=338493388 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.564068, 0, 51.384888)
+
+[node name="Crate3" parent="." unique_id=380551739 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.564068, 0, 51.384888)
+
+[node name="Crate5" parent="." unique_id=1106035360 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4359322, 0, 51.384888)
+
+[node name="Crate6" parent="." unique_id=2122574574 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.435932, 0, 51.384888)
+
+[node name="Crate7" parent="." unique_id=1879936748 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -10.435932, 0, 47.384888)
+
+[node name="Crate4" parent="." unique_id=126126925 instance=ExtResource("23_l8mt4")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 1.5640678, 0, 51.384888)
 
 [editable path="Dangers/SeaImp"]

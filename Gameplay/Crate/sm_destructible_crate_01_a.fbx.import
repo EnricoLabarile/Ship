@@ -42,7 +42,6 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:sm_destructible_crate_01_a": {
-"generate/physics": true,
 "physics/shape_type": 3
 }
 }
