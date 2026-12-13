@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://dvcna0xk43fpn" path="res://UI/UserInterface.gd" id="1_njdwo"]
 [ext_resource type="PackedScene" uid="uid://dxki4bnggjju4" path="res://UI/Wheel/wheel.tscn" id="1_pwec2"]
 [ext_resource type="Shader" uid="uid://c3b843mbtenah" path="res://UI/LogBook/Map.gdshader" id="2_b5cu7"]
-[ext_resource type="Texture2D" uid="uid://by15mo5w5lg7d" path="res://Common/Textures/T_Gradient_Linear_01_A.tga" id="3_00ecl"]
+[ext_resource type="Texture2D" uid="uid://bbqabv0tqtktx" path="res://icon.svg" id="3_00ecl"]
 [ext_resource type="PackedScene" uid="uid://d21v81j0n264e" path="res://UI/Crank/Crank.tscn" id="3_u0rg0"]
+[ext_resource type="Texture2D" uid="uid://by15mo5w5lg7d" path="res://Common/Textures/T_Gradient_Linear_01_A.tga" id="4_3n0a0"]
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
 
@@ -26,6 +27,7 @@ script = ExtResource("1_njdwo")
 
 [node name="Menu" type="ColorRect" parent="." unique_id=224406639]
 process_mode = 3
+visible = false
 material = SubResource("CanvasItemMaterial_b5cu7")
 anchors_preset = 5
 anchor_left = 0.5
@@ -37,21 +39,6 @@ offset_bottom = 564.0
 grow_horizontal = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-
-[node name="Node2D" type="Node2D" parent="Menu" unique_id=225996909]
-position = Vector2(-30, -24)
-
-[node name="Inventory_Slot" type="TextureButton" parent="Menu/Node2D" unique_id=514802747]
-z_index = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_right = 40.0
-offset_bottom = 40.0
-grow_horizontal = 2
-texture_normal = ExtResource("3_00ecl")
-ignore_texture_size = true
-stretch_mode = 5
 
 [node name="Map" type="TextureRect" parent="Menu" unique_id=1323099361]
 texture_filter = 1
@@ -67,6 +54,97 @@ offset_bottom = -250.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("ViewportTexture_8ksrx")
+stretch_mode = 5
+
+[node name="CenterContainer" type="CenterContainer" parent="Menu" unique_id=1714200357]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -79.0
+offset_top = -208.93
+offset_right = 79.0
+offset_bottom = -50.929993
+grow_horizontal = 2
+grow_vertical = 0
+offset_transform_enabled = true
+
+[node name="GridContainer" type="GridContainer" parent="Menu/CenterContainer" unique_id=272695547]
+layout_mode = 2
+columns = 3
+
+[node name="TextureButton" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1545180475]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton2" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=800030780]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton3" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=2088979699]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton4" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1911188955]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton5" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=461246918]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton6" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=960474160]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton7" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1080394682]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton8" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=751525961]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TextureButton9" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=950751677]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture_normal = ExtResource("3_00ecl")
+texture_pressed = ExtResource("4_3n0a0")
+ignore_texture_size = true
 stretch_mode = 5
 
 [node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
