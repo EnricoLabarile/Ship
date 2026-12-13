@@ -33,6 +33,7 @@ window/handheld/orientation=1
 
 folder_colors={
 "res://Environment/": "green",
+"res://Gameplay/": "pink",
 "res://Player/": "blue",
 "res://PostProcess/": "purple",
 "res://Scenes/": "red",

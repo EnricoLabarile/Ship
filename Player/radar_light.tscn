@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://bhb7rai2yt5qb"]
 
 [ext_resource type="PackedScene" uid="uid://bo5lb3mdptu0b" path="res://Player/sm_boat_radarlight_01_a.fbx" id="1_gocai"]
+[ext_resource type="Script" uid="uid://b7yt02bv41jqb" path="res://Player/radar_light.gd" id="1_hbjgl"]
 
 [node name="RadarLight" type="Node3D" unique_id=128020108]
+script = ExtResource("1_hbjgl")
 
 [node name="sm_boat_radarlight_01_a" parent="." unique_id=1893873736 instance=ExtResource("1_gocai")]

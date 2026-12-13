@@ -2,7 +2,7 @@ extends Control
 
 const BOMB_SCENE =  preload("res://Gameplay/Bomb/Bomb.tscn")
 
-@export var cooldown_time := 1.0
+@export var cooldown_time := 2.0
 
 var cooldown_left := 0.0
 

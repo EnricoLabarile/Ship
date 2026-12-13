@@ -1,7 +1,7 @@
 extends Area3D
 
 @export var damage := 1
-@export var timer := 3.0
+@export var timer := 2.0
 
 
 # Called when the node enters the scene tree for the first time.
