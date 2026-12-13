@@ -40,10 +40,10 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
-"materials": {
-"@MATERIAL:0": {
-"use_external/enabled": true,
-"use_external/path": "uid://crokhq21l62kb"
+"nodes": {
+"PATH:sm_beach_corner_out_16x16": {
+"generate/physics": true,
+"physics/shape_type": 2
 }
 }
 }

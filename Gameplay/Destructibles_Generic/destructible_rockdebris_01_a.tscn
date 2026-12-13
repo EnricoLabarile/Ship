@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://vusw2nkeke74"]
+
+[ext_resource type="PackedScene" uid="uid://bl0ttoaa78sw" path="res://Environment/Terrain/sm_island_arch_blocker_destructible.fbx" id="1_ahxse"]
+[ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="2_hbnib"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
+size = Vector3(15.065, 8.335, 9.425)
+
+[node name="DestructibleRockdebris01A" type="StaticBody3D" unique_id=1284628461]
+
+[node name="sm_island_arch_blocker_destructible" parent="." unique_id=411738396 instance=ExtResource("1_ahxse")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1529835069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.5015137)
+shape = SubResource("BoxShape3D_8ksrx")
+
+[node name="Health" type="Node" parent="." unique_id=1045064492]
+script = ExtResource("2_hbnib")
+max_health = 1
+metadata/_custom_type_script = "uid://g40au4wbco4l"

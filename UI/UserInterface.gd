@@ -22,8 +22,10 @@ func show_ink(ink: float, max_ink: float) -> void:
 
 func toggle_menu() -> void:
 	menu.visible = not menu.visible
+	get_tree().paused = menu.visible
 	var fog = get_tree().get_first_node_in_group("fog")
 	map.material.set_shader_parameter("fog_tex", fog.texture)
+	
 
 func rudder() -> float:
 	return wheel.rudder()
