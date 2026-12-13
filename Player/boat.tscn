@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://xs8ebrvv0sg7" path="res://Player/sm_boat_main_01_a.fbx" id="1_0x57a"]
 [ext_resource type="Script" uid="uid://dmp2heldxjwln" path="res://Player/boat.gd" id="1_q2evh"]
+[ext_resource type="PackedScene" uid="uid://bhb7rai2yt5qb" path="res://Player/radar_light.tscn" id="2_4lmxn"]
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
 [ext_resource type="Script" uid="uid://dqso0yp6na1o7" path="res://Camera/boat_camera.gd" id="4_qf1ll"]
 [ext_resource type="Texture2D" uid="uid://cnkvwh3qbueh3" path="res://Player/Boat_Wake_01_A.png" id="5_1baf1"]
@@ -36,6 +37,9 @@ colors = PackedColorArray(0, 0, 0, 0, 0.57430285, 0.57430285, 0.57430285, 1, 0, 
 [node name="boat" type="CharacterBody3D" unique_id=973731671 groups=["player"]]
 motion_mode = 1
 script = ExtResource("1_q2evh")
+
+[node name="RadarLight" parent="." unique_id=128020108 instance=ExtResource("2_4lmxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.044995, 0)
 
 [node name="model" parent="." unique_id=1722030060 instance=ExtResource("1_0x57a")]
 

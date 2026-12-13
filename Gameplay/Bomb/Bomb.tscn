@@ -76,7 +76,7 @@ animations = [{
 }]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
-size = Vector3(20, 4, 5)
+size = Vector3(18, 4, 5)
 
 [node name="Bomb" type="Area3D" unique_id=1925778082]
 script = ExtResource("1_f1rqo")
