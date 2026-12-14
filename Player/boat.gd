@@ -9,8 +9,8 @@ extends CharacterBody3D
 @export var bob_height := 0.05
 @export var wave_period := 3.0
 
-@export var turn_tilt_degrees := 15.0
-@export var tilt_speed := 3.0
+@export var turn_tilt_degrees := 20.0
+@export var tilt_speed := 1.0
 
 @export var bump_shake := 0.4
 @export var bump_shake_time := 0.25
@@ -20,6 +20,7 @@ extends CharacterBody3D
 @onready var wake: CPUParticles3D = $Wake
 @onready var camera = $Camera3D
 
+@onready var current: WaterCurrent = get_node_or_null("WaterCurrent")
 
 var ui
 var speed := 0.0
@@ -57,6 +58,10 @@ func move(delta: float) -> void:
 		throttle = ui.throttle()
 	speed = move_toward(speed, top_speed * throttle, acceleration * delta)
 	velocity = -transform.basis.z * speed
+	
+	if current != null:
+		velocity += current.push
+		
 	move_and_slide()
 	
 	var touching := get_slide_collision_count() > 0

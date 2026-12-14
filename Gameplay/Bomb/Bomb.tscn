@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://nthj44x62luo" path="res://Gameplay/Bomb/bomb.gd" id="1_f1rqo"]
 [ext_resource type="Texture2D" uid="uid://dqcen74ahcgtc" path="res://Gameplay/Bomb/t_Bomb.png" id="1_lmqui"]
 [ext_resource type="Texture2D" uid="uid://e8un6b8kgtet" path="res://Gameplay/Bomb/t_Bomb_Explosion.png" id="2_kmeqs"]
+[ext_resource type="Script" uid="uid://bqa06wtc2d1ad" path="res://Gameplay/00_Modules/current/Current.gd" id="4_fj4ca"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f1rqo"]
 atlas = ExtResource("2_kmeqs")
@@ -101,3 +102,8 @@ debug_color = Color(0, 0.6, 0.69803923, 1)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 shape = SubResource("BoxShape3D_8ksrx")
 debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="WaterCurrent" type="Node" parent="." unique_id=1111295886]
+script = ExtResource("4_fj4ca")
+strength = 5.0
+metadata/_custom_type_script = "uid://bqa06wtc2d1ad"
