@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Haptics="*uid://cxekskfyix3l"
 CurrentManager="*uid://cs38hluccyoao"
+Sfx="*uid://dac2u385nnohh"
 
 [display]
 

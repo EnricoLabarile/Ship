@@ -40,6 +40,7 @@ func _gui_input(event: InputEvent) -> void:
 		if cooldown_left > 0.0:
 			return
 		spawn_bomb()
+		Sfx.ui_click()
 		press_animation()
 		Haptics.snap()
 		cooldown_left = cooldown_time

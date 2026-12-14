@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cke8gwv00vy2b"]
+
+[ext_resource type="AudioStream" uid="uid://dbt6pys88xhpm" path="res://Audio/SFX/UI_Click_01.ogg" id="1_g4ceu"]
+[ext_resource type="Script" uid="uid://dac2u385nnohh" path="res://Audio/SFX/Sfx.gd" id="1_rri7y"]
+[ext_resource type="AudioStream" uid="uid://dr6luxepquynd" path="res://Audio/SFX/Logbook_01.ogg" id="2_b8ac7"]
+
+[node name="Sfx" type="Node" unique_id=547465271]
+script = ExtResource("1_rri7y")
+
+[node name="UI_Click_01" type="AudioStreamPlayer" parent="." unique_id=1441225213]
+stream = ExtResource("1_g4ceu")
+
+[node name="UI_Logbook_01" type="AudioStreamPlayer" parent="." unique_id=2034430716]
+stream = ExtResource("2_b8ac7")

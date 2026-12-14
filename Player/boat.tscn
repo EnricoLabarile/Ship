@@ -68,5 +68,4 @@ metadata/_custom_type_script = "uid://g40au4wbco4l"
 
 [node name="WaterCurrent" type="Node" parent="." unique_id=2077147769]
 script = ExtResource("7_4lmxn")
-strength = 3.0
 metadata/_custom_type_script = "uid://bqa06wtc2d1ad"
