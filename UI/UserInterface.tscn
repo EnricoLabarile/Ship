@@ -173,6 +173,7 @@ offset_right = -57.000153
 offset_bottom = -57.0
 grow_horizontal = 0
 grow_vertical = 0
+cooldown_time = null
 
 [node name="Crank" parent="." unique_id=1397255201 instance=ExtResource("3_u0rg0")]
 anchors_preset = 3
