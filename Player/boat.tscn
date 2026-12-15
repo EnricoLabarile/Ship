@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://bqa06wtc2d1ad" path="res://Gameplay/00_Modules/current/Current.gd" id="7_4lmxn"]
 [ext_resource type="Script" uid="uid://dgfbpgpce8vlq" path="res://Player/boat_sfx.gd" id="8_apfdx"]
 [ext_resource type="AudioStream" uid="uid://bpdaqfg03lvsk" path="res://Audio/SFX/Boat_Bump_01.ogg" id="9_e585q"]
+[ext_resource type="AudioStream" uid="uid://381qysqdxo5o" path="res://Audio/SFX/Engine_Revving_02.ogg" id="10_e585q"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
 radius = 1.6713867
@@ -78,3 +79,6 @@ script = ExtResource("8_apfdx")
 
 [node name="Boat_Bump" type="AudioStreamPlayer" parent="boat_sfx" unique_id=1093162572]
 stream = ExtResource("9_e585q")
+
+[node name="Boat_Engine_Revving" type="AudioStreamPlayer" parent="boat_sfx" unique_id=758587272]
+stream = ExtResource("10_e585q")

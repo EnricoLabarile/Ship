@@ -59,6 +59,9 @@ func move(delta: float) -> void:
 	if ui != null:
 		throttle = ui.throttle()
 	speed = move_toward(speed, top_speed * throttle, acceleration * delta)
+	
+	boat_sfx.engine_revving(throttle, delta)
+	
 	velocity = -transform.basis.z * speed
 	
 	if current != null:
