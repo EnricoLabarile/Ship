@@ -76,6 +76,8 @@ metadata/_custom_type_script = "uid://bqa06wtc2d1ad"
 
 [node name="boat_sfx" type="Node" parent="." unique_id=830706968]
 script = ExtResource("8_apfdx")
+engine_fade_time = 5.0
+engine_volume = 0.3
 
 [node name="Boat_Bump" type="AudioStreamPlayer" parent="boat_sfx" unique_id=1093162572]
 stream = ExtResource("9_e585q")

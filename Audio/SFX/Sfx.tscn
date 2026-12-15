@@ -16,3 +16,5 @@ stream = ExtResource("2_b8ac7")
 
 [node name="UI_Crank_01" type="AudioStreamPlayer" parent="." unique_id=1788305459]
 stream = ExtResource("4_1juvx")
+volume_db = -20.0
+pitch_scale = 0.7
