@@ -22,6 +22,8 @@ extends CharacterBody3D
 
 @onready var current: WaterCurrent = get_node_or_null("WaterCurrent")
 
+@onready var sfx: boat_sfx = $boat_sfx
+
 var ui
 var speed := 0.0
 var height := 0.0
@@ -32,6 +34,8 @@ var rudder_now := 0.0
 var tilt := 0.0
 
 var was_touching := false #needed for screenshake
+
+
 
 func _ready() -> void:
 	
@@ -67,6 +71,8 @@ func move(delta: float) -> void:
 	var touching := get_slide_collision_count() > 0
 	if touching and not was_touching and speed > top_speed * 0.2:
 		camera.shake(bump_shake * speed / top_speed, bump_shake_time)
+		$boat_sfx.bump_player
+		
 	was_touching = touching
 	
 	position.y = height
