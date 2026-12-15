@@ -25,6 +25,7 @@ func toggle_menu() -> void:
 	get_tree().paused = menu.visible
 	var fog = get_tree().get_first_node_in_group("fog")
 	map.material.set_shader_parameter("fog_tex", fog.texture)
+	
 	Haptics.buzz()
 	Sfx.ui_logbook()
 
@@ -33,6 +34,7 @@ func rudder() -> float:
 	
 func throttle() -> float:
 	return crank.throttle()
+	
 	
 
 	

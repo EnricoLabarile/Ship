@@ -30,8 +30,10 @@ func _gui_input(event: InputEvent) -> void:
 		var snapped_now := absf(snapped_angle()) >= max_angle
 		if snapped_now and not was_snapped:
 			Haptics.snap()
+			Sfx.ui_crank()
 		elif not snapped_now:
 			Haptics.buzz()
+			
 		was_snapped = snapped_now
 		
 func throttle() -> float:
