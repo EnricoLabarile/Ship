@@ -1,0 +1,83 @@
+[gd_resource type="VisualShader" format=3 uid="uid://beobooc7324lj"]
+
+[ext_resource type="Texture2D" uid="uid://b37lk7aoa5gtb" path="res://Environment/Terrain/T_Cliff_01_C.png" id="1_gtbig"]
+[ext_resource type="Texture2D" uid="uid://dhlr6pjnpohr8" path="res://Environment/Terrain/t_grass_01_a.tga" id="2_dremj"]
+
+[sub_resource type="VisualShaderNodeTransformVecMult" id="VisualShaderNodeTransformVecMult_gtbig"]
+
+[sub_resource type="VisualShaderNodeVectorDecompose" id="VisualShaderNodeVectorDecompose_dremj"]
+
+[sub_resource type="VisualShaderNodeVectorCompose" id="VisualShaderNodeVectorCompose_ktm3h"]
+op_type = 0
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_e7iaf"]
+operator = 3
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_j4haj"]
+parameter_name = "Tex_Scale"
+default_value_enabled = true
+default_value = 465.129
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_gtbig"]
+parameter_name = "Tex_Grass"
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_mn4vv"]
+texture = ExtResource("1_gtbig")
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_jpa7t"]
+output_port_for_preview = 0
+expanded_output_ports = [0]
+source = 5
+texture = ExtResource("2_dremj")
+
+[sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_q7vdu"]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_2vkad"]
+expanded_output_ports = [0]
+input_name = "color"
+
+[sub_resource type="VisualShaderNodeFloatFunc" id="VisualShaderNodeFloatFunc_gtbig"]
+function = 12
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_rbpi7"]
+input_name = "vertex"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_aej1g"]
+expanded_output_ports = [0]
+input_name = "inv_view_matrix"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_et7mn"]
+output_port_for_preview = 0
+input_name = "color"
+
+[resource]
+nodes/vertex/5/node = SubResource("VisualShaderNodeInput_et7mn")
+nodes/vertex/5/position = Vector2(-208, 688)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_mn4vv")
+nodes/fragment/2/position = Vector2(-272, -16)
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture_jpa7t")
+nodes/fragment/3/position = Vector2(-320, 336)
+nodes/fragment/4/node = SubResource("VisualShaderNodeMix_q7vdu")
+nodes/fragment/4/position = Vector2(32, 320)
+nodes/fragment/5/node = SubResource("VisualShaderNodeInput_2vkad")
+nodes/fragment/5/position = Vector2(-368, 1024)
+nodes/fragment/6/node = SubResource("VisualShaderNodeFloatFunc_gtbig")
+nodes/fragment/6/position = Vector2(53.672253, 842.06213)
+nodes/fragment/7/node = SubResource("VisualShaderNodeInput_rbpi7")
+nodes/fragment/7/position = Vector2(-1760, 272)
+nodes/fragment/8/node = SubResource("VisualShaderNodeInput_aej1g")
+nodes/fragment/8/position = Vector2(-1744, 160)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTransformVecMult_gtbig")
+nodes/fragment/10/position = Vector2(-1344, 160)
+nodes/fragment/11/node = SubResource("VisualShaderNodeVectorDecompose_dremj")
+nodes/fragment/11/position = Vector2(-1152, 160)
+nodes/fragment/12/node = SubResource("VisualShaderNodeVectorCompose_ktm3h")
+nodes/fragment/12/position = Vector2(-880, 160)
+nodes/fragment/13/node = SubResource("VisualShaderNodeFloatOp_e7iaf")
+nodes/fragment/13/position = Vector2(-640, 144)
+nodes/fragment/14/node = SubResource("VisualShaderNodeFloatParameter_j4haj")
+nodes/fragment/14/position = Vector2(-1136, 400)
+nodes/fragment/15/node = SubResource("VisualShaderNodeTexture2DParameter_gtbig")
+nodes/fragment/15/position = Vector2(-704, 496)
+nodes/fragment/connections = PackedInt32Array(2, 0, 4, 0, 3, 0, 4, 1, 4, 0, 0, 0, 5, 1, 6, 0, 6, 0, 4, 2, 7, 0, 10, 1, 8, 0, 10, 0, 10, 0, 11, 0, 12, 0, 13, 0, 14, 0, 13, 1, 13, 0, 3, 0, 11, 2, 12, 1, 11, 0, 12, 0, 15, 0, 3, 2)
