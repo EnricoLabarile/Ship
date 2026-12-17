@@ -4,13 +4,13 @@ signal ink_changed(ink: float, max_ink: float)
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 20.0
+@export var sight := 30.0
 
 @export var max_ink := 50000.0
 @export var ink_per_cell := 1.0
 
 @export var see_through = true
-@export var see_through_alpha = 0.95
+@export var see_through_alpha = 0.90
 
 var cells: int
 var image: Image

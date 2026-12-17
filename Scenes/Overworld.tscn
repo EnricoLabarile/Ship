@@ -51,10 +51,10 @@ size = Vector3(60, 10, 30)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 0, 76)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1402708609]
-transform = Transform3D(-0.3885053, -0.8505457, -0.35445145, -0.62607145, -0.038585097, 0.7788104, -0.67609036, 0.524484, -0.5175119, 0, 60, 0)
+transform = Transform3D(-0.6616241, -0.5022756, -0.556752, -0.6260714, -0.0385851, 0.77881044, -0.41265988, 0.86384636, -0.2889316, 0, 60, 0)
 light_specular = 0.0
 shadow_enabled = true
-shadow_opacity = 0.4
+shadow_opacity = 0.7
 directional_shadow_mode = 0
 directional_shadow_max_distance = 300.0
 

@@ -48,9 +48,9 @@ transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 
 shape = SubResource("CapsuleShape3D_flrxc")
 
 [node name="Camera3D" parent="." unique_id=2078728515 instance=ExtResource("2_qo7r5")]
-transform = Transform3D(1, 0, 0, 0, 0.51380605, 0.85790646, 0, -0.85790646, 0.51380605, 0, 91.08313, 54.02088)
+transform = Transform3D(1, 0, 0, 0, 0.51380605, 0.85790646, 0, -0.85790646, 0.51380605, 0, 135.85304, 80.83389)
 top_level = true
-fov = 50.0
+fov = 40.0
 size = 92.152
 near = 0.101
 script = ExtResource("4_qf1ll")
