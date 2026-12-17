@@ -105,5 +105,5 @@ debug_color = Color(0, 0.6, 0.69803923, 1)
 
 [node name="WaterCurrent" type="Node" parent="." unique_id=1111295886]
 script = ExtResource("4_fj4ca")
-strength = 5.0
+strength = 0.1
 metadata/_custom_type_script = "uid://bqa06wtc2d1ad"

@@ -1323,6 +1323,22 @@ size = Vector3(8, 8, 16)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 3.5, 61.5)
 size = Vector3(12, 8, 12)
 
+[node name="CSGBox3D21" type="CSGBox3D" parent="Buildings" unique_id=898752906]
+transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, -11.099487, 25.696106, 132.27063)
+size = Vector3(12, 31.813599, 12)
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="Buildings" unique_id=576568202]
+transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, 19.994534, 25.696106, 132.27063)
+size = Vector3(12, 31.813599, 12)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="Buildings" unique_id=652444452]
+transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, 14.833101, 25.695984, 149.5481)
+size = Vector3(12, 31.813599, 12)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="Buildings" unique_id=792245299]
+transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, -21.212788, 15.091492, 131.9281)
+size = Vector3(12, 31.813599, 12)
+
 [node name="CSGBox3D17" type="CSGBox3D" parent="Buildings" unique_id=1990978486]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 269.5, 3.5, -262.5)
 size = Vector3(12, 8, 12)
