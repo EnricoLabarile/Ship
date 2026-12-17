@@ -1,8 +1,8 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://w13crk325fm2"]
 
-[ext_resource type="VisualShader" path="res://Environment/Terrain/Terrain_Shader.tres" id="1_shader"]
-[ext_resource type="Texture2D" uid="uid://b37lk7aoa5gtb" path="res://Environment/Terrain/T_Cliff_01_C.png" id="2_cliff"]
+[ext_resource type="Shader" uid="uid://beobooc7324lj" path="res://Environment/Terrain/Terrain_Shader.tres" id="1_shader"]
 
 [resource]
+render_priority = 0
 shader = ExtResource("1_shader")
-shader_parameter/cliff_texture = ExtResource("2_cliff")
+shader_parameter/Tex_Scale = 32.0
