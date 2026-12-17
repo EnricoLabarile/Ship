@@ -77,7 +77,8 @@ output_port_for_preview = 0
 input_name = "color"
 
 [resource]
-modes/diffuse = 1
+modes/diffuse = 3
+modes/specular = 2
 nodes/vertex/5/node = SubResource("VisualShaderNodeInput_et7mn")
 nodes/vertex/5/position = Vector2(-208, 688)
 nodes/fragment/0/position = Vector2(1104, 368)

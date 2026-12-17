@@ -18,9 +18,8 @@ uniform float fog_strength : hint_range(0.0,1.0) = 1.0;
 
 // below values are used to sample scene color and darken it, rather than the fog being a semi-transaprent black veil
 uniform sampler2D screen_tex : hint_screen_texture, filter_linear; 
-uniform vec4 fog_dark : source_color = vec4(0.0, 0.0, 0.0, 1.0);
-uniform vec4 fog_light : source_color = vec4(0.35, 0.35, 0.35, 1.0);
-uniform float fog_gamma : hint_range(0.2, 3.0) = 1.0;
+uniform float fog_brightness : hint_range(0.0, 5.0) = 1.0;
+uniform float fog_contrast : hint_range(0.2, 4.0) = 1.0;
 uniform bool use_remap = false;
 
 //values to define a radius around the boat (with no fog)
@@ -48,13 +47,11 @@ vec2 map_uv = (water.xz + world_size / 2.0) / world_size;
 float amount = texture (fog_tex, map_uv).r;
 amount *= smoothstep(boat_sight-boat_edge, boat_sight, distance (water.xz, boat_spot));
 if (use_remap) {
-	vec3 scene = texture (screen_tex, SCREEN_UV).rgb;
-	float light = dot (scene, vec3(0.299,0.577,0.114));
-	light = pow (light, fog_gamma);
-	vec3 fogged = mix(fog_dark.rgb, fog_light.rgb, light);
-	vec3 scene_linear = pow (scene, vec3(2.2));
-	ALBEDO =  mix (scene_linear, fogged, amount);
-	ALPHA = 1.0;
+	vec3 scene = texture(screen_tex, SCREEN_UV).rgb;
+	float light = max(dot(scene, vec3(0.299, 0.587, 0.114)), 0.001);
+	float keep = (1.0 - fog_strength) * fog_brightness * pow(light, fog_contrast - 1.0);
+	keep = min(keep, 1.0);
+	ALPHA = amount * (1.0 - keep);
 	} else {
 		
 	ALPHA = amount * fog_strength;		

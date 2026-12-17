@@ -37,8 +37,10 @@ ssao_intensity = 4.29
 albedo_texture = ExtResource("14_76uc8")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_8ksrx"]
+subdivide_width = 127
+subdivide_depth = 127
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_qb14k"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_7qh7o"]
 resource_local_to_scene = true
 size = Vector3(60, 10, 30)
 
@@ -138,6 +140,11 @@ material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Landscape/Terrain_Grid" unique_id=1436007095]
+transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 128)
+mesh = SubResource("PlaneMesh_8ksrx")
+surface_material_override/0 = ExtResource("3_36n5q")
+
+[node name="MeshInstance3D20" type="MeshInstance3D" parent="Landscape/Terrain_Grid" unique_id=1592586117]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 128)
 mesh = SubResource("PlaneMesh_8ksrx")
 surface_material_override/0 = ExtResource("3_36n5q")
@@ -1364,7 +1371,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
-shape = SubResource("BoxShape3D_qb14k")
+shape = SubResource("BoxShape3D_7qh7o")
 
 [node name="Crate2" parent="." unique_id=338493388 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.99470013, 0, 0.10281912, 0, 1, 0, -0.10281912, 0, 0.99470013, 9.40114, 0, 54.3183)

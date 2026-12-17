@@ -1,11 +1,13 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://3wjdglnevhof"]
 
-[ext_resource type="Shader" uid="uid://cclcchff1hryd" path="res://Environment/Sea/Sea.gdshader" id="1_846d8"]
-[ext_resource type="Texture2D" uid="uid://ss5wtwlyrp3g" path="res://Environment/Sea/T_Sea_Waves_01_C.png" id="2_5b4wa"]
+[ext_resource type="Shader" uid="uid://ce8g0wedqwuey" path="res://Environment/Sea/Sea_Shader.tres" id="1_846d8"]
 
 [resource]
 render_priority = 0
 shader = ExtResource("1_846d8")
-shader_parameter/sea_texture = ExtResource("2_5b4wa")
-shader_parameter/tile_size = 32.0
-shader_parameter/scroll = Vector2(0.5, 0.2)
+shader_parameter/wave_1_scale = 0.15
+shader_parameter/wave_1_speed = 1.0
+shader_parameter/wave_2_scale = 0.5
+shader_parameter/wave_2_speed = 1.7
+shader_parameter/wave_mix_amount = 0.5
+shader_parameter/wave_height = 0.08
