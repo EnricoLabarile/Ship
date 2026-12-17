@@ -24,11 +24,10 @@
 [ext_resource type="PackedScene" uid="uid://dmsq5o3c1m4s0" path="res://Environment/Buildings/sm_bridge_01_a.fbx" id="21_umvct"]
 [ext_resource type="PackedScene" uid="uid://cf7r14cop47cc" path="res://Gameplay/SeaImp/SeaImp.tscn" id="23_56v6n"]
 [ext_resource type="PackedScene" uid="uid://877t6gcj3w7l" path="res://Gameplay/Crate/destructible_crate.tscn" id="23_l8mt4"]
+[ext_resource type="PackedScene" uid="uid://7rwkqj8wqql2" path="res://Environment/Buildings/sm_tower_01_a.fbx" id="25_7qh7o"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
-background_energy_multiplier = 0.5
-
-[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_flrxc"]
+ssao_intensity = 4.29
 
 [sub_resource type="Compositor" id="Compositor_r8b4n"]
 
@@ -39,7 +38,7 @@ albedo_texture = ExtResource("14_76uc8")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_8ksrx"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_l8mt4"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_qb14k"]
 resource_local_to_scene = true
 size = Vector3(60, 10, 30)
 
@@ -54,13 +53,12 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 transform = Transform3D(-0.6616241, -0.5022756, -0.556752, -0.6260714, -0.0385851, 0.77881044, -0.41265988, 0.86384636, -0.2889316, 0, 60, 0)
 light_specular = 0.0
 shadow_enabled = true
-shadow_opacity = 0.7
+shadow_opacity = 0.9
 directional_shadow_mode = 0
 directional_shadow_max_distance = 300.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="DirectionalLight3D" unique_id=1471699721]
 environment = SubResource("Environment_qaovu")
-camera_attributes = SubResource("CameraAttributesPractical_flrxc")
 compositor = SubResource("Compositor_r8b4n")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=713435295]
@@ -895,7 +893,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -416, 0, 192)
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -384, 0, 224)
 
 [node name="DestructibleRockdebris01A" parent="Landscape/Terrain_Grid" unique_id=1284628461 instance=ExtResource("15_l8mt4")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 80, 0, -48)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 80, 0, -48)
 
 [node name="sm_island_corner_in_32x78" parent="Landscape/Terrain_Grid" unique_id=2071575680 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -416, 0, 352)
@@ -970,7 +968,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -64,
 transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, -24, 0, 40)
 
 [node name="sm_island_spire_03_a2" parent="Landscape/Terrain_Grid" unique_id=734712966 instance=ExtResource("15_ex1te")]
-transform = Transform3D(-0.9999998, 0, 8.742276e-08, 0, 1, 0, -8.742276e-08, 0, -0.9999998, 40, 0, -8)
+transform = Transform3D(-0.9999998, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -0.9999998, 40, 0, -8)
 
 [node name="sm_island_spire_03_a5" parent="Landscape/Terrain_Grid" unique_id=1500426990 instance=ExtResource("15_ex1te")]
 transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 8, 0, 16)
@@ -1228,7 +1226,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -400)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -120, 0, -72)
 
 [node name="sm_island_corner_in_16x17" parent="Landscape/Terrain_Grid" unique_id=501175490 instance=ExtResource("9_36n5q")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 40, 0, -24)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 40, 0, -24)
 
 [node name="sm_island_corner_in_16x24" parent="Landscape/Terrain_Grid" unique_id=1567292834 instance=ExtResource("9_36n5q")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -152, 0, 232)
@@ -1311,10 +1309,6 @@ size = Vector3(8, 12, 8)
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 7.5, 17.5, 15.5)
 size = Vector3(8, 12, 8)
 
-[node name="CSGBox3D10" type="CSGBox3D" parent="Buildings" unique_id=1050676080]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.5, 27.5, -18.5)
-size = Vector3(12, 32, 12)
-
 [node name="CSGBox3D8" type="CSGBox3D" parent="Buildings" unique_id=222986238]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.5, 3.5, 59.5)
 size = Vector3(8, 8, 16)
@@ -1370,7 +1364,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
-shape = SubResource("BoxShape3D_l8mt4")
+shape = SubResource("BoxShape3D_qb14k")
 
 [node name="Crate2" parent="." unique_id=338493388 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.99470013, 0, 0.10281912, 0, 1, 0, -0.10281912, 0, 0.99470013, 9.40114, 0, 54.3183)
@@ -1389,5 +1383,8 @@ transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70
 
 [node name="Crate4" parent="." unique_id=126126925 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.995734, 0, -0.09227049, 0, 1, 0, 0.09227049, 0, 0.995734, 1.5640678, 0, 51.384888)
+
+[node name="sm_tower_01_a" parent="." unique_id=623023666 instance=ExtResource("25_7qh7o")]
+transform = Transform3D(-0.9998601, 0, 0.01672747, 0, 1, 0, -0.01672747, 0, -0.9998601, 47.60075, 14.143557, -15.761108)
 
 [editable path="Dangers/SeaImp"]
