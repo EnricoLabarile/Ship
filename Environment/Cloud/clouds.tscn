@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cq2pet7g7tagx"]
+
+[ext_resource type="Script" uid="uid://b3emesylisiug" path="res://Environment/Cloud/clouds.gd" id="1_fagtn"]
+[ext_resource type="Texture2D" uid="uid://8y3ahjnkc2a5" path="res://Environment/Cloud/cloud_1.png" id="2_875sf"]
+[ext_resource type="Texture2D" uid="uid://doca11bjgscjg" path="res://Environment/Cloud/cloud_2.png" id="3_yv1xf"]
+[ext_resource type="Texture2D" uid="uid://4wtx2ai8bqr2" path="res://Environment/Cloud/cloud_3.png" id="4_rymry"]
+
+[node name="Clouds" type="Node3D" unique_id=1896351213]
+script = ExtResource("1_fagtn")
+cloud_textures = Array[Texture2D]([ExtResource("2_875sf"), ExtResource("3_yv1xf"), ExtResource("4_rymry")])

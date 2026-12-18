@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
+[ext_resource type="PackedScene" uid="uid://cq2pet7g7tagx" path="res://Environment/Cloud/clouds.tscn" id="5_1pd6u"]
 [ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="5_p68c8"]
 [ext_resource type="PackedScene" uid="uid://ej51a83cgjnk" path="res://Environment/Terrain/sm_island_corner_in_32x32.fbx" id="6_vd8s3"]
 [ext_resource type="PackedScene" uid="uid://4ckd2aes8hrm" path="res://Environment/Terrain/sm_island_edge_16x16.fbx" id="7_vd8s3"]
@@ -25,6 +26,7 @@
 [ext_resource type="PackedScene" uid="uid://cf7r14cop47cc" path="res://Gameplay/SeaImp/SeaImp.tscn" id="23_56v6n"]
 [ext_resource type="PackedScene" uid="uid://877t6gcj3w7l" path="res://Gameplay/Crate/destructible_crate.tscn" id="23_l8mt4"]
 [ext_resource type="PackedScene" uid="uid://7rwkqj8wqql2" path="res://Environment/Buildings/sm_tower_01_a.fbx" id="25_7qh7o"]
+[ext_resource type="PackedScene" uid="uid://ba43mhoed6mmb" path="res://Environment/Terrain/sm_island_debris_01_A.fbx" id="26_qb14k"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
 ssao_intensity = 4.29
@@ -40,7 +42,7 @@ albedo_texture = ExtResource("14_76uc8")
 subdivide_width = 127
 subdivide_depth = 127
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_7qh7o"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_1pd6u"]
 resource_local_to_scene = true
 size = Vector3(60, 10, 30)
 
@@ -54,6 +56,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1402708609]
 transform = Transform3D(-0.59569836, -0.22240883, -0.7718018, -0.76067686, -0.15232226, 0.6310061, -0.25790402, 0.96298105, -0.078443006, 0, 60, 0)
 light_specular = 0.0
+light_bake_mode = 0
 shadow_enabled = true
 shadow_opacity = 0.9
 directional_shadow_mode = 0
@@ -72,6 +75,8 @@ mesh = SubResource("PlaneMesh_flrxc")
 transform = Transform3D(5.0493355, 0, 0, 0, 15, 0, 0, 0, 5.0493355, 240.5993, 3.1942139, -94.26843)
 material_override = SubResource("StandardMaterial3D_et6dj")
 mesh = SubResource("PlaneMesh_flrxc")
+
+[node name="Clouds" parent="." unique_id=1896351213 instance=ExtResource("5_1pd6u")]
 
 [node name="Landscape" type="Node" parent="." unique_id=1442125926]
 
@@ -1319,22 +1324,6 @@ size = Vector3(8, 8, 16)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 3.5, 61.5)
 size = Vector3(12, 8, 12)
 
-[node name="CSGBox3D21" type="CSGBox3D" parent="Buildings" unique_id=898752906]
-transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, -11.099487, 25.696106, 132.27063)
-size = Vector3(12, 31.813599, 12)
-
-[node name="CSGBox3D23" type="CSGBox3D" parent="Buildings" unique_id=576568202]
-transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, 19.994534, 25.696106, 132.27063)
-size = Vector3(12, 31.813599, 12)
-
-[node name="CSGBox3D24" type="CSGBox3D" parent="Buildings" unique_id=652444452]
-transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, 14.833101, 25.695984, 149.5481)
-size = Vector3(12, 31.813599, 12)
-
-[node name="CSGBox3D22" type="CSGBox3D" parent="Buildings" unique_id=792245299]
-transform = Transform3D(0.9996742, 0, -0.025527269, 0, 1, 0, 0.025527269, 0, 0.9996742, -21.212788, 15.091492, 131.9281)
-size = Vector3(12, 31.813599, 12)
-
 [node name="CSGBox3D17" type="CSGBox3D" parent="Buildings" unique_id=1990978486]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 269.5, 3.5, -262.5)
 size = Vector3(12, 8, 12)
@@ -1366,7 +1355,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.807999, 0, 85.214)
 
 [node name="CollisionShape3D" parent="Dangers/SeaImp/SwimArea" parent_id_path=PackedInt32Array(10141384, 20999373) index="0" unique_id=994384661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.969452, 0)
-shape = SubResource("BoxShape3D_7qh7o")
+shape = SubResource("BoxShape3D_1pd6u")
 
 [node name="Crate2" parent="." unique_id=338493388 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.99470013, 0, 0.10281912, 0, 1, 0, -0.10281912, 0, 0.99470013, 9.40114, 0, 54.3183)
@@ -1388,5 +1377,26 @@ transform = Transform3D(0.995734, 0, -0.09227049, 0, 1, 0, 0.09227049, 0, 0.9957
 
 [node name="sm_tower_01_a" parent="." unique_id=623023666 instance=ExtResource("25_7qh7o")]
 transform = Transform3D(-1.4629668, 0, 0.89496, 0, 1.715, 0, -0.89496, 0, -1.4629668, 47.60075, 6.420931, -15.761108)
+
+[node name="sm_island_debris_01_A" parent="." unique_id=11587710 instance=ExtResource("26_qb14k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.26477, 0, 49.7489)
+
+[node name="sm_island_debris_01_A4" parent="." unique_id=768275309 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -25.26477, 0, 49.7489)
+
+[node name="sm_island_debris_01_A2" parent="." unique_id=1049700191 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -66.17393, 0, 49.7489)
+
+[node name="sm_island_debris_01_A3" parent="." unique_id=1601124484 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -78.17393, 0, 57.7489)
+
+[node name="sm_island_debris_01_A5" parent="." unique_id=819241279 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -74.17393, 0, 105.7489)
+
+[node name="sm_island_debris_01_A7" parent="." unique_id=866829992 instance=ExtResource("26_qb14k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.173927, 0, 109.7489)
+
+[node name="sm_island_debris_01_A6" parent="." unique_id=1612997272 instance=ExtResource("26_qb14k")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -42.173927, 0, 109.7489)
 
 [editable path="Dangers/SeaImp"]

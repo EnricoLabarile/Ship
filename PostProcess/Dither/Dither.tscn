@@ -4,6 +4,10 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ctcok"]
 shader = ExtResource("1_jvn3e")
+shader_parameter/paper_color = Color(0.922, 0.906, 0.863, 1)
+shader_parameter/ink_color = Color(0.106, 0.102, 0.09, 1)
+shader_parameter/dots_across = 600.0
+shader_parameter/dots_per_pixel = 1
 
 [node name="Dither" type="CanvasLayer" unique_id=1320970104]
 layer = 100

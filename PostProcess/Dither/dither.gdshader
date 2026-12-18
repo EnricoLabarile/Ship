@@ -5,6 +5,7 @@ uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
 uniform vec4 paper_color : source_color = vec4(0.922, 0.906, 0.863, 1.0);
 uniform vec4 ink_color : source_color = vec4(0.106, 0.102, 0.090, 1.0);
 uniform float dots_across = 600.0;
+uniform int dots_per_pixel : hint_range(1, 4) = 1;
 
 const float BAYER[16] = float[16](
 	 0.0,  8.0,  2.0, 10.0,
@@ -24,9 +25,20 @@ void fragment() {
 
 float grey = dot(c, vec3(0.299, 0.587, 0.114));
 
-	ivec2 cell = ivec2(mod(block, 4.0));
-	float threshold = (BAYER[cell.y * 4 + cell.x] + 0.5) / 16.0;
-	COLOR = grey > threshold ? paper_color : ink_color;	
+	float n = float(dots_per_pixel);
+	float paper_share = 0.0;
+	for (int x = 0; x < dots_per_pixel; x++) {
+		for (int y = 0; y < dots_per_pixel; y++) {
+			vec2 small_dot = block * n + vec2(float(x), float(y));
+			ivec2 cell = ivec2(mod(small_dot, 4.0));
+			float threshold = (BAYER[cell.y * 4 + cell.x] + 0.5) / 16.0;
+			if (grey > threshold) {
+				paper_share += 1.0;
+			}
+		}
+	}
+	paper_share = paper_share / (n * n);
+	COLOR = mix(ink_color, paper_color, paper_share);
 
 }
 
