@@ -52,7 +52,7 @@ size = Vector3(60, 10, 30)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 0, 76)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1402708609]
-transform = Transform3D(-0.6616241, -0.5022756, -0.556752, -0.6260714, -0.0385851, 0.77881044, -0.41265988, 0.86384636, -0.2889316, 0, 60, 0)
+transform = Transform3D(-0.59569836, -0.22240883, -0.7718018, -0.76067686, -0.15232226, 0.6310061, -0.25790402, 0.96298105, -0.078443006, 0, 60, 0)
 light_specular = 0.0
 shadow_enabled = true
 shadow_opacity = 0.9
@@ -138,11 +138,6 @@ mesh = SubResource("PlaneMesh_8ksrx")
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, -384)
 material_override = ExtResource("3_36n5q")
 mesh = SubResource("PlaneMesh_8ksrx")
-
-[node name="MeshInstance3D3" type="MeshInstance3D" parent="Landscape/Terrain_Grid" unique_id=1436007095]
-transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 128)
-mesh = SubResource("PlaneMesh_8ksrx")
-surface_material_override/0 = ExtResource("3_36n5q")
 
 [node name="MeshInstance3D20" type="MeshInstance3D" parent="Landscape/Terrain_Grid" unique_id=1592586117]
 transform = Transform3D(128, 0, 0, 0, 1, 0, 0, 0, 128, -128, 0, 128)
@@ -1392,6 +1387,6 @@ transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70
 transform = Transform3D(0.995734, 0, -0.09227049, 0, 1, 0, 0.09227049, 0, 0.995734, 1.5640678, 0, 51.384888)
 
 [node name="sm_tower_01_a" parent="." unique_id=623023666 instance=ExtResource("25_7qh7o")]
-transform = Transform3D(-0.9998601, 0, 0.01672747, 0, 1, 0, -0.01672747, 0, -0.9998601, 47.60075, 14.143557, -15.761108)
+transform = Transform3D(-1.4629668, 0, 0.89496, 0, 1.715, 0, -0.89496, 0, -1.4629668, 47.60075, 6.420931, -15.761108)
 
 [editable path="Dangers/SeaImp"]

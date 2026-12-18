@@ -5,9 +5,9 @@
 [resource]
 render_priority = 0
 shader = ExtResource("1_846d8")
-shader_parameter/wave_1_scale = 0.15
+shader_parameter/wave_1_scale = 0.36
 shader_parameter/wave_1_speed = 1.0
-shader_parameter/wave_2_scale = 0.185
+shader_parameter/wave_2_scale = 0.57
 shader_parameter/wave_2_speed = 1.7
 shader_parameter/wave_mix_amount = 0.5
-shader_parameter/wave_height = 0.36
+shader_parameter/wave_height = 0.2
