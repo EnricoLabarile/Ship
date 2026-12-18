@@ -18,6 +18,7 @@ func explosion() -> void:
 	
 	$explosion.play("explosion")
 	$explosion.animation_finished.connect(queue_free)
+	$explosion_sfx.play()
 
 	for body in get_overlapping_bodies():
 		var health = body.get_node_or_null("Health")

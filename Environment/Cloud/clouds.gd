@@ -1,13 +1,13 @@
 extends Node
 
 @export var cloud_textures: Array[Texture2D] = []   # the pictures (PNG with transparency)
-@export var cloud_count := 256       # how many clouds over the whole map
+@export var cloud_count := 64       # how many clouds over the whole map
 @export var size_min := 30.0         # metres: the smallest cloud, a side
 @export var size_max := 50.0         # metres: the biggest
 @export var height := 35.0           # metres above the sea
 @export var speed := 1.0             # metres a second they drift
 @export var world_size := 1024.0     # metres: the map's side (as world_size in Fog.gd)
-@export var clear_radius := 80.0     # metres round the boat with no clouds at the start
+@export var clear_radius := 20.0     # metres round the boat with no clouds at the start
 @export var shadows_on := true       # false = no shadows
 
 var clouds: Array[MeshInstance3D] = []
@@ -49,7 +49,7 @@ func make_cloud(material: StandardMaterial3D, shadow_material: StandardMaterial3
 	cloud.mesh = plane
 	cloud.material_override = material
 	cloud.position = random_place()
-	cloud.rotation.y = randf_range(0.0, TAU)
+	cloud.rotation.y = 0.0
 	if shadows_on:
 		var shadow := MeshInstance3D.new()
 		shadow.mesh = plane

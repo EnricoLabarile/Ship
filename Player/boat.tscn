@@ -84,3 +84,6 @@ stream = ExtResource("9_e585q")
 
 [node name="Boat_Engine_Revving" type="AudioStreamPlayer" parent="boat_sfx" unique_id=758587272]
 stream = ExtResource("10_e585q")
+
+[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1336132668]
+current = true

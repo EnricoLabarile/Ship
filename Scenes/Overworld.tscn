@@ -1384,6 +1384,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.26477, 0, 49.7489)
 [node name="sm_island_debris_01_A4" parent="." unique_id=768275309 instance=ExtResource("26_qb14k")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -25.26477, 0, 49.7489)
 
+[node name="sm_island_debris_01_A8" parent="." unique_id=866829992 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 50.73523, 0, 1.7489014)
+
+[node name="sm_island_debris_01_A9" parent="." unique_id=1528406364 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 34.73523, 0, 1.7489014)
+
+[node name="sm_island_debris_01_A10" parent="." unique_id=1627051906 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 26.73523, 0, -10.251099)
+
+[node name="sm_island_debris_01_A11" parent="." unique_id=1731325100 instance=ExtResource("26_qb14k")]
+transform = Transform3D(-0.7071066, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071066, -9.2647705, 0, -14.251099)
+
 [node name="sm_island_debris_01_A2" parent="." unique_id=1049700191 instance=ExtResource("26_qb14k")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -66.17393, 0, 49.7489)
 
@@ -1393,7 +1405,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -78.
 [node name="sm_island_debris_01_A5" parent="." unique_id=819241279 instance=ExtResource("26_qb14k")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -74.17393, 0, 105.7489)
 
-[node name="sm_island_debris_01_A7" parent="." unique_id=866829992 instance=ExtResource("26_qb14k")]
+[node name="sm_island_debris_01_A7" parent="." unique_id=1287145689 instance=ExtResource("26_qb14k")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.173927, 0, 109.7489)
 
 [node name="sm_island_debris_01_A6" parent="." unique_id=1612997272 instance=ExtResource("26_qb14k")]
