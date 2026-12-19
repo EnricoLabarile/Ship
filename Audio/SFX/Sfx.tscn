@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://droxted1vxtxw" path="res://Audio/SFX/UI_Crank_01.ogg" id="4_1juvx"]
 
 [node name="Sfx" type="Node" unique_id=547465271]
+process_mode = 3
 script = ExtResource("1_rri7y")
 
 [node name="UI_Click_01" type="AudioStreamPlayer" parent="." unique_id=1441225213]

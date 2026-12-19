@@ -29,6 +29,7 @@ func make_material(texture: Texture2D) -> StandardMaterial3D:
 	material.albedo_texture = texture
 	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	material.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
 	material.render_priority = 4
 	return material
 	

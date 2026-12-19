@@ -25,6 +25,7 @@ texture = ExtResource("2_dremj")
 [sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_gtbig"]
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_mn4vv"]
+source = 5
 texture = ExtResource("1_gtbig")
 
 [sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_dremj"]
@@ -54,6 +55,10 @@ function = 18
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_ktm3h"]
 texture = ExtResource("3_dremj")
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_dremj"]
+parameter_name = "Texture2DParameter"
+texture_filter = 1
 
 [sub_resource type="VisualShaderNodeMix" id="VisualShaderNodeMix_q7vdu"]
 default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 1, 1), 2, 0.5]
@@ -103,7 +108,7 @@ nodes/fragment/14/position = Vector2(-1136, 400)
 nodes/fragment/16/node = SubResource("VisualShaderNodeVectorOp_gtbig")
 nodes/fragment/16/position = Vector2(-640, 160)
 nodes/fragment/18/node = SubResource("VisualShaderNodeTexture_gtbig")
-nodes/fragment/18/position = Vector2(-512, 384)
+nodes/fragment/18/position = Vector2(-520, 380)
 nodes/fragment/19/node = SubResource("VisualShaderNodeFloatConstant_gtbig")
 nodes/fragment/19/position = Vector2(736, 496)
 nodes/fragment/20/node = SubResource("VisualShaderNodeFloatConstant_dremj")
@@ -122,7 +127,9 @@ nodes/fragment/31/node = SubResource("VisualShaderNodeFloatFunc_twrhg")
 nodes/fragment/31/position = Vector2(384, 784)
 nodes/fragment/32/node = SubResource("VisualShaderNodeTexture_ktm3h")
 nodes/fragment/32/position = Vector2(-80, 1040)
-nodes/fragment/connections = PackedInt32Array(2, 0, 4, 0, 4, 0, 0, 0, 7, 0, 10, 1, 8, 0, 10, 0, 10, 0, 11, 0, 11, 2, 12, 1, 11, 0, 12, 0, 12, 0, 16, 0, 14, 0, 16, 1, 16, 0, 18, 0, 18, 0, 4, 1, 19, 0, 0, 2, 19, 0, 0, 4, 20, 0, 0, 3, 21, 0, 23, 0, 23, 0, 2, 0, 5, 1, 26, 0, 26, 0, 30, 0, 30, 0, 31, 0, 31, 0, 4, 2, 32, 0, 25, 2, 25, 0, 30, 1)
+nodes/fragment/33/node = SubResource("VisualShaderNodeTexture2DParameter_dremj")
+nodes/fragment/33/position = Vector2(-400, -420)
+nodes/fragment/connections = PackedInt32Array(2, 0, 4, 0, 4, 0, 0, 0, 7, 0, 10, 1, 8, 0, 10, 0, 10, 0, 11, 0, 11, 2, 12, 1, 11, 0, 12, 0, 12, 0, 16, 0, 14, 0, 16, 1, 16, 0, 18, 0, 18, 0, 4, 1, 19, 0, 0, 2, 19, 0, 0, 4, 20, 0, 0, 3, 21, 0, 23, 0, 23, 0, 2, 0, 5, 1, 26, 0, 26, 0, 30, 0, 30, 0, 31, 0, 31, 0, 4, 2, 32, 0, 25, 2, 25, 0, 30, 1, 33, 0, 2, 2)
 nodes/light/0/position = Vector2(560, 160)
 nodes/light/2/node = SubResource("VisualShaderNodeFloatConstant_fhbpx")
 nodes/light/2/position = Vector2(304, 256)
