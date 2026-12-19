@@ -1,6 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://3wjdglnevhof"]
 
 [ext_resource type="Shader" uid="uid://ce8g0wedqwuey" path="res://Environment/Sea/Sea_Shader.tres" id="1_846d8"]
+[ext_resource type="Texture2D" uid="uid://dg8s83o52q7d5" path="res://Environment/Sea/t_sea_waves_02_c.tga" id="2_5b4wa"]
 
 [resource]
 render_priority = 0
@@ -11,3 +12,5 @@ shader_parameter/wave_2_scale = 0.275
 shader_parameter/wave_2_speed = 1.7
 shader_parameter/wave_mix_amount = 0.5
 shader_parameter/wave_height = 0.02
+shader_parameter/Tex_Scale = 50.0
+shader_parameter/sea_tex = ExtResource("2_5b4wa")

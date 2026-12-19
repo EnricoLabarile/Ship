@@ -3,6 +3,7 @@ extends Control
 const BOMB_SCENE =  preload("res://Gameplay/Bomb/Bomb.tscn")
 
 @export var cooldown_time := 2.0
+@export var bomb_item: ItemData
 
 var cooldown_left := 0.0
 
@@ -38,6 +39,13 @@ func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch and event.pressed:
 		blink_animation()
 		if cooldown_left > 0.0:
+			if bomb_item == null:
+				push_error("ActionButton: Bomb Item is empty in the Inspector")
+				return
+			if Inventory.equipped != bomb_item.id:
+				return
+			if not Inventory.use_one(bomb_item.id):
+				return
 			return
 		spawn_bomb()
 		Sfx.ui_click()

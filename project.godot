@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Haptics="*uid://cxekskfyix3l"
 CurrentManager="*uid://cs38hluccyoao"
 Sfx="*uid://cke8gwv00vy2b"
+Inventory="*uid://bma0wtyh1o2od"
 
 [display]
 

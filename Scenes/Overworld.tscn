@@ -28,8 +28,10 @@
 [ext_resource type="PackedScene" uid="uid://7rwkqj8wqql2" path="res://Environment/Buildings/sm_tower_01_a.fbx" id="25_7qh7o"]
 [ext_resource type="PackedScene" uid="uid://ba43mhoed6mmb" path="res://Environment/Terrain/sm_island_debris_01_A.fbx" id="26_qb14k"]
 [ext_resource type="PackedScene" uid="uid://dkw2nuevhi86x" path="res://Environment/Flora/sm_pine_01_a.fbx" id="28_f0va1"]
+[ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/Pickup/pickup.tscn" id="29_rrpuu"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="30_pkq3l"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_f0va1"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_pkq3l"]
 resource_local_to_scene = true
 size = Vector3(30, 10, 30)
 
@@ -64,7 +66,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
 
 [node name="CollisionShape3D" parent="00 Gameplay/Dangers/SeaImp2/SwimArea" parent_id_path=PackedInt32Array(702812648, 20999373) index="0" unique_id=994384661]
-shape = SubResource("BoxShape3D_f0va1")
+shape = SubResource("BoxShape3D_pkq3l")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
 
@@ -653,6 +655,9 @@ transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4
 
 [node name="sm_island_edge_32x137" parent="02 Landscape/Terrain_Grid" unique_id=101587368 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 80, 0, 160)
+
+[node name="sm_island_edge_32x138" parent="02 Landscape/Terrain_Grid" unique_id=1233065895 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 112, 0, 160)
 
 [node name="sm_island_edge_32x136" parent="02 Landscape/Terrain_Grid" unique_id=1023213517 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 48, 0, 160)
@@ -1447,5 +1452,9 @@ transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70
 
 [node name="sm_pine_01_a3" parent="." unique_id=403177722 instance=ExtResource("28_f0va1")]
 transform = Transform3D(0, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 0, -28, 16, 144)
+
+[node name="Pickup" parent="." unique_id=730319203 instance=ExtResource("29_rrpuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 84)
+item = ExtResource("30_pkq3l")
 
 [editable path="00 Gameplay/Dangers/SeaImp2"]
