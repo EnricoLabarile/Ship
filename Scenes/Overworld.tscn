@@ -28,7 +28,7 @@
 [ext_resource type="PackedScene" uid="uid://7rwkqj8wqql2" path="res://Environment/Buildings/sm_tower_01_a.fbx" id="25_7qh7o"]
 [ext_resource type="PackedScene" uid="uid://ba43mhoed6mmb" path="res://Environment/Terrain/sm_island_debris_01_A.fbx" id="26_qb14k"]
 [ext_resource type="PackedScene" uid="uid://dkw2nuevhi86x" path="res://Environment/Flora/sm_pine_01_a.fbx" id="28_f0va1"]
-[ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/Pickup/pickup.tscn" id="29_rrpuu"]
+[ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/Pickup/collectible.tscn" id="29_rrpuu"]
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="30_pkq3l"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pkq3l"]

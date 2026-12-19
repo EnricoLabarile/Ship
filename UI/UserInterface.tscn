@@ -7,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://d2beld5dpxkwa" path="res://UI/inventory/inventory_slot.tscn" id="3_x8nsj"]
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="5_x8nsj"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1
@@ -27,6 +26,7 @@ script = ExtResource("1_njdwo")
 
 [node name="Menu" type="ColorRect" parent="." unique_id=224406639]
 process_mode = 3
+visible = false
 material = SubResource("CanvasItemMaterial_b5cu7")
 anchors_preset = 5
 anchor_left = 0.5
@@ -76,7 +76,6 @@ columns = 3
 
 [node name="slot_1" parent="Menu/CenterContainer/GridContainer" unique_id=999347413 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-item = ExtResource("5_x8nsj")
 
 [node name="slot_2" parent="Menu/CenterContainer/GridContainer" unique_id=1941826839 instance=ExtResource("3_x8nsj")]
 layout_mode = 2

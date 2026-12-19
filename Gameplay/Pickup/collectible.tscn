@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://cif5miukfpfm3"]
 
-[ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/Pickup/pickup.gd" id="1_0o2w5"]
 [ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="1_devmw"]
+[ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/Pickup/collectible.gd" id="1_mttr6"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 radius = 3.0
 
 [node name="Pickup" type="Area3D" unique_id=1992480564]
-script = ExtResource("1_0o2w5")
+script = ExtResource("1_mttr6")
 
 [node name="shape" type="CollisionShape3D" parent="." unique_id=558365618]
 shape = SubResource("SphereShape3D_8ksrx")
