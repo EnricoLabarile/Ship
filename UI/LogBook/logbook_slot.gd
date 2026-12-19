@@ -9,13 +9,13 @@ func refresh() -> void:
 		return
 	if Inventory.is_found(item.id):
 		texture_normal = item.icon
-		modulate = Color.WHITE
+		self_modulate = Color.WHITE
 	elif item.icon_locked != null:
 		texture_normal = item.icon_locked
-		modulate = Color.WHITE
+		self_modulate = Color.WHITE
 	else:
 		texture_normal = item.icon
-		modulate = Color(locked_darkness, locked_darkness, locked_darkness)
+		self_modulate = Color(locked_darkness, locked_darkness, locked_darkness)
 	queue_redraw()
 
 func on_pressed() -> void:

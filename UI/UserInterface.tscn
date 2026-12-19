@@ -3,13 +3,11 @@
 [ext_resource type="Script" uid="uid://dvcna0xk43fpn" path="res://UI/UserInterface.gd" id="1_njdwo"]
 [ext_resource type="PackedScene" uid="uid://dxki4bnggjju4" path="res://UI/Wheel/wheel.tscn" id="1_pwec2"]
 [ext_resource type="Shader" uid="uid://c3b843mbtenah" path="res://UI/LogBook/Map.gdshader" id="2_b5cu7"]
-[ext_resource type="Texture2D" uid="uid://bbqabv0tqtktx" path="res://icon.svg" id="3_00ecl"]
 [ext_resource type="PackedScene" uid="uid://d21v81j0n264e" path="res://UI/Crank/Crank.tscn" id="3_u0rg0"]
-[ext_resource type="Texture2D" uid="uid://by15mo5w5lg7d" path="res://Common/Textures/T_Gradient_Linear_01_A.tga" id="4_3n0a0"]
+[ext_resource type="PackedScene" uid="uid://d2beld5dpxkwa" path="res://UI/inventory/inventory_slot.tscn" id="3_x8nsj"]
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="5_x8nsj"]
-[ext_resource type="Script" uid="uid://b5nrbt8r0cpjx" path="res://UI/LogBook/logbook_slot.gd" id="5_ybch3"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1
@@ -29,7 +27,6 @@ script = ExtResource("1_njdwo")
 
 [node name="Menu" type="ColorRect" parent="." unique_id=224406639]
 process_mode = 3
-visible = false
 material = SubResource("CanvasItemMaterial_b5cu7")
 anchors_preset = 5
 anchor_left = 0.5
@@ -77,86 +74,33 @@ offset_transform_enabled = true
 layout_mode = 2
 columns = 3
 
-[node name="slot_1" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1545180475]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_1" parent="Menu/CenterContainer/GridContainer" unique_id=999347413 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 item = ExtResource("5_x8nsj")
 
-[node name="slot_2" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=800030780]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_2" parent="Menu/CenterContainer/GridContainer" unique_id=1941826839 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_3" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=2088979699]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_3" parent="Menu/CenterContainer/GridContainer" unique_id=1930057244 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_4" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1911188955]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_4" parent="Menu/CenterContainer/GridContainer" unique_id=1444437239 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_5" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=461246918]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_5" parent="Menu/CenterContainer/GridContainer" unique_id=1561429714 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_6" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=960474160]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_6" parent="Menu/CenterContainer/GridContainer" unique_id=363123397 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_7" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=1080394682]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_7" parent="Menu/CenterContainer/GridContainer" unique_id=1844562644 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_8" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=751525961]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_8" parent="Menu/CenterContainer/GridContainer" unique_id=1021927979 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
-[node name="slot_9" type="TextureButton" parent="Menu/CenterContainer/GridContainer" unique_id=950751677]
-custom_minimum_size = Vector2(50, 50)
+[node name="slot_9" parent="Menu/CenterContainer/GridContainer" unique_id=5540936 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
-texture_normal = ExtResource("3_00ecl")
-texture_pressed = ExtResource("4_3n0a0")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("5_ybch3")
 
 [node name="Wheel" parent="." unique_id=695293437 instance=ExtResource("1_pwec2")]
 anchors_preset = 3
@@ -184,7 +128,6 @@ offset_right = -57.000153
 offset_bottom = -57.0
 grow_horizontal = 0
 grow_vertical = 0
-cooldown_time = null
 
 [node name="Crank" parent="." unique_id=1397255201 instance=ExtResource("3_u0rg0")]
 anchors_preset = 3

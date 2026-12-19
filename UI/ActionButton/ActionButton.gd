@@ -39,19 +39,20 @@ func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch and event.pressed:
 		blink_animation()
 		if cooldown_left > 0.0:
-			if bomb_item == null:
-				push_error("ActionButton: Bomb Item is empty in the Inspector")
-				return
-			if Inventory.equipped != bomb_item.id:
-				return
-			if not Inventory.use_one(bomb_item.id):
-				return
 			return
-			spawn_bomb()
-			Sfx.ui_click()
-			press_animation()
-			Haptics.snap()
-			cooldown_left = cooldown_time
+		if bomb_item == null:
+			push_error("ActionButton: Bomb Item is empty in the Inspector")
+			return
+		if Inventory.equipped != bomb_item.id:
+			return
+		if not Inventory.use_one(bomb_item.id):
+			return
+		spawn_bomb()
+		Sfx.ui_click()
+		press_animation()
+		Haptics.snap()
+		cooldown_left = cooldown_time
+		
 		
 func _process(delta: float) -> void:
 	if cooldown_left > 0.0:
