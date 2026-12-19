@@ -47,11 +47,11 @@ func _gui_input(event: InputEvent) -> void:
 			if not Inventory.use_one(bomb_item.id):
 				return
 			return
-		spawn_bomb()
-		Sfx.ui_click()
-		press_animation()
-		Haptics.snap()
-		cooldown_left = cooldown_time
+			spawn_bomb()
+			Sfx.ui_click()
+			press_animation()
+			Haptics.snap()
+			cooldown_left = cooldown_time
 		
 func _process(delta: float) -> void:
 	if cooldown_left > 0.0:
