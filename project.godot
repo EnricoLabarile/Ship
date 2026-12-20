@@ -37,6 +37,7 @@ window/handheld/orientation=1
 folder_colors={
 "res://Environment/": "green",
 "res://Gameplay/": "pink",
+"res://Gameplay/00_Modules/": "yellow",
 "res://Gameplay/Destructibles_Generic/": "gray",
 "res://Player/": "blue",
 "res://PostProcess/": "purple",

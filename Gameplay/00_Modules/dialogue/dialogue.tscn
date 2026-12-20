@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dgnu0cu3dxq53" path="res://Gameplay/00_Modules/dialogue/dialogue.gd" id="1_odt8t"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_odt8t"]
+margin = 0.0
 radius = 8.0
 
 [node name="Dialogue" type="Area3D" unique_id=1715981949]
@@ -10,3 +11,4 @@ script = ExtResource("1_odt8t")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=850531709]
 shape = SubResource("SphereShape3D_odt8t")
+debug_color = Color(0.9334984, 2.2525192e-05, 0.6423585, 1)

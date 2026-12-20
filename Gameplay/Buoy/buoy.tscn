@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bbdrioqtmr4ln"]
+
+[ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="1_puoas"]
+[ext_resource type="PackedScene" uid="uid://chalav2gchpgc" path="res://Gameplay/Buoy/sm_buoy_01.fbx" id="1_te78o"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="3_hgi3l"]
+
+[node name="BuoyBase" type="Node3D" unique_id=1230813144]
+
+[node name="Dialogue" parent="." unique_id=1715981949 instance=ExtResource("1_puoas")]
+speaker_name = "BUOY"
+
+[node name="model" parent="." unique_id=474526710 instance=ExtResource("1_te78o")]
+script = ExtResource("3_hgi3l")
