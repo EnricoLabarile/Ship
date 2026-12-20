@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="1_devmw"]
 [ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/Pickup/collectible.gd" id="1_mttr6"]
+[ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="3_clcp4"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 radius = 3.0
@@ -15,7 +16,10 @@ debug_color = Color(0, 11.708, 13.469, 0.42)
 
 [node name="icon" type="Sprite3D" parent="." unique_id=1544543097]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7451754, 0)
-pixel_size = 0.07
+pixel_size = 0.075
 billboard = 1
 render_priority = 4
 texture = ExtResource("1_devmw")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=792715801]
+stream = ExtResource("3_clcp4")

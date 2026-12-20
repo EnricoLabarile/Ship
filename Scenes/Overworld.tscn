@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cro5eyonlede1"]
 
+[ext_resource type="PackedScene" uid="uid://dp47sobdc1vts" path="res://Audio/SFX/sea_sfx_manager.tscn" id="1_4p6wj"]
 [ext_resource type="PackedScene" uid="uid://d227ctkvq5cqp" path="res://Player/boat.tscn" id="3_7xrvl"]
 [ext_resource type="Script" uid="uid://0inpxhcalgei" path="res://Environment/Terrain/Terrain_Grid.gd" id="3_8lvve"]
 [ext_resource type="Material" uid="uid://3wjdglnevhof" path="res://Environment/Sea/Sea.tres" id="3_36n5q"]
@@ -33,7 +34,7 @@
 [ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/00_Modules/inventory/coin.tres" id="31_3u5y8"]
 [ext_resource type="PackedScene" uid="uid://bbdrioqtmr4ln" path="res://Gameplay/Buoy/buoy.tscn" id="31_t0d7t"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_3u5y8"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_i233b"]
 resource_local_to_scene = true
 size = Vector3(30, 10, 30)
 
@@ -55,6 +56,8 @@ albedo_texture = ExtResource("14_76uc8")
 
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
 
+[node name="SeaSfxManager" parent="00 Gameplay" unique_id=40521781 instance=ExtResource("1_4p6wj")]
+
 [node name="Player" type="Node" parent="00 Gameplay" unique_id=2043020583]
 
 [node name="UserInterface" parent="00 Gameplay/Player" unique_id=581321119 instance=ExtResource("4_8lvve")]
@@ -68,7 +71,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
 
 [node name="CollisionShape3D" parent="00 Gameplay/Dangers/SeaImp2/SwimArea" parent_id_path=PackedInt32Array(702812648, 20999373) index="0" unique_id=994384661]
-shape = SubResource("BoxShape3D_3u5y8")
+shape = SubResource("BoxShape3D_i233b")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
 

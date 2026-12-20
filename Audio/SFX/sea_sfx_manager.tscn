@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dp47sobdc1vts"]
+
+[ext_resource type="Script" uid="uid://csiyiagjojihk" path="res://Audio/SFX/sea_sfx_manager.gd" id="1_37rg2"]
+[ext_resource type="AudioStream" uid="uid://jolhkfdwqg3n" path="res://Audio/SFX/Sea_Wave_02.ogg" id="2_csl33"]
+
+[node name="SeaSfxManager" type="Node" unique_id=40521781]
+script = ExtResource("1_37rg2")
+
+[node name="AudioStreamPlayer_1" type="AudioStreamPlayer" parent="." unique_id=2122339456]
+stream = ExtResource("2_csl33")
+
+[node name="Timer" type="Timer" parent="." unique_id=1842169938]
+one_shot = true
