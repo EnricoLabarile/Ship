@@ -3,6 +3,7 @@ extends TextureButton
 @export var item: ItemData
 @export var locked_darkness := 0.3
 @onready var icon: TextureRect = $icon
+@onready var label_counter: Label = $label_counter
 
 func refresh() -> void:
 	if item == null:
@@ -18,6 +19,8 @@ func refresh() -> void:
 		icon.texture = item.icon
 		icon.modulate = Color(locked_darkness, locked_darkness, locked_darkness)
 	queue_redraw()
+	
+	label_counter.text = str(Inventory.count(item.id))
 
 func on_pressed() -> void:
 	if item == null:
