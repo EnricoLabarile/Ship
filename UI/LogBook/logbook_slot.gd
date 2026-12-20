@@ -2,20 +2,21 @@ extends TextureButton
 
 @export var item: ItemData
 @export var locked_darkness := 0.3
+@onready var icon: TextureRect = $icon
 
 func refresh() -> void:
 	if item == null:
-		texture_normal = null
+		icon.texture = null
 		return
 	if Inventory.is_found(item.id):
-		texture_normal = item.icon
-		self_modulate = Color.WHITE
+		icon.texture = item.icon
+		icon.modulate = Color.WHITE
 	elif item.icon_locked != null:
-		texture_normal = item.icon_locked
-		self_modulate = Color.WHITE
+		icon.texture = item.icon_locked
+		icon.modulate = Color.WHITE
 	else:
-		texture_normal = item.icon
-		self_modulate = Color(locked_darkness, locked_darkness, locked_darkness)
+		icon.texture = item.icon
+		icon.modulate = Color(locked_darkness, locked_darkness, locked_darkness)
 	queue_redraw()
 
 func on_pressed() -> void:
