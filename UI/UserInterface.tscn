@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="5_x8nsj"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/00_Modules/inventory/coin.tres" id="6_x8nsj"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1
@@ -43,6 +44,7 @@ offset_bottom = 564.0
 grow_horizontal = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+color = Color(0.74138474, 0.7413847, 0.74138457, 1)
 
 [node name="Map" type="TextureRect" parent="Menu" unique_id=1323099361]
 texture_filter = 1
@@ -67,9 +69,9 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -79.0
+offset_left = -32.375
 offset_top = -208.93
-offset_right = 79.0
+offset_right = 125.62506
 offset_bottom = -50.929993
 grow_horizontal = 2
 grow_vertical = 0
@@ -84,8 +86,9 @@ columns = 3
 layout_mode = 2
 item = ExtResource("5_x8nsj")
 
-[node name="slot_2" parent="Menu/CenterContainer/GridContainer" unique_id=1941826839 instance=ExtResource("3_x8nsj")]
+[node name="slot_2_coin" parent="Menu/CenterContainer/GridContainer" unique_id=1941826839 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
+item = ExtResource("6_x8nsj")
 
 [node name="slot_3" parent="Menu/CenterContainer/GridContainer" unique_id=1930057244 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
@@ -155,9 +158,9 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -271.0
+offset_left = -303.0
 offset_top = -73.0
-offset_right = -224.0
+offset_right = -256.0
 offset_bottom = -26.0
 grow_horizontal = 0
 grow_vertical = 0

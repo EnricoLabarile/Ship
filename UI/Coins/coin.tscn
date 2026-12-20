@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bo7r3q2234ib0"]
+
+[ext_resource type="Texture2D" uid="uid://e4x615ccce2" path="res://UI/Coins/t_coin_01.png" id="1_xpies"]
+
+[sub_resource type="SystemFont" id="SystemFont_qaovu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8ksrx"]
+font = SubResource("SystemFont_qaovu")
+font_size = 55
+font_color = Color(0.2, 0.2, 0.2, 1)
+outline_size = 10
+outline_color = Color(0.2, 0.2, 0.2, 1)
+shadow_size = 0
+shadow_offset = Vector2(1.925, 1)
+
+[node name="coin" type="TextureButton" unique_id=2059742374]
+offset_right = 160.0
+offset_bottom = 160.0
+texture_normal = ExtResource("1_xpies")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="." unique_id=855367049]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_right = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0"
+label_settings = SubResource("LabelSettings_8ksrx")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -8,6 +8,7 @@ signal done
 @export var bubble_height := 20
 
 
+
 var bubble
 var talking := false
 
@@ -39,6 +40,7 @@ func on_body_entered(body: Node3D) -> void:
 		return
 	bubble.open(speaker_name, lines, npc, bubble_height)
 	talking = true
+	$Sprite3D.visible = false
 
 func on_body_exited(body: Node3D) -> void:
 	if not body.is_in_group("player"):

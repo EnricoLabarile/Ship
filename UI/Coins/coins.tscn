@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://mcocn24b47d6"]
+
+[ext_resource type="Texture2D" uid="uid://e4x615ccce2" path="res://UI/Coins/t_coin_01.png" id="1_whwgp"]
+
+[node name="Coins" type="TextureButton" unique_id=151873371]
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_whwgp")

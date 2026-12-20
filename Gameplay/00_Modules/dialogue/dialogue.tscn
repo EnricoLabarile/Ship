@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bs1552p70h660"]
 
 [ext_resource type="Script" uid="uid://dgnu0cu3dxq53" path="res://Gameplay/00_Modules/dialogue/dialogue.gd" id="1_odt8t"]
+[ext_resource type="Texture2D" uid="uid://b7k7np6lmo66v" path="res://UI/SpeechBubble/t_speech_bubble_eyecatcher_01.png" id="2_j6qva"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_odt8t"]
 margin = 0.0
@@ -12,3 +13,9 @@ script = ExtResource("1_odt8t")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=850531709]
 shape = SubResource("SphereShape3D_odt8t")
 debug_color = Color(0.9334984, 2.2525192e-05, 0.6423585, 1)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=2078722376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
+pixel_size = 0.1
+billboard = 1
+texture = ExtResource("2_j6qva")
