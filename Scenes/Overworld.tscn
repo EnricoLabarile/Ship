@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cro5eyonlede1"]
 
-[ext_resource type="PackedScene" uid="uid://dp47sobdc1vts" path="res://Audio/SFX/sea_sfx_manager.tscn" id="1_4p6wj"]
 [ext_resource type="PackedScene" uid="uid://d227ctkvq5cqp" path="res://Player/boat.tscn" id="3_7xrvl"]
 [ext_resource type="Script" uid="uid://0inpxhcalgei" path="res://Environment/Terrain/Terrain_Grid.gd" id="3_8lvve"]
 [ext_resource type="Material" uid="uid://3wjdglnevhof" path="res://Environment/Sea/Sea.tres" id="3_36n5q"]
@@ -30,11 +29,13 @@
 [ext_resource type="PackedScene" uid="uid://ba43mhoed6mmb" path="res://Environment/Terrain/sm_island_debris_01_A.fbx" id="26_qb14k"]
 [ext_resource type="PackedScene" uid="uid://dkw2nuevhi86x" path="res://Environment/Flora/sm_pine_01_a.fbx" id="28_f0va1"]
 [ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/Pickup/collectible.tscn" id="29_rrpuu"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="30_pkq3l"]
-[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/00_Modules/inventory/coin.tres" id="31_3u5y8"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://UI/inventory/item_data/bomb.tres" id="30_pkq3l"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://UI/inventory/item_data/coin.tres" id="31_3u5y8"]
 [ext_resource type="PackedScene" uid="uid://bbdrioqtmr4ln" path="res://Gameplay/Buoy/buoy.tscn" id="31_t0d7t"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://UI/inventory/item_data/hook.tres" id="32_i233b"]
+[ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="34_2en6p"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_i233b"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_2en6p"]
 resource_local_to_scene = true
 size = Vector3(30, 10, 30)
 
@@ -56,8 +57,6 @@ albedo_texture = ExtResource("14_76uc8")
 
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
 
-[node name="SeaSfxManager" parent="00 Gameplay" unique_id=40521781 instance=ExtResource("1_4p6wj")]
-
 [node name="Player" type="Node" parent="00 Gameplay" unique_id=2043020583]
 
 [node name="UserInterface" parent="00 Gameplay/Player" unique_id=581321119 instance=ExtResource("4_8lvve")]
@@ -71,7 +70,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
 
 [node name="CollisionShape3D" parent="00 Gameplay/Dangers/SeaImp2/SwimArea" parent_id_path=PackedInt32Array(702812648, 20999373) index="0" unique_id=994384661]
-shape = SubResource("BoxShape3D_i233b")
+shape = SubResource("BoxShape3D_2en6p")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
 
@@ -661,6 +660,12 @@ transform = Transform3D(-4.371138e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.
 [node name="sm_island_edge_32x135" parent="02 Landscape/Terrain_Grid" unique_id=1430927493 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, -48, 0, 160)
 
+[node name="sm_island_edge_32x139" parent="02 Landscape/Terrain_Grid" unique_id=1318223904 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -96, 0, 208)
+
+[node name="sm_island_edge_32x140" parent="02 Landscape/Terrain_Grid" unique_id=386987647 instance=ExtResource("4_s3goe")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -96, 0, 240)
+
 [node name="sm_island_edge_32x137" parent="02 Landscape/Terrain_Grid" unique_id=101587368 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 80, 0, 160)
 
@@ -671,7 +676,7 @@ transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 48, 0, 160)
 
 [node name="sm_island_edge_32x29" parent="02 Landscape/Terrain_Grid" unique_id=1471179622 instance=ExtResource("4_s3goe")]
-transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 32, 0, 144)
+transform = Transform3D(-0.9999999, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.9999999, 32, 0, 144)
 
 [node name="sm_island_edge_32x30" parent="02 Landscape/Terrain_Grid" unique_id=296406946 instance=ExtResource("4_s3goe")]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -32, 0, 144)
@@ -969,6 +974,9 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -80,
 
 [node name="sm_island_corner_in_32x83" parent="02 Landscape/Terrain_Grid" unique_id=72116514 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -80, 0, 176)
+
+[node name="sm_island_corner_in_32x84" parent="02 Landscape/Terrain_Grid" unique_id=910572962 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 144, 0, 176)
 
 [node name="sm_island_corner_in_32x55" parent="02 Landscape/Terrain_Grid" unique_id=91938876 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -176, 0, 48)
@@ -1462,20 +1470,35 @@ transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70
 transform = Transform3D(0, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 0, -28, 16, 144)
 
 [node name="Pickup" parent="." unique_id=730319203 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 84)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 124)
 item = ExtResource("30_pkq3l")
 amount = 99
 
 [node name="Pickup2" parent="." unique_id=1992480564 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 76)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 96)
 item = ExtResource("31_3u5y8")
-amount = 99
+amount = 2
+
+[node name="Pickup3" parent="." unique_id=438400876 instance=ExtResource("29_rrpuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 68)
+item = ExtResource("31_3u5y8")
+amount = 2
+
+[node name="Pickup5" parent="." unique_id=591624195 instance=ExtResource("29_rrpuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 96)
+item = ExtResource("32_i233b")
+amount = 50
+
+[node name="Pickup4" parent="." unique_id=1182598570 instance=ExtResource("29_rrpuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 68)
+item = ExtResource("31_3u5y8")
+amount = 2
 
 [node name="BuoyBase" parent="." unique_id=1230813144 instance=ExtResource("31_t0d7t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 96)
 
-[node name="Dialogue" parent="BuoyBase" index="0" unique_id=1715981949]
-lines = Array[String](["This is a placeholder text, I am testing signs and stuff."])
+[node name="Dialogue" parent="BuoyBase" unique_id=1715981949 instance=ExtResource("34_2en6p")]
+speaker_name = "Buoy"
+lines = Array[String](["Hit me"])
 
 [editable path="00 Gameplay/Dangers/SeaImp2"]
-[editable path="BuoyBase"]

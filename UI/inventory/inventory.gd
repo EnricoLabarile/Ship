@@ -3,6 +3,8 @@ extends Node
 signal changed
 signal equipped_changed
 
+
+
 var counts := {}
 var found := {}
 var equipped := ""

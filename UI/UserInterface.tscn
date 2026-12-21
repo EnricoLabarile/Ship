@@ -8,8 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://d2beld5dpxkwa" path="res://UI/inventory/inventory_slot.tscn" id="3_x8nsj"]
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://UI/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="5_x8nsj"]
-[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/00_Modules/inventory/coin.tres" id="6_x8nsj"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://UI/inventory/item_data/bomb.tres" id="5_x8nsj"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://UI/inventory/item_data/coin.tres" id="6_x8nsj"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://UI/inventory/item_data/hook.tres" id="7_5t10l"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1
@@ -91,8 +92,9 @@ item = ExtResource("5_x8nsj")
 layout_mode = 2
 item = ExtResource("6_x8nsj")
 
-[node name="slot_3" parent="Menu/CenterContainer/GridContainer" unique_id=1930057244 instance=ExtResource("3_x8nsj")]
+[node name="slot_3_hook" parent="Menu/CenterContainer/GridContainer" unique_id=1930057244 instance=ExtResource("3_x8nsj")]
 layout_mode = 2
+item = ExtResource("7_5t10l")
 
 [node name="slot_4" parent="Menu/CenterContainer/GridContainer" unique_id=1444437239 instance=ExtResource("3_x8nsj")]
 layout_mode = 2

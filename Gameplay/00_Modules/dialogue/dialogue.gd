@@ -7,8 +7,6 @@ signal done
 @export_multiline var lines: Array[String] = []
 @export var bubble_height := 20
 
-
-
 var bubble
 var talking := false
 

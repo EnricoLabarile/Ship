@@ -2,13 +2,11 @@ extends Node3D
 
 @export var roll_degrees := 3.0
 @export var pitch_degrees := 2.0
-@export var bob_height := 0.05
+@export var bob_height := 0.1
 @export var wave_period := 3.0
 
 var model_height := 0.0
 var time := 0.0
-
-@onready var model = $model
 
 func _ready() -> void:
 	model_height = position.y

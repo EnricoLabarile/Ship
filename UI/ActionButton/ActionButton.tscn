@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://0052xrbkmu4r"]
 
 [ext_resource type="Script" uid="uid://b7fl0kgfp8yfg" path="res://UI/ActionButton/ActionButton.gd" id="1_ibiyp"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/00_Modules/inventory/bomb.tres" id="2_c4hcc"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://UI/inventory/item_data/bomb.tres" id="2_c4hcc"]
 [ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="2_ibiyp"]
 
 [node name="ActionButton" type="Control" unique_id=695293437]

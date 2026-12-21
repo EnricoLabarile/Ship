@@ -7,8 +7,9 @@
 margin = 0.0
 radius = 8.0
 
-[node name="Dialogue" type="Area3D" unique_id=1715981949]
+[node name="Dialogue" type="Area3D" unique_id=2147096036]
 script = ExtResource("1_odt8t")
+bubble_height = 10
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=850531709]
 shape = SubResource("SphereShape3D_odt8t")

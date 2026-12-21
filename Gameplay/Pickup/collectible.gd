@@ -3,6 +3,8 @@ extends Area3D
 @export var item: ItemData
 @export var amount := 1
 
+
+
 func on_body_entered(body: Node3D) -> void:
 	if item == null:
 		push_error("Pickup: Item is empty in the Inspector")
@@ -11,7 +13,13 @@ func on_body_entered(body: Node3D) -> void:
 		return
 	Inventory.add(item.id, amount)
 	
+	var pitch =	randf_range(0.8, 1.2)
+	$AudioStreamPlayer.pitch_scale = pitch
+	
 	$AudioStreamPlayer.play()
+	
+	
+	
 	
 	await $AudioStreamPlayer.finished
 	queue_free()
