@@ -1,16 +1,14 @@
 [gd_scene format=3 uid="uid://dimm20qoiksx6"]
 
 [ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="1_64eu3"]
+[ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="2_gfpxh"]
+[ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="3_ou43y"]
 
-[sub_resource type="AudioStream" id="AudioStream_64eu3"]
-
-[sub_resource type="AudioStream" id="AudioStream_i74gl"]
-
-[node name="Health" type="Node" unique_id=905183788]
+[node name="health" type="Node" unique_id=905183788]
 script = ExtResource("1_64eu3")
 
 [node name="AudioStreamPlayer_Hurt" type="AudioStreamPlayer" parent="." unique_id=1047724601]
-stream = SubResource("AudioStream_64eu3")
+stream = ExtResource("2_gfpxh")
 
 [node name="AudioStreamPlayer_Kill" type="AudioStreamPlayer" parent="." unique_id=2029419764]
-stream = SubResource("AudioStream_i74gl")
+stream = ExtResource("3_ou43y")

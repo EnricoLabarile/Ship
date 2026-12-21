@@ -26,7 +26,6 @@ func take_damage(amount:int) -> void:
 		died.emit()
 		if free_parent:
 			
-			await $AudioStreamPlayer_Kill.play()
 			get_parent().queue_free()
 			#get_parent().queue_free()
 	else:
