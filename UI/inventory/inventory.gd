@@ -32,3 +32,4 @@ func equip(id: String) -> void:
 		return
 	equipped = id
 	equipped_changed.emit()
+	

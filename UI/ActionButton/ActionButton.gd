@@ -1,62 +1,57 @@
 extends Control
 
-const BOMB_SCENE =  preload("res://Gameplay/Bomb/Bomb.tscn")
+@onready var picture: TextureRect = $Picture
+var default_texture: Texture2D
 
-@export var cooldown_time := 2.0
-@export var bomb_item: ItemData
 
-var cooldown_left := 0.0
+func find_equipped_tool() -> ItemTool:
+	for child in get_children():
+		if not child is ItemTool:
+			continue
+		if child.item == null:
+			push_error("ActionButton: " + child.name + " has no Item in the Inspector")
+			continue
+		if child.item.id == Inventory.equipped:
+			return child
+	return null
 
-func spawn_bomb() -> void: #add bomb as child to the overworld scene
-	
-	var boat = get_tree().get_first_node_in_group("player")
-	if boat == null:
+
+func refresh_icon() -> void:
+	var equipped_tool := find_equipped_tool()
+	if equipped_tool == null:
+		picture.texture = default_texture
 		return
-	
-	var bomb = BOMB_SCENE.instantiate()
-	get_tree().current_scene.add_child(bomb)
-	
-	bomb.global_position = boat.global_position
-	
-func blink_animation () -> void: #button animation, blink black (always)
-	
+	picture.texture = equipped_tool.item.icon
+
+
+func blink_animation() -> void:
 	var tween = create_tween()
 	tween.tween_property($Picture, "modulate", Color.BLACK, 0.05)
 	tween.tween_property($Picture, "modulate", Color.WHITE, 0.1)
-	
-func press_animation () -> void: #button animation, squash (only if not in cooldown)
- 
+
+
+func press_animation() -> void:
 	var tween = create_tween()
-	tween.tween_property($Picture, "scale", Vector2(1.0,0.8),0.05)
+	tween.tween_property($Picture, "scale", Vector2(1.0, 0.8), 0.05)
 	tween.parallel().tween_property($Picture, "position", Vector2(0.0, 7.0), 0.05)
-	
 	tween.tween_property($Picture, "scale", Vector2.ONE, 0.1)
 	tween.parallel().tween_property($Picture, "position", Vector2(0.0, 0.0), 0.05)
 
-	
+
 func _gui_input(event: InputEvent) -> void:
-	
 	if event is InputEventScreenTouch and event.pressed:
 		blink_animation()
-		if cooldown_left > 0.0:
+		var equipped_tool := find_equipped_tool()
+		if equipped_tool == null:
 			return
-		if bomb_item == null:
-			push_error("ActionButton: Bomb Item is empty in the Inspector")
+		if not equipped_tool.try_use():
 			return
-		if Inventory.equipped != bomb_item.id:
-			return
-		if not Inventory.use_one(bomb_item.id):
-			return
-		spawn_bomb()
 		Sfx.ui_click()
 		press_animation()
 		Haptics.snap()
-		cooldown_left = cooldown_time
-		
-		
-func _process(delta: float) -> void:
-	if cooldown_left > 0.0:
-		cooldown_left -= delta
 
 
-	
+func _ready() -> void:
+	default_texture = picture.texture
+	Inventory.equipped_changed.connect(refresh_icon)
+	refresh_icon()

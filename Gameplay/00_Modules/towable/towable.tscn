@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cqr551a7bg7hu"]
+
+[ext_resource type="Script" uid="uid://c5myuykm74o1f" path="res://Gameplay/00_Modules/towable/towable.gd" id="1_day3f"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
+resource_local_to_scene = true
+radius = 10.0
+
+[node name="Towable" type="Area3D" unique_id=1579128069]
+script = ExtResource("1_day3f")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=310308670]
+shape = SubResource("SphereShape3D_8ksrx")

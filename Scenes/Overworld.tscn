@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://0inpxhcalgei" path="res://Environment/Terrain/Terrain_Grid.gd" id="3_8lvve"]
 [ext_resource type="Material" uid="uid://3wjdglnevhof" path="res://Environment/Sea/Sea.tres" id="3_36n5q"]
 [ext_resource type="PackedScene" uid="uid://dww4c48yymfkh" path="res://Environment/Terrain/sm_island_arch_01_a.fbx" id="3_f7aoj"]
+[ext_resource type="PackedScene" uid="uid://cqr551a7bg7hu" path="res://Gameplay/00_Modules/towable/towable.tscn" id="4_2en6p"]
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
@@ -39,8 +40,13 @@
 resource_local_to_scene = true
 size = Vector3(30, 10, 30)
 
+[sub_resource type="BoxMesh" id="BoxMesh_8ksrx"]
+size = Vector3(6, 6, 6)
+
 [sub_resource type="Environment" id="Environment_qaovu"]
 ssao_intensity = 4.29
+adjustment_enabled = true
+adjustment_saturation = 4.0
 
 [sub_resource type="Compositor" id="Compositor_r8b4n"]
 
@@ -73,6 +79,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
 shape = SubResource("BoxShape3D_2en6p")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="00 Gameplay/Interactibles" unique_id=367274182]
+transform = Transform3D(0.79341805, 0, -0.608677, 0, 1, 0, 0.608677, 0, 0.79341805, -2.7776413, 0, 73.70587)
+mesh = SubResource("BoxMesh_8ksrx")
 
 [node name="Crate2" parent="00 Gameplay/Interactibles" unique_id=338493388 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.99470013, 0, 0.10281912, 0, 1, 0, -0.10281912, 0, 0.99470013, 9.40114, 0, 54.3183)
@@ -1500,5 +1510,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 96)
 [node name="Dialogue" parent="BuoyBase" unique_id=1715981949 instance=ExtResource("34_2en6p")]
 speaker_name = "Buoy"
 lines = Array[String](["Hit me"])
+
+[node name="Towable" parent="BuoyBase" unique_id=1579128069 instance=ExtResource("4_2en6p")]
+transform = Transform3D(0.79341805, 0, -0.608677, 0, 1, 0, 0.608677, 0, 0.79341805, -6.7776413, 0, -22.294128)
 
 [editable path="00 Gameplay/Dangers/SeaImp2"]
