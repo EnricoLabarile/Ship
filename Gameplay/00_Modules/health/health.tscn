@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dimm20qoiksx6"]
+
+[ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="1_64eu3"]
+
+[node name="Health" type="Node" unique_id=905183788]
+script = ExtResource("1_64eu3")
+
+[node name="AudioStreamPlayer_Hurt" type="AudioStreamPlayer" parent="." unique_id=1047724601]
+
+[node name="AudioStreamPlayer_Kill" type="AudioStreamPlayer" parent="." unique_id=2029419764]

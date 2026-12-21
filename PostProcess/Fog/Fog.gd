@@ -4,7 +4,7 @@ signal ink_changed(ink: float, max_ink: float)
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 30.0
+@export var sight := 20.0
 
 @export var max_ink := 50000.0
 @export var ink_per_cell := 1.0

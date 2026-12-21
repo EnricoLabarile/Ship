@@ -40,9 +40,6 @@
 resource_local_to_scene = true
 size = Vector3(30, 10, 30)
 
-[sub_resource type="BoxMesh" id="BoxMesh_8ksrx"]
-size = Vector3(6, 6, 6)
-
 [sub_resource type="Environment" id="Environment_qaovu"]
 ssao_intensity = 4.29
 adjustment_enabled = true
@@ -79,10 +76,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
 shape = SubResource("BoxShape3D_2en6p")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="00 Gameplay/Interactibles" unique_id=367274182]
-transform = Transform3D(0.79341805, 0, -0.608677, 0, 1, 0, 0.608677, 0, 0.79341805, -2.7776413, 0, 73.70587)
-mesh = SubResource("BoxMesh_8ksrx")
 
 [node name="Crate2" parent="00 Gameplay/Interactibles" unique_id=338493388 instance=ExtResource("23_l8mt4")]
 transform = Transform3D(0.99470013, 0, 0.10281912, 0, 1, 0, -0.10281912, 0, 0.99470013, 9.40114, 0, 54.3183)

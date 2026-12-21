@@ -1,5 +1,7 @@
 extends CharacterBody3D
 
+
+
 const FIREBALL_SCENE := preload("res://Gameplay/SeaImp/FireBall.tscn")
 
 @export var wake_radius := 15.0

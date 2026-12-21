@@ -27,6 +27,9 @@ func on_body_exited(body: Node3D) -> void:
 func start_tow() -> void:
 	towed = true
 	grabbed.emit()
+	
+	Haptics.buzz()
+	$AudioStreamPlayer.play()
 
 func stop_tow() -> void:
 	

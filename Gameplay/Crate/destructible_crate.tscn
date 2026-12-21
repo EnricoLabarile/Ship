@@ -1,19 +1,16 @@
 [gd_scene format=3 uid="uid://877t6gcj3w7l"]
 
+[ext_resource type="PackedScene" uid="uid://dimm20qoiksx6" path="res://Gameplay/00_Modules/health/health.tscn" id="1_g2ch5"]
 [ext_resource type="PackedScene" uid="uid://bg3u47rtvhn5f" path="res://Gameplay/Crate/sm_destructible_crate_01_a.fbx" id="1_ge6b7"]
-[ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="2_g2ch5"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
 size = Vector3(3, 3, 3)
 
 [node name="Crate" type="StaticBody3D" unique_id=380551739]
 
-[node name="sm_destructible_crate_01_a" parent="." unique_id=1654031841 instance=ExtResource("1_ge6b7")]
+[node name="health" parent="." unique_id=905183788 instance=ExtResource("1_g2ch5")]
 
-[node name="Health" type="Node" parent="." unique_id=740819414]
-script = ExtResource("2_g2ch5")
-max_health = 1
-metadata/_custom_type_script = "uid://g40au4wbco4l"
+[node name="sm_destructible_crate_01_a" parent="." unique_id=1654031841 instance=ExtResource("1_ge6b7")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1982784081]
 shape = SubResource("BoxShape3D_8ksrx")
