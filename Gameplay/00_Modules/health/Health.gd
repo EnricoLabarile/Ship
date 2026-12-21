@@ -10,9 +10,8 @@ signal died
 @export var blink_time := 0.1
 @export var blink_count := 2
 
-
-
-
+@export var hurt_sfx :  AudioStream
+@export var die_sfx :  AudioStream
 
 
 var black := StandardMaterial3D.new() #we are assigning this dynamically, to make parent blink black
@@ -27,6 +26,7 @@ func take_damage(amount:int) -> void:
 		died.emit()
 		if free_parent:
 			
+			await $AudioStreamPlayer_Kill.play()
 			get_parent().queue_free()
 			#get_parent().queue_free()
 	else:

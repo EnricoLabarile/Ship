@@ -6,9 +6,11 @@
 [ext_resource type="PackedScene" uid="uid://dww4c48yymfkh" path="res://Environment/Terrain/sm_island_arch_01_a.fbx" id="3_f7aoj"]
 [ext_resource type="PackedScene" uid="uid://cqr551a7bg7hu" path="res://Gameplay/00_Modules/towable/towable.tscn" id="4_2en6p"]
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
+[ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="4_clfof"]
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
 [ext_resource type="PackedScene" uid="uid://cq2pet7g7tagx" path="res://Environment/Cloud/clouds.tscn" id="5_1pd6u"]
+[ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="5_mxriq"]
 [ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="5_p68c8"]
 [ext_resource type="PackedScene" uid="uid://ej51a83cgjnk" path="res://Environment/Terrain/sm_island_corner_in_32x32.fbx" id="6_vd8s3"]
 [ext_resource type="PackedScene" uid="uid://4ckd2aes8hrm" path="res://Environment/Terrain/sm_island_edge_16x16.fbx" id="7_vd8s3"]
@@ -70,10 +72,15 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 
 [node name="Dangers" type="Node" parent="00 Gameplay" unique_id=641643123]
 
 [node name="SeaImp2" parent="00 Gameplay/Dangers" unique_id=702812648 instance=ExtResource("23_56v6n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116, 0, -136)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 276)
 
 [node name="CollisionShape3D" parent="00 Gameplay/Dangers/SeaImp2/SwimArea" parent_id_path=PackedInt32Array(702812648, 20999373) index="0" unique_id=994384661]
 shape = SubResource("BoxShape3D_2en6p")
+
+[node name="Health" parent="00 Gameplay/Dangers/SeaImp2" index="4" unique_id=460320372]
+max_health = 2
+hurt_sfx = ExtResource("4_clfof")
+die_sfx = ExtResource("5_mxriq")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
 
@@ -1367,6 +1374,9 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 48, 
 
 [node name="sm_beach_corner_out_16x19" parent="02 Landscape/Terrain_Grid" unique_id=2019909768 instance=ExtResource("18_f1qia")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 40, 0, 128)
+
+[node name="SeaImp" parent="02 Landscape/Terrain_Grid" unique_id=916496059 instance=ExtResource("23_56v6n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 216)
 
 [node name="sm_island_spire_02_a" parent="02 Landscape" unique_id=645398960 instance=ExtResource("19_age8n")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 0, 24)

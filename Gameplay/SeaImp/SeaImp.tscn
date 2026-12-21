@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://fp546pwrlvxi" path="res://Gameplay/SeaImp/SeaImp.gd" id="1_xc8m6"]
 [ext_resource type="Texture2D" uid="uid://badl0ntiavvor" path="res://Gameplay/FishingSpot/FishingSpot.png" id="2_nqhf5"]
 [ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="4_i6k8y"]
+[ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="5_x5tpv"]
+[ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="6_kgljb"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 
@@ -52,4 +54,7 @@ debug_color = Color(18.892157, 18.892157, 18.892157, 1)
 
 [node name="Health" type="Node" parent="." unique_id=460320372]
 script = ExtResource("4_i6k8y")
+max_health = 1
+hurt_sfx = ExtResource("5_x5tpv")
+die_sfx = ExtResource("6_kgljb")
 metadata/_custom_type_script = "uid://g40au4wbco4l"
