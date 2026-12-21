@@ -1512,6 +1512,6 @@ speaker_name = "Buoy"
 lines = Array[String](["Hit me"])
 
 [node name="Towable" parent="BuoyBase" unique_id=1579128069 instance=ExtResource("4_2en6p")]
-transform = Transform3D(0.79341805, 0, -0.608677, 0, 1, 0, 0.608677, 0, 0.79341805, -6.7776413, 0, -22.294128)
+transform = Transform3D(0.79341805, 0, -0.608677, 0, 1, 0, 0.608677, 0, 0.79341805, 0, 0, 0)
 
 [editable path="00 Gameplay/Dangers/SeaImp2"]
