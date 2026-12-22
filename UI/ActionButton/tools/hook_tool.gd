@@ -8,7 +8,6 @@ func find_towable_in_reach() -> Towable:
 	for towable in get_tree().get_nodes_in_group("towable"):
 		if towable.boat_in_reach:
 			return towable
-			get_parent().icon_tool_pulse(true)
 	return null
 
 

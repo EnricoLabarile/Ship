@@ -3,6 +3,7 @@ extends Control
 # The tool's icon, drawn on top of the button's own picture (the gear stays).
 @onready var icon: TextureRect = $Picture/Icon
 
+var pulse_tween = create_tween()
 
 
 # Looks through the children for the tool whose item is the one in hand.
@@ -65,18 +66,22 @@ func icon_tool_busy(on:bool) -> void:
 	else:
 		get_child(0).self_modulate = Color(1.0,1.0,1.0,1)
 
+
+ #needs more work
 func icon_tool_pulse(on:bool) -> void:
 	
-	var tween = create_tween()
+	pulse_tween.set_loops()
 	
 	if on:
+		if pulse_tween == null:
+			
+			pulse_tween.tween_property(get_child(0), "self_modulate", Color.BLACK, 0.1)
+			pulse_tween.tween_property(get_child(0), "self_modulate", Color.WHITE, 0.1)
 		
-		tween.tween_property(get_child(0), "self_modulate", Color.BLACK, 0.1)
-		tween.tween_property(get_child(0), "self_modulate", Color.WHITE, 0.1)
 		
 	else:
 		
-		tween.kill()
+		pulse_tween.kill()
 		get_child(0).self_modulate = Color(0.0,0.0,0.0,1)
 		
 		
