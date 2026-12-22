@@ -14,6 +14,7 @@ func find_towable_in_reach() -> Towable:
 func use() -> bool:
 	if hooked != null:
 		hooked.stop_tow()
+		
 		get_parent().icon_tool_busy(false) #turn icon back to white, hook no longer busy
 		
 		hooked = null
@@ -24,6 +25,7 @@ func use() -> bool:
 	if towable == null:
 		return false
 	towable.start_tow()
+	
 	get_parent().icon_tool_busy(true) #turn icon black, to signal hook is currently busy
 	
 	hooked = towable
