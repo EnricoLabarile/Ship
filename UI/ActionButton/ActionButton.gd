@@ -4,6 +4,7 @@ extends Control
 @onready var icon: TextureRect = $Picture/Icon
 
 
+
 # Looks through the children for the tool whose item is the one in hand.
 func find_equipped_tool() -> ItemTool:
 	for child in get_children():
@@ -56,3 +57,31 @@ func _gui_input(event: InputEvent) -> void:
 func _ready() -> void:
 	Inventory.equipped_changed.connect(refresh_icon)
 	refresh_icon()
+
+func icon_tool_busy(on:bool) -> void:
+	
+	if on:
+		get_child(0).self_modulate = Color(0.0,0.0,0.0,1)
+	else:
+		get_child(0).self_modulate = Color(1.0,1.0,1.0,1)
+
+func icon_tool_pulse(on:bool) -> void:
+	
+	var tween = create_tween()
+	
+	if on:
+		
+		tween.tween_property(get_child(0), "self_modulate", Color.BLACK, 0.1)
+		tween.tween_property(get_child(0), "self_modulate", Color.WHITE, 0.1)
+		
+	else:
+		
+		tween.kill()
+		get_child(0).self_modulate = Color(0.0,0.0,0.0,1)
+		
+		
+		
+		
+		
+		
+		

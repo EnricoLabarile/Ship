@@ -6,11 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://dww4c48yymfkh" path="res://Environment/Terrain/sm_island_arch_01_a.fbx" id="3_f7aoj"]
 [ext_resource type="PackedScene" uid="uid://cqr551a7bg7hu" path="res://Gameplay/00_Modules/towable/towable.tscn" id="4_2en6p"]
 [ext_resource type="PackedScene" uid="uid://d4hlwbbup705t" path="res://UI/UserInterface.tscn" id="4_8lvve"]
-[ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="4_clfof"]
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
 [ext_resource type="PackedScene" uid="uid://cq2pet7g7tagx" path="res://Environment/Cloud/clouds.tscn" id="5_1pd6u"]
-[ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="5_mxriq"]
 [ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="5_p68c8"]
 [ext_resource type="PackedScene" uid="uid://ej51a83cgjnk" path="res://Environment/Terrain/sm_island_corner_in_32x32.fbx" id="6_vd8s3"]
 [ext_resource type="PackedScene" uid="uid://4ckd2aes8hrm" path="res://Environment/Terrain/sm_island_edge_16x16.fbx" id="7_vd8s3"]
@@ -76,11 +74,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 276)
 
 [node name="CollisionShape3D" parent="00 Gameplay/Dangers/SeaImp2/SwimArea" parent_id_path=PackedInt32Array(702812648, 20999373) index="0" unique_id=994384661]
 shape = SubResource("BoxShape3D_2en6p")
-
-[node name="Health" parent="00 Gameplay/Dangers/SeaImp2" index="4" unique_id=460320372]
-max_health = 2
-hurt_sfx = ExtResource("4_clfof")
-die_sfx = ExtResource("5_mxriq")
 
 [node name="Interactibles" type="Node" parent="00 Gameplay" unique_id=680037882]
 
@@ -1498,7 +1491,7 @@ item = ExtResource("31_3u5y8")
 amount = 2
 
 [node name="Pickup5" parent="." unique_id=591624195 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 96)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 76)
 item = ExtResource("32_i233b")
 amount = 50
 

@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dimm20qoiksx6" path="res://Gameplay/00_Modules/health/health.tscn" id="1_g2ch5"]
 [ext_resource type="PackedScene" uid="uid://bg3u47rtvhn5f" path="res://Gameplay/Crate/sm_destructible_crate_01_a.fbx" id="1_ge6b7"]
+[ext_resource type="PackedScene" uid="uid://cqr551a7bg7hu" path="res://Gameplay/00_Modules/towable/towable.tscn" id="3_acg78"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
 size = Vector3(3, 3, 3)
@@ -15,3 +16,5 @@ max_health = 1
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1982784081]
 shape = SubResource("BoxShape3D_8ksrx")
+
+[node name="Towable" parent="." unique_id=1579128069 instance=ExtResource("3_acg78")]
