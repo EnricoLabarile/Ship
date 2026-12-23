@@ -10,6 +10,7 @@ POSITION = vec4(VERTEX.xy * 2.0, 0.5, 1.0);
 
 uniform sampler2D fog_tex : filter_linear;
 uniform float world_size = 512.0;
+uniform float cell_size = 4.0;
 
 uniform float fog_strength : hint_range(0.0,1.0) = 1.0;
 
@@ -35,14 +36,31 @@ float t = a.y / (a.y - b.y);
 return a + (b-a) * t;
 }
 
+float cell_fog(vec2 cell) {
+	
+	vec2 cell_middle = (cell + 0.5) * cell_size;
+	return step(boat_sight, distance(cell_middle, boat_spot));
+}
+
+float boat_hole(vec2 point) {
+	vec2 place = point / cell_size - 0.5;
+	vec2 cell = floor(place);
+	vec2 blend = fract(place);
+	float top = mix(cell_fog(cell), cell_fog(cell + vec2(1.0, 0.0)), blend.x);
+	float bottom = mix(cell_fog(cell + vec2(0.0, 1.0)), cell_fog(cell + vec2(1.0, 1.0)), blend.x);
+	return mix(top, bottom, blend.y);
+}
 
 void fragment() {
+	
+	
+	
 ALBEDO = fog_color.rgb;
 vec3 water = water_point(SCREEN_UV, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
 vec2 map_uv = (water.xz + world_size / 2.0) / world_size;
 
 float amount = texture (fog_tex, map_uv).r;
-amount *= smoothstep(boat_sight-boat_edge, boat_sight, distance (water.xz, boat_spot));
+amount *= boat_hole(water.xz);
 if (use_remap) {
 	vec3 scene = texture(screen_tex, SCREEN_UV).rgb;
 	float light = max(dot(scene, vec3(0.299, 0.587, 0.114)), 0.001);

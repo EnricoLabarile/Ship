@@ -20,8 +20,6 @@ var ink_tool_active = false
 
 func _ready() -> void:
 		
-	ink = 80.0
-	
 	cells = int(world_size / cell_size)
 	image = Image.create(cells, cells, false, Image.FORMAT_L8)
 	image.fill(Color.WHITE)
@@ -64,9 +62,9 @@ func reveal(point: Vector3) -> void: #masking out the fog
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				
-				if ink < ink_per_cell: #if ink is too low, skip drawing the current cell (that belongs to the fog)
+				if not Inventory.use_one("Ink"): #if ink is too low, skip drawing the current cell (that belongs to the fog)
 					continue
-				ink -= ink_per_cell
+				
 				
 				image.set_pixel(x, z, Color.BLACK)
 				changed = true
