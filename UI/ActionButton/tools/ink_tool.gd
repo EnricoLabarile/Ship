@@ -1,11 +1,8 @@
 class_name InkTool
 extends ItemTool
 
-var equipped = false
-var fog = preload("res://PostProcess/Fog/Fog.gd")
+
 
 func use() -> bool:
-	
-	Fog.ink_equipped = true
-		
-	return true
+#	var fog = get_first_node_in_group("Fog")
+	return false

@@ -16,12 +16,11 @@ var cells: int
 var image: Image
 var texture: ImageTexture
 var ink:= 0.0 
-var ink_equipped = true
+var ink_tool_active = false
 
 func _ready() -> void:
-	
-	
-	ink = 10.0
+		
+	ink = 80.0
 	
 	cells = int(world_size / cell_size)
 	image = Image.create(cells, cells, false, Image.FORMAT_L8)
@@ -44,6 +43,13 @@ func _physics_process(_delta: float) -> void:
 	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
 func reveal(point: Vector3) -> void: #masking out the fog
+	
+	if Inventory.equipped != "Ink":
+		return
+	
+	
+	if not ink_tool_active:
+		return
 	
 	var changed := false
 	var reach := int(ceil(sight / cell_size))
