@@ -2,4 +2,7 @@
 
 [resource]
 diffuse_mode = 2
-albedo_color = Color(0.35531357, 0.35531357, 0.3553135, 1)
+albedo_color = Color(0.8672607, 0.86726063, 0.8672606, 1)
+texture_filter = 0
+stencil_flags = 2
+stencil_outline_thickness = 0.45

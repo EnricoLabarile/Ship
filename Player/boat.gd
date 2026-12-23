@@ -4,10 +4,10 @@ extends CharacterBody3D
 @export var top_speed := 8.0
 @export var acceleration := 10.0
 
-@export var roll_degrees := 3.0
-@export var pitch_degrees := 2.0
-@export var bob_height := 0.1
-@export var wave_period := 5.0
+@export var roll_degrees := 5.0
+@export var pitch_degrees := 5.0
+@export var bob_height := 0.2
+@export var wave_period := 3.0
 
 @export var turn_tilt_degrees := 20.0
 @export var tilt_speed := 1.0

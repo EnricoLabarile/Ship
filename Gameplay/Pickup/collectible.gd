@@ -1,3 +1,4 @@
+class_name Collectible
 extends Area3D
 
 @export var item: ItemData

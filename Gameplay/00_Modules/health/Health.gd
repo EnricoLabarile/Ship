@@ -13,19 +13,38 @@ signal died
 @export var hurt_sfx :  AudioStream
 @export var die_sfx :  AudioStream
 
+const LOOT_SCENE = preload("res://Gameplay/Pickup/collectible.tscn")
+@export var loot_item : ItemData
+@export var loot_amount : int = 1
+
 
 var black := StandardMaterial3D.new() #we are assigning this dynamically, to make parent blink black
 var health := 0
+
+func drop_loot() -> void:
+	
+	if loot_item == null:
+		return
+		
+	var loot = LOOT_SCENE.instantiate()
+	loot.item = loot_item
+	loot.amount = loot_amount
+	
+	get_tree().current_scene.add_child(loot)
+	loot.global_position = get_parent().global_position
+	
 
 func take_damage(amount:int) -> void:
 	if health <= 0:
 		return
 	health -= amount
 	damaged.emit(amount)
+	
+	
 	if health <= 0:
 		died.emit()
 		if free_parent:
-			
+			drop_loot()
 			get_parent().queue_free()
 			#get_parent().queue_free()
 	else:

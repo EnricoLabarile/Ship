@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dimm20qoiksx6" path="res://Gameplay/00_Modules/health/health.tscn" id="4_x5tpv"]
 [ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="5_x5tpv"]
 [ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="6_kgljb"]
+[ext_resource type="AudioStream" uid="uid://m7lkjles3tn3" path="res://Audio/SFX/Growl_01.ogg" id="7_kgljb"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://UI/inventory/item_data/coin.tres" id="7_xhj5a"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 
@@ -18,7 +20,7 @@ albedo_texture = ExtResource("2_nqhf5")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
 resource_local_to_scene = true
-size = Vector3(30, 10, 30)
+size = Vector3(60, 10, 60)
 
 [node name="SeaImp" type="CharacterBody3D" unique_id=702812648]
 script = ExtResource("1_xc8m6")
@@ -55,3 +57,7 @@ debug_color = Color(18.892157, 18.892157, 18.892157, 1)
 [node name="health" parent="." unique_id=905183788 instance=ExtResource("4_x5tpv")]
 hurt_sfx = ExtResource("5_x5tpv")
 die_sfx = ExtResource("6_kgljb")
+loot_item = ExtResource("7_xhj5a")
+
+[node name="AudioStreamPlayer_Growl" type="AudioStreamPlayer" parent="." unique_id=1873717815]
+stream = ExtResource("7_kgljb")

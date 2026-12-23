@@ -94,7 +94,8 @@ func spit() -> void:
 	var ball := FIREBALL_SCENE.instantiate()
 	get_parent().add_child(ball)
 	ball.launch(start, target, fireball_speed, fireball_hit_radius, fireball_life)
-
+	$AudioStreamPlayer_Growl.play()
+	
 func _ready() -> void:
 	boat = get_tree().get_first_node_in_group("player")
 	hide_all()
