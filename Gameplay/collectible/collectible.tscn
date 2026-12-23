@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://cif5miukfpfm3"]
 
-[ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/Pickup/collectible.gd" id="1_mttr6"]
-[ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="3_clcp4"]
+[ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/collectible/collectible.gd" id="1_xknad"]
+[ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="2_2ll8l"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 radius = 3.0
 
 [node name="collectible" type="Area3D" unique_id=1992480564]
-script = ExtResource("1_mttr6")
+script = ExtResource("1_xknad")
 
 [node name="shape" type="CollisionShape3D" parent="." unique_id=558365618]
 shape = SubResource("SphereShape3D_8ksrx")
@@ -20,11 +20,12 @@ billboard = 1
 render_priority = 4
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=792715801]
-stream = ExtResource("3_clcp4")
+stream = ExtResource("2_2ll8l")
 
 [node name="Label3D" type="Label3D" parent="." unique_id=1907457582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0061067, 0)
 pixel_size = 0.01
 billboard = 1
 text = "Pickup"
-font_size = 73
+font_size = 108
+outline_size = 51

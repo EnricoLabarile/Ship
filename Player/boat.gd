@@ -1,8 +1,8 @@
 extends CharacterBody3D
 
 @export var turn_rate := 2.0
-@export var top_speed := 8.0
-@export var acceleration := 10.0
+@export var top_speed := 10.0
+@export var acceleration := 5.0
 
 @export var roll_degrees := 5.0
 @export var pitch_degrees := 5.0
@@ -23,6 +23,8 @@ extends CharacterBody3D
 @onready var current: WaterCurrent = get_node_or_null("WaterCurrent")
 
 @onready var boat_sfx: boat_sfx = $boat_sfx
+@onready var anchor_hidden = true
+
 
 var ui
 var speed := 0.0
@@ -38,14 +40,15 @@ var was_touching := false #needed for screenshake
 
 
 func _ready() -> void:
+	
 	ui = get_tree().get_first_node_in_group("ui")
 	height = position.y
 	model_height = model.position.y
 
 func _physics_process(delta: float) -> void:
+	
 	steer(delta)
 	move(delta)
-
 
 func steer(delta: float) -> void:
 	if ui == null:
@@ -54,20 +57,26 @@ func steer(delta: float) -> void:
 	rudder_now = rudder
 	rotate_y(-rudder * turn_rate * delta)
 
-func move(delta: float) -> void:
+func move(delta: float) -> void:	
 	var throttle := 0.0
+	
 	if ui != null:
 		throttle = ui.throttle()
 	speed = move_toward(speed, top_speed * throttle, acceleration * delta)
-	
 	boat_sfx.engine_revving(throttle, delta)
-	
 	velocity = -transform.basis.z * speed
 	
+	#--------------------------
+	
+	if throttle < 0.02 and absf(rudder_now) < 0.02:
+		$anchor.visible = true
+	else:
+		$anchor.visible = false
+	#---------------------------
 	if current != null:
 		velocity += current.push
 		
-	move_and_slide()
+	move_and_slide()		
 	
 	var touching := get_slide_collision_count() > 0
 	
@@ -93,3 +102,12 @@ func _process(delta: float) -> void:
 	wake.emitting = speed > top_speed * 0.06
 	
 	
+func toggle_anchor() -> void:
+		
+	if anchor_hidden == false:
+		$anchor.show()
+		anchor_hidden = true
+		
+	else:
+		$anchor.hide()
+		anchor_hidden = false

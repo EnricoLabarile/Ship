@@ -13,7 +13,7 @@ signal died
 @export var hurt_sfx :  AudioStream
 @export var die_sfx :  AudioStream
 
-const LOOT_SCENE = preload("res://Gameplay/Pickup/collectible.tscn")
+const LOOT_SCENE = preload("res://Gameplay/collectible/collectible.tscn")
 @export var loot_item : ItemData
 @export var loot_amount : int = 1
 
