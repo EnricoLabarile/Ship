@@ -30,13 +30,13 @@
 [ext_resource type="PackedScene" uid="uid://ba43mhoed6mmb" path="res://Environment/Terrain/sm_island_debris_01_A.fbx" id="26_qb14k"]
 [ext_resource type="PackedScene" uid="uid://dkw2nuevhi86x" path="res://Environment/Flora/sm_pine_01_a.fbx" id="28_f0va1"]
 [ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/collectible/collectible.tscn" id="29_rrpuu"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/Bomb/bomb.tres" id="30_pkq3l"]
-[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/Coin/coin.tres" id="31_3u5y8"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="30_pkq3l"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="31_3u5y8"]
 [ext_resource type="PackedScene" uid="uid://bbdrioqtmr4ln" path="res://Gameplay/Buoy/buoy.tscn" id="31_t0d7t"]
-[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/Hook/hook.tres" id="32_i233b"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="32_i233b"]
 [ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="34_2en6p"]
 [ext_resource type="PackedScene" uid="uid://54ro8sktf2qs" path="res://Environment/Flora/sm_pine_02_a.fbx" id="36_iostd"]
-[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/Ink/ink.tres" id="37_clfof"]
+[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="37_clfof"]
 
 [sub_resource type="Environment" id="Environment_qaovu"]
 ssao_intensity = 4.29

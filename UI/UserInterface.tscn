@@ -8,10 +8,10 @@
 [ext_resource type="PackedScene" uid="uid://d2beld5dpxkwa" path="res://Gameplay/Tools/Inventory/inventory_slot.tscn" id="3_x8nsj"]
 [ext_resource type="PackedScene" uid="uid://0052xrbkmu4r" path="res://Gameplay/Tools/ActionButton/ActionButton.tscn" id="4_7b8bc"]
 [ext_resource type="PackedScene" uid="uid://dwkbegvr6hr1e" path="res://UI/LogBook/LogBook.tscn" id="5_5numv"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/Bomb/bomb.tres" id="5_x8nsj"]
-[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/Coin/coin.tres" id="6_x8nsj"]
-[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/Hook/hook.tres" id="7_5t10l"]
-[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/Ink/ink.tres" id="8_h7qub"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="5_x8nsj"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="6_x8nsj"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="7_5t10l"]
+[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="8_h7qub"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1

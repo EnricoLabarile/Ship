@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://m7778rcni3b1"]
 
 [ext_resource type="Texture2D" uid="uid://dqcen74ahcgtc" path="res://Gameplay/Tools/Bomb/t_Bomb.png" id="1_pctwl"]
-[ext_resource type="Script" uid="uid://b0x6t2pbedr7b" path="res://Gameplay/Tools/item_data.gd" id="2_ulrxq"]
+[ext_resource type="Script" uid="uid://b0x6t2pbedr7b" path="res://Gameplay/Tools/item_data/item_data.gd" id="2_ulrxq"]
 
 [resource]
 script = ExtResource("2_ulrxq")
