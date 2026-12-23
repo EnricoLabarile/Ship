@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b0ilot863a3iv"]
 
-[ext_resource type="Script" uid="uid://nthj44x62luo" path="res://Gameplay/Bomb/bomb.gd" id="1_f1rqo"]
-[ext_resource type="Texture2D" uid="uid://dqcen74ahcgtc" path="res://Gameplay/Bomb/t_Bomb.png" id="1_lmqui"]
-[ext_resource type="Texture2D" uid="uid://e8un6b8kgtet" path="res://Gameplay/Bomb/t_Bomb_Explosion.png" id="2_kmeqs"]
+[ext_resource type="Script" uid="uid://nthj44x62luo" path="res://Gameplay/Tools/Bomb/bomb.gd" id="1_f1rqo"]
+[ext_resource type="Texture2D" uid="uid://dqcen74ahcgtc" path="res://Gameplay/Tools/Bomb/t_Bomb.png" id="1_lmqui"]
+[ext_resource type="Texture2D" uid="uid://e8un6b8kgtet" path="res://Gameplay/Tools/Bomb/t_Bomb_Explosion.png" id="2_kmeqs"]
 [ext_resource type="Script" uid="uid://bqa06wtc2d1ad" path="res://Gameplay/00_Modules/current/Current.gd" id="4_fj4ca"]
 [ext_resource type="AudioStream" uid="uid://8gj721q467ru" path="res://Audio/SFX/Explosion_01.ogg" id="5_vyu6m"]
 

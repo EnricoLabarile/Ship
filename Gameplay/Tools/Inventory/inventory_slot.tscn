@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d2beld5dpxkwa"]
 
-[ext_resource type="Script" uid="uid://b5nrbt8r0cpjx" path="res://UI/LogBook/logbook_slot.gd" id="2_8hjtm"]
-[ext_resource type="Texture2D" uid="uid://dyyig2lkejcdx" path="res://UI/inventory/t_inventory_slot.png" id="3_jwibe"]
+[ext_resource type="Script" uid="uid://b5nrbt8r0cpjx" path="res://Gameplay/Tools/Inventory/logbook_slot.gd" id="2_8hjtm"]
+[ext_resource type="Texture2D" uid="uid://dyyig2lkejcdx" path="res://Gameplay/Tools/Inventory/t_inventory_slot.png" id="3_jwibe"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_8ksrx"]
 font_size = 29

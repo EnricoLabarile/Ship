@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bo7r3q2234ib0"]
 
-[ext_resource type="Texture2D" uid="uid://e4x615ccce2" path="res://UI/Coins/t_coin_01.png" id="1_xpies"]
+[ext_resource type="Texture2D" uid="uid://e4x615ccce2" path="res://Gameplay/Tools/Coin/t_coin_01.png" id="1_xpies"]
 
 [sub_resource type="SystemFont" id="SystemFont_qaovu"]
 

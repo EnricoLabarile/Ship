@@ -1,7 +1,7 @@
 class_name BombTool
 extends ItemTool
 
-const BOMB_SCENE = preload("res://Gameplay/Bomb/Bomb.tscn")
+const BOMB_SCENE = preload("res://Gameplay/Tools/Bomb/Bomb.tscn")
 
 
 func use() -> bool:

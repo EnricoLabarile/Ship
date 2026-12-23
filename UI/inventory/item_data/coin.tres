@@ -1,9 +1,0 @@
-[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://2mukkqkv5fcy"]
-
-[ext_resource type="Texture2D" uid="uid://e4x615ccce2" path="res://UI/Coins/t_coin_01.png" id="1_ybxcj"]
-[ext_resource type="Script" uid="uid://b0x6t2pbedr7b" path="res://UI/inventory/item_data/item_data.gd" id="2_0i8rh"]
-
-[resource]
-script = ExtResource("2_0i8rh")
-id = "Coin"
-icon = ExtResource("1_ybxcj")

@@ -1,9 +1,0 @@
-[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bexcdxmy6s1c6"]
-
-[ext_resource type="Texture2D" uid="uid://ceqxclsd8ud5n" path="res://Gameplay/Ink/t_ink_bottle.png" id="1_nkpef"]
-[ext_resource type="Script" uid="uid://b0x6t2pbedr7b" path="res://UI/inventory/item_data/item_data.gd" id="2_5dbyl"]
-
-[resource]
-script = ExtResource("2_5dbyl")
-id = "Ink"
-icon = ExtResource("1_nkpef")

@@ -2,8 +2,8 @@
 
 [ext_resource type="Shader" uid="uid://byqjledhiu4l7" path="res://PostProcess/Outline/Outline.gdshader" id="1_88gwk"]
 [ext_resource type="PackedScene" uid="uid://cpiawhyw0tp4j" path="res://PostProcess/Dither/Dither.tscn" id="2_m7pi7"]
-[ext_resource type="Shader" uid="uid://vipwu6a6i80u" path="res://PostProcess/Fog/Fog.gdshader" id="3_m7pi7"]
-[ext_resource type="Script" uid="uid://ci8e0485pwqxg" path="res://PostProcess/Fog/Fog.gd" id="4_j4sjc"]
+[ext_resource type="Shader" uid="uid://vipwu6a6i80u" path="res://Gameplay/Tools/Ink/Fog/Fog.gdshader" id="3_m7pi7"]
+[ext_resource type="Script" uid="uid://ci8e0485pwqxg" path="res://Gameplay/Tools/Ink/Fog/Fog.gd" id="4_j4sjc"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r8b4n"]
 render_priority = 1

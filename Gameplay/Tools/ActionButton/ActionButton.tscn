@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://0052xrbkmu4r"]
 
-[ext_resource type="Script" uid="uid://b7fl0kgfp8yfg" path="res://UI/ActionButton/ActionButton.gd" id="1_ibiyp"]
-[ext_resource type="Script" uid="uid://cam8dqd2gt5qo" path="res://UI/ActionButton/tools/hook_tool.gd" id="2_2r3s6"]
-[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://UI/inventory/item_data/bomb.tres" id="2_c4hcc"]
-[ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="2_ibiyp"]
-[ext_resource type="Script" uid="uid://ci7sma0eujnrf" path="res://UI/ActionButton/tools/bomb_tool.gd" id="4_mt1qh"]
-[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://UI/inventory/item_data/hook.tres" id="6_i46rx"]
-[ext_resource type="Script" uid="uid://ptwga3osyyod" path="res://UI/ActionButton/tools/ink_tool.gd" id="7_jgnqu"]
-[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://UI/inventory/item_data/ink.tres" id="8_i8bsq"]
+[ext_resource type="Script" uid="uid://b7fl0kgfp8yfg" path="res://Gameplay/Tools/ActionButton/ActionButton.gd" id="1_ibiyp"]
+[ext_resource type="Script" uid="uid://cam8dqd2gt5qo" path="res://Gameplay/Tools/Hook/hook_tool.gd" id="2_2r3s6"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/Bomb/bomb.tres" id="2_c4hcc"]
+[ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://Gameplay/Tools/ActionButton/T_UI_ActionButton.png" id="2_ibiyp"]
+[ext_resource type="Script" uid="uid://ci7sma0eujnrf" path="res://Gameplay/Tools/Bomb/bomb_tool.gd" id="4_mt1qh"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/Hook/hook.tres" id="6_i46rx"]
+[ext_resource type="Script" uid="uid://ptwga3osyyod" path="res://Gameplay/Tools/Ink/ink_tool.gd" id="7_jgnqu"]
+[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/Ink/ink.tres" id="8_i8bsq"]
 
 [node name="ActionButton" type="Control" unique_id=695293437]
 layout_mode = 3

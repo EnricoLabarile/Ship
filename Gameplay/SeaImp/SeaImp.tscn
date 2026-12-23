@@ -7,7 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://c43eja061upj7" path="res://Audio/SFX/Monster_Hurt_01.ogg" id="5_x5tpv"]
 [ext_resource type="AudioStream" uid="uid://kcobr8y2bw23" path="res://Audio/SFX/Monster_Defeat_01.ogg" id="6_kgljb"]
 [ext_resource type="AudioStream" uid="uid://m7lkjles3tn3" path="res://Audio/SFX/Growl_01.ogg" id="7_kgljb"]
-[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://UI/inventory/item_data/coin.tres" id="7_xhj5a"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/Coin/coin.tres" id="7_xhj5a"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 

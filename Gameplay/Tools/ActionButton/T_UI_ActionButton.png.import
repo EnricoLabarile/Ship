@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqcen74ahcgtc"
-path.s3tc="res://.godot/imported/t_Bomb.png-c777602b53ee146b0f06bcb3053c9a89.s3tc.ctex"
-path.etc2="res://.godot/imported/t_Bomb.png-c777602b53ee146b0f06bcb3053c9a89.etc2.ctex"
+uid="uid://bcrf27kucbtmw"
+path.s3tc="res://.godot/imported/T_UI_ActionButton.png-2a3be2ef0fd0a69d38b967eebe867565.s3tc.ctex"
+path.etc2="res://.godot/imported/T_UI_ActionButton.png-2a3be2ef0fd0a69d38b967eebe867565.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Gameplay/Bomb/t_Bomb.png"
-dest_files=["res://.godot/imported/t_Bomb.png-c777602b53ee146b0f06bcb3053c9a89.s3tc.ctex", "res://.godot/imported/t_Bomb.png-c777602b53ee146b0f06bcb3053c9a89.etc2.ctex"]
+source_file="res://Gameplay/Tools/ActionButton/T_UI_ActionButton.png"
+dest_files=["res://.godot/imported/T_UI_ActionButton.png-2a3be2ef0fd0a69d38b967eebe867565.s3tc.ctex", "res://.godot/imported/T_UI_ActionButton.png-2a3be2ef0fd0a69d38b967eebe867565.etc2.ctex"]
 
 [params]
 

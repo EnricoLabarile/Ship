@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dyyig2lkejcdx"
-path="res://.godot/imported/t_inventory_slot.png-9c9723b3240314a7de3d60930822698e.ctex"
+path="res://.godot/imported/t_inventory_slot.png-338b14899564b8abec24b9179868105c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://UI/inventory/t_inventory_slot.png"
-dest_files=["res://.godot/imported/t_inventory_slot.png-9c9723b3240314a7de3d60930822698e.ctex"]
+source_file="res://Gameplay/Tools/Inventory/t_inventory_slot.png"
+dest_files=["res://.godot/imported/t_inventory_slot.png-338b14899564b8abec24b9179868105c.ctex"]
 
 [params]
 
