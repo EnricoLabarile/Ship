@@ -16,28 +16,35 @@ var cells: int
 var image: Image
 var texture: ImageTexture
 var ink:= 0.0 
+var ink_equipped = true
 
 func _ready() -> void:
+	
+	
+	ink = 10.0
 	
 	cells = int(world_size / cell_size)
 	image = Image.create(cells, cells, false, Image.FORMAT_L8)
 	image.fill(Color.WHITE)
 	texture = ImageTexture.create_from_image(image)
+	
 	var fog_material: ShaderMaterial = material_override
 	fog_material.set_shader_parameter("fog_tex", texture)
 	fog_material.set_shader_parameter("world_size", world_size)
 	
-	ink = max_ink #set initial ink amount
 	fog_material.set_shader_parameter("boat_sight", sight - 5.0) # sight radius is small when we run out of ink
+	
 	if see_through :
 		fog_material.set_shader_parameter("fog_strength", see_through_alpha)
 			
 func _physics_process(_delta: float) -> void:
+	
 	var camera = get_parent()
 	reveal(camera.boat.global_position)
 	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
 func reveal(point: Vector3) -> void: #masking out the fog
+	
 	var changed := false
 	var reach := int(ceil(sight / cell_size))
 	var center_x := int((point.x + world_size / 2.0) / cell_size)
@@ -62,5 +69,6 @@ func reveal(point: Vector3) -> void: #masking out the fog
 		ink_changed.emit(ink, max_ink)
 
 func add_ink(amount:float) -> void:
+	
 	ink = minf(ink + amount, max_ink)
 	ink_changed.emit(ink, max_ink)

@@ -27,20 +27,19 @@ func refresh_icon() -> void:
 		return
 	icon.texture = equipped_tool.item.icon
 
-
+#---------------------------------------------
 func blink_animation() -> void: # button animation, blink black (always)
 	var tween = create_tween()
 	tween.tween_property($Picture, "modulate", Color.BLACK, 0.05)
 	tween.tween_property($Picture, "modulate", Color.WHITE, 0.1)
-
-
+#---------------------------------------------
 func press_animation() -> void: # button animation, squash (only when the tool did something)
 	var tween = create_tween()
 	tween.tween_property($Picture, "scale", Vector2(1.0, 0.8), 0.05)
 	tween.parallel().tween_property($Picture, "position", Vector2(0.0, 7.0), 0.05)
 	tween.tween_property($Picture, "scale", Vector2.ONE, 0.1)
 	tween.parallel().tween_property($Picture, "position", Vector2(0.0, 0.0), 0.05)
-
+#---------------------------------------------
 
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch and event.pressed:
@@ -83,10 +82,6 @@ func icon_tool_pulse(on:bool) -> void:
 		
 		pulse_tween.kill()
 		get_child(0).self_modulate = Color(0.0,0.0,0.0,1)
-		
-		
-		
-		
 		
 		
 		

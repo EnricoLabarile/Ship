@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://bcrf27kucbtmw" path="res://UI/ActionButton/T_UI_ActionButton.png" id="2_ibiyp"]
 [ext_resource type="Script" uid="uid://ci7sma0eujnrf" path="res://UI/ActionButton/tools/bomb_tool.gd" id="4_mt1qh"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://UI/inventory/item_data/hook.tres" id="6_i46rx"]
+[ext_resource type="Script" uid="uid://ptwga3osyyod" path="res://UI/ActionButton/tools/ink_tool.gd" id="7_jgnqu"]
+[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://UI/inventory/item_data/ink.tres" id="8_i8bsq"]
 
 [node name="ActionButton" type="Control" unique_id=695293437]
 layout_mode = 3
@@ -46,3 +48,7 @@ item = ExtResource("2_c4hcc")
 [node name="HookTool" type="Node" parent="." unique_id=682272957]
 script = ExtResource("2_2r3s6")
 item = ExtResource("6_i46rx")
+
+[node name="InkTool" type="Node" parent="." unique_id=1591852071]
+script = ExtResource("7_jgnqu")
+item = ExtResource("8_i8bsq")

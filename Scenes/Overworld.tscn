@@ -1666,3 +1666,8 @@ transform = Transform3D(-0.99999994, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 388)
 item = ExtResource("37_clfof")
 amount = 55
+
+[node name="collectible2" parent="." unique_id=13257833 instance=ExtResource("29_rrpuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88, 0, 396)
+item = ExtResource("32_i233b")
+amount = 55

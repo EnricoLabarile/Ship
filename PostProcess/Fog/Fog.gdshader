@@ -11,9 +11,6 @@ POSITION = vec4(VERTEX.xy * 2.0, 0.5, 1.0);
 uniform sampler2D fog_tex : filter_linear;
 uniform float world_size = 512.0;
 
-uniform sampler2D fog_pattern : source_color, filter_nearest, repeat_enable;
-uniform float pattern_size = 8.0;
-
 uniform float fog_strength : hint_range(0.0,1.0) = 1.0;
 
 // below values are used to sample scene color and darken it, rather than the fog being a semi-transaprent black veil
