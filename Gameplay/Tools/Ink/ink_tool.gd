@@ -8,7 +8,8 @@ func use() -> bool:
 
 	if fog.ink_tool_active != true:
 		fog.ink_tool_active = true
+		fog.sight = 25.0
 	else:
 		fog.ink_tool_active = false
-
+		fog.sight = 15.0
 	return true
