@@ -46,7 +46,7 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 		return
 	
 	
-	if not ink_tool_active:
+	if not free and not ink_tool_active:
 		return
 	
 	var changed := false
@@ -62,7 +62,7 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				
-				if not Inventory.use_one("Ink"): #if ink is too low, skip drawing the current cell (that belongs to the fog)
+				if not free and not Inventory.use_one("Ink"): #if ink is too low, skip drawing the current cell (that belongs to the fog)
 					continue
 				
 				

@@ -1848,3 +1848,4 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 184,
 
 [node name="MapReveal" parent="." unique_id=1072914356 instance=ExtResource("40_wnas4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 4, 232)
+radius = 30.0
