@@ -3,9 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://rgmlg8o8pftb" path="res://Gameplay/store/sm_boat_store_01_a.fbx" id="1_0esun"]
 [ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/collectible/collectible.tscn" id="1_ugj6f"]
 [ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="2_5clb2"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="2_fnx01"]
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="2_i1vuw"]
 [ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="3_0esun"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="4_5clb2"]
+[ext_resource type="PackedScene" uid="uid://b40amnc8x2lb3" path="res://Gameplay/map_reveal/map_reveal.tscn" id="7_o2h5t"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
 size = Vector3(60, 3, 50)
@@ -25,6 +27,7 @@ shape = SubResource("BoxShape3D_8ksrx")
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
 [node name="sm_boat_store_01_a" parent="." unique_id=1368149526 instance=ExtResource("1_0esun")]
+script = ExtResource("2_fnx01")
 
 [node name="Dialogue" parent="sm_boat_store_01_a" unique_id=2147096036 instance=ExtResource("2_5clb2")]
 lines = Array[String](["Welcome! Have a look at what I have available.
@@ -67,5 +70,9 @@ mesh = SubResource("BoxMesh_8ksrx")
 [node name="CSGMesh3D4" type="CSGMesh3D" parent="." unique_id=1079441097]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.169281, -1.9073486e-06, 36.621655)
 mesh = SubResource("BoxMesh_8ksrx")
+
+[node name="MapReveal" parent="." unique_id=1072914356 instance=ExtResource("7_o2h5t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.36153)
+radius = 30.0
 
 [editable path="sm_boat_store_01_a/Dialogue"]
