@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/collectible/collectible.gd" id="1_xknad"]
 [ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="2_2ll8l"]
+[ext_resource type="PackedScene" uid="uid://b2t2nuqywndbb" path="res://Gameplay/collectible/sm_boat_collectible_base_01.fbx" id="3_2ll8l"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="4_up1ed"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 radius = 3.0
@@ -22,10 +24,12 @@ render_priority = 4
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=792715801]
 stream = ExtResource("2_2ll8l")
 
-[node name="Label3D" type="Label3D" parent="." unique_id=1907457582]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0061067, 0)
-pixel_size = 0.01
+[node name="PriceTag" type="Label3D" parent="." unique_id=1907457582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.102137804, 1.0061067, 5.896725)
+pixel_size = 0.1
 billboard = 1
-text = "Pickup"
-font_size = 108
-outline_size = 51
+text = "pickup"
+font_size = 22
+
+[node name="sm_boat_collectible_base_01" parent="." unique_id=48087131 instance=ExtResource("3_2ll8l")]
+script = ExtResource("4_up1ed")

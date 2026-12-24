@@ -37,7 +37,7 @@ var tilt := 0.0
 
 var was_touching := false #needed for screenshake
 
-
+var bounce_speed = 7.0
 
 func _ready() -> void:
 	
@@ -89,6 +89,11 @@ func move(delta: float) -> void:
 	position.y = height
 	
 	RenderingServer.global_shader_parameter_set("boat_position", global_position)
+
+func bounce_back() -> void:
+	speed = -bounce_speed
+	boat_sfx.bump()
+	Haptics.buzz()
 
 func _process(delta: float) -> void:
 	

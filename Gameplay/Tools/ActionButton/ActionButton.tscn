@@ -52,3 +52,4 @@ item = ExtResource("6_i46rx")
 [node name="InkTool" type="Node" parent="." unique_id=1591852071]
 script = ExtResource("7_jgnqu")
 item = ExtResource("8_i8bsq")
+cooldown_time = 0.05

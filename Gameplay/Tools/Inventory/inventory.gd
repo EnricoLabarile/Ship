@@ -25,6 +25,14 @@ func use_one(id: String) -> bool:
 	changed.emit()
 	return true
 
+#----Deduct money, only if it's enough to purchase--------
+func spend(id: String, cost: int) -> bool:
+	if count(id) < cost:
+		return false
+	counts[id] = count(id) - cost
+	changed.emit()
+	return true
+#---------------------------------------------------------
 func equip(id: String) -> void:
 	if not is_found(id):
 		return

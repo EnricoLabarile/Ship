@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cruka80a7kuk7"]
+
+[ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/collectible/collectible.tscn" id="1_ugj6f"]
+[ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="2_i1vuw"]
+[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="3_0esun"]
+[ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="4_5clb2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
+size = Vector3(60, 3, 50)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8ksrx"]
+size = Vector3(1, 3.38, 1)
+
+[node name="Store" type="Area3D" unique_id=2022078235]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=214940320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+shape = SubResource("BoxShape3D_8ksrx")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="item1" parent="." unique_id=1992480564 instance=ExtResource("1_ugj6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 22.480118)
+item = ExtResource("2_i1vuw")
+amount = 5
+cost = 10
+
+[node name="item2" parent="." unique_id=1654472713 instance=ExtResource("1_ugj6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 22.480118)
+item = ExtResource("3_0esun")
+amount = 50
+cost = 5
+
+[node name="item3" parent="." unique_id=249627031 instance=ExtResource("1_ugj6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 22.480118)
+item = ExtResource("4_5clb2")
+amount = 30
+cost = 5
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=633731547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.933594, -1.9073486e-06, -12.1444435)
+mesh = SubResource("BoxMesh_8ksrx")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="." unique_id=1512109723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.933594, -1.9073486e-06, 36.621655)
+mesh = SubResource("BoxMesh_8ksrx")
+
+[node name="CSGMesh3D3" type="CSGMesh3D" parent="." unique_id=212184112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.169281, -1.9073486e-06, -12.1444435)
+mesh = SubResource("BoxMesh_8ksrx")
+
+[node name="CSGMesh3D4" type="CSGMesh3D" parent="." unique_id=1079441097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.169281, -1.9073486e-06, 36.621655)
+mesh = SubResource("BoxMesh_8ksrx")
