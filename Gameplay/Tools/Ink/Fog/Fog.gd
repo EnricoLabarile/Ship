@@ -40,9 +40,9 @@ func _physics_process(_delta: float) -> void:
 	reveal(camera.boat.global_position)
 	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
-func reveal(point: Vector3) -> void: #masking out the fog
+func reveal(point: Vector3, radius := sight, free := false) -> void: #masking out the fog
 	
-	if Inventory.equipped != "Ink":
+	if not free and Inventory.equipped != "Ink":
 		return
 	
 	
@@ -50,7 +50,7 @@ func reveal(point: Vector3) -> void: #masking out the fog
 		return
 	
 	var changed := false
-	var reach := int(ceil(sight / cell_size))
+	var reach := int(ceil(radius / cell_size))
 	var center_x := int((point.x + world_size / 2.0) / cell_size)
 	var center_z := int((point.z + world_size / 2.0) / cell_size)
 	for x in range(center_x - reach, center_x + reach + 1):
@@ -58,7 +58,7 @@ func reveal(point: Vector3) -> void: #masking out the fog
 			if x < 0 or z < 0 or x >= cells or z >= cells:
 				continue
 			var middle := Vector2(x + 0.5, z + 0.5) * cell_size - Vector2(world_size, world_size) / 2.0
-			if middle.distance_to(Vector2(point.x, point.z)) > sight:
+			if middle.distance_to(Vector2(point.x, point.z)) > radius:
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				

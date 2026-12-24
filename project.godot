@@ -39,6 +39,7 @@ folder_colors={
 "res://Gameplay/": "pink",
 "res://Gameplay/00_Modules/": "yellow",
 "res://Gameplay/Destructibles_Generic/": "gray",
+"res://Gameplay/Tools/": "teal",
 "res://Player/": "blue",
 "res://PostProcess/": "purple",
 "res://Scenes/": "red",
