@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
 [ext_resource type="PackedScene" uid="uid://bcrel77xi50t2" path="res://Player/sm_boat_main_03_a.fbx" id="3_04h86"]
 [ext_resource type="PackedScene" uid="uid://c41pw6r6fjwn4" path="res://Player/sm_boat_anchor_01_a.fbx" id="3_e315l"]
-[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="3_gwsat"]
 [ext_resource type="Script" uid="uid://dqso0yp6na1o7" path="res://Camera/boat_camera.gd" id="4_qf1ll"]
 [ext_resource type="PackedScene" uid="uid://dpncibcsuvuqf" path="res://Player/sm_boat_paddle_01_a.fbx" id="4_qrihw"]
 [ext_resource type="Texture2D" uid="uid://cnkvwh3qbueh3" path="res://Player/Boat_Wake_01_A.png" id="5_1baf1"]
@@ -49,17 +48,9 @@ script = ExtResource("1_q2evh")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0077791214, 0.013856888, 0.0018672943)
 
 [node name="model" parent="." unique_id=1524552030 instance=ExtResource("3_04h86")]
-script = ExtResource("3_gwsat")
-roll_degrees = 6.0
-pitch_degrees = 4.0
-bob_height = 0.3
 
-[node name="sm_boat_paddle_01_a" parent="model" unique_id=1991887665 instance=ExtResource("4_qrihw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.429268, 0.2979374, 0.98075867)
-script = ExtResource("5_10l6m")
-
-[node name="sm_boat_paddle_01_a2" parent="model" unique_id=36635152 instance=ExtResource("4_qrihw")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.4885697, 0.2979374, 0.9807591)
+[node name="sm_boat_paddle_01_a3" parent="model" unique_id=1772396261 instance=ExtResource("4_qrihw")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.0755653e-08, 0, 4.140166)
 script = ExtResource("5_10l6m")
 
 [node name="Collision" type="CollisionShape3D" parent="." unique_id=1437385651]
@@ -67,7 +58,7 @@ transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 
 shape = SubResource("CapsuleShape3D_flrxc")
 
 [node name="Camera3D" parent="." unique_id=2078728515 instance=ExtResource("2_qo7r5")]
-transform = Transform3D(1, 0, 0, 0, 0.6267783, 0.7791979, 0, -0.7791979, 0.6267783, 0, 57.661793, 37.65937)
+transform = Transform3D(1, 0, 0, 0, 0.6881326, 0.7255852, 0, -0.7255852, 0.6881326, 0, 50.506214, 46.55504)
 top_level = true
 fov = 50.0
 size = 92.152

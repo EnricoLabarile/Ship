@@ -11,4 +11,4 @@ func _process(delta: float) -> void:
 
 	var crank_amount = ui.throttle()
 
-	rotate_x(-crank_amount * turn_rate * delta)
+	rotate_z(-crank_amount * turn_rate * delta)
