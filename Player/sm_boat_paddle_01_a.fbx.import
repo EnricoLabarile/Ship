@@ -43,8 +43,8 @@ _subresources={
 "materials": {
 "boat_hull": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://Player/Boat_Main.tres",
-"use_external/path": "uid://1r0br8r8tg1x"
+"use_external/fallback_path": "res://Player/Boat_Player.tres",
+"use_external/path": "uid://b7kq2n5xw8dcv"
 }
 }
 }
