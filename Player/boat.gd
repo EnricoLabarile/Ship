@@ -91,10 +91,10 @@ func move(delta: float) -> void:
 	RenderingServer.global_shader_parameter_set("boat_position", global_position)
 
 func bounce_back() -> void:
+	camera.shake(bump_shake * speed / top_speed, bump_shake_time) #before changing speed: a negative speed would cancel the shake
 	speed = -bounce_speed
 	boat_sfx.bump()
 	Haptics.buzz()
-	camera.shake(bump_shake * speed / top_speed, bump_shake_time)
 	
 func _process(delta: float) -> void:
 	
