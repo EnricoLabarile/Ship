@@ -3,7 +3,7 @@ extends Control
 @export var max_angle := 0.8
 @export var sensitivity := 0.05
 
-@export var snap_zone := 0.15
+@export var snap_zone := 0.10
 
 @onready var lever: TextureRect = $Lever
 

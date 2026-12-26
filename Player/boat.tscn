@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://d227ctkvq5cqp"]
 
 [ext_resource type="Script" uid="uid://dmp2heldxjwln" path="res://Player/boat.gd" id="1_q2evh"]
-[ext_resource type="PackedScene" uid="uid://b7w6cdjlyuhpt" path="res://Player/sm_boat_main_02_a.fbx" id="2_e585q"]
 [ext_resource type="PackedScene" uid="uid://dmpt1jqpnd5ae" path="res://Camera/Camera.tscn" id="2_qo7r5"]
+[ext_resource type="PackedScene" uid="uid://bcrel77xi50t2" path="res://Player/sm_boat_main_03_a.fbx" id="3_04h86"]
 [ext_resource type="PackedScene" uid="uid://c41pw6r6fjwn4" path="res://Player/sm_boat_anchor_01_a.fbx" id="3_e315l"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="3_gwsat"]
 [ext_resource type="Script" uid="uid://dqso0yp6na1o7" path="res://Camera/boat_camera.gd" id="4_qf1ll"]
+[ext_resource type="PackedScene" uid="uid://dpncibcsuvuqf" path="res://Player/sm_boat_paddle_01_a.fbx" id="4_qrihw"]
 [ext_resource type="Texture2D" uid="uid://cnkvwh3qbueh3" path="res://Player/Boat_Wake_01_A.png" id="5_1baf1"]
+[ext_resource type="Script" uid="uid://bhctasetpocbi" path="res://Player/paddle_rotation.gd" id="5_10l6m"]
 [ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="6_gsd6c"]
 [ext_resource type="Script" uid="uid://bqa06wtc2d1ad" path="res://Gameplay/00_Modules/current/Current.gd" id="7_4lmxn"]
 [ext_resource type="Script" uid="uid://dgfbpgpce8vlq" path="res://Player/boat_sfx.gd" id="8_apfdx"]
@@ -43,17 +46,28 @@ motion_mode = 1
 script = ExtResource("1_q2evh")
 
 [node name="anchor" parent="." unique_id=273438317 instance=ExtResource("3_e315l")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6572993)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0077791214, 0.013856888, 0.0018672943)
 
-[node name="model" parent="." unique_id=323875773 instance=ExtResource("2_e585q")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6572993)
+[node name="model" parent="." unique_id=1524552030 instance=ExtResource("3_04h86")]
+script = ExtResource("3_gwsat")
+roll_degrees = 6.0
+pitch_degrees = 4.0
+bob_height = 0.3
+
+[node name="sm_boat_paddle_01_a" parent="model" unique_id=1991887665 instance=ExtResource("4_qrihw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.429268, 0.2979374, 0.98075867)
+script = ExtResource("5_10l6m")
+
+[node name="sm_boat_paddle_01_a2" parent="model" unique_id=36635152 instance=ExtResource("4_qrihw")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.4885697, 0.2979374, 0.9807591)
+script = ExtResource("5_10l6m")
 
 [node name="Collision" type="CollisionShape3D" parent="." unique_id=1437385651]
 transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 0, 1, -4.371139e-08, 7.2402657e-09, 0.8982123, 0.4647264)
 shape = SubResource("CapsuleShape3D_flrxc")
 
 [node name="Camera3D" parent="." unique_id=2078728515 instance=ExtResource("2_qo7r5")]
-transform = Transform3D(1, 0, 0, 0, 0.5138061, 0.8579065, 0, -0.8579065, 0.5138061, 0, 79.19455, 46.90073)
+transform = Transform3D(1, 0, 0, 0, 0.6267783, 0.7791979, 0, -0.7791979, 0.6267783, 0, 57.661793, 37.65937)
 top_level = true
 fov = 50.0
 size = 92.152
@@ -61,11 +75,12 @@ near = 0.101
 script = ExtResource("4_qf1ll")
 
 [node name="Wake" type="CPUParticles3D" parent="." unique_id=1009850584]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23627782, 0.7838211)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.236, 1.5519948)
 amount = 15
 lifetime = 3.0
 mesh = SubResource("QuadMesh_8ksrx")
 gravity = Vector3(0, 0, 0)
+scale_amount_max = 1.5
 scale_amount_curve = SubResource("Curve_qaovu")
 color_ramp = SubResource("Gradient_1baf1")
 

@@ -45,7 +45,6 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 	if not free and Inventory.equipped != "Ink":
 		return
 	
-	
 	if not free and not ink_tool_active:
 		return
 	
@@ -53,6 +52,9 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 	var reach := int(ceil(radius / cell_size))
 	var center_x := int((point.x + world_size / 2.0) / cell_size)
 	var center_z := int((point.z + world_size / 2.0) / cell_size)
+	
+	
+	#----------I do not understand this properly, I need more explaining----
 	for x in range(center_x - reach, center_x + reach + 1):
 		for z in range(center_z - reach, center_z + reach + 1):
 			if x < 0 or z < 0 or x >= cells or z >= cells:
@@ -68,10 +70,26 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 				
 				image.set_pixel(x, z, Color.BLACK)
 				changed = true
+	
 	if changed:
 		texture.update(image)
 		ink_changed.emit(ink, max_ink)
+#-------------------------------------------------------------------#
+func is_charted (point: Vector3) -> bool:
+	
+	var center_x := int((point.x + world_size / 2.0) / cell_size)
+	var center_z := int((point.z + world_size / 2.0) / cell_size)
 
+	if center_x < 0 or center_z < 0 or center_x >= cells or center_z >= cells:
+		
+		push_error("outside of playable areas")
+		return false
+		
+	if image.get_pixel(center_x, center_z).r == 0.0:
+		return true
+		
+	return false
+#-------------------------------------------------------------------
 func add_ink(amount:float) -> void:
 	
 	ink = minf(ink + amount, max_ink)

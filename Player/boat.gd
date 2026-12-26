@@ -81,8 +81,8 @@ func move(delta: float) -> void:
 	var touching := get_slide_collision_count() > 0
 	
 	if touching and not was_touching and speed > top_speed * 0.2:
-		camera.shake(bump_shake * speed / top_speed, bump_shake_time)
-		boat_sfx.bump()
+		bounce_back()
+		
 		
 	was_touching = touching
 	
@@ -94,7 +94,8 @@ func bounce_back() -> void:
 	speed = -bounce_speed
 	boat_sfx.bump()
 	Haptics.buzz()
-
+	camera.shake(bump_shake * speed / top_speed, bump_shake_time)
+	
 func _process(delta: float) -> void:
 	
 	var seconds := Time.get_ticks_msec() / 1000.0
