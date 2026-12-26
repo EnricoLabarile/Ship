@@ -58,7 +58,7 @@ transform = Transform3D(-4.3711385e-08, -4.371139e-08, -1, -1, 0, 4.371139e-08, 
 shape = SubResource("CapsuleShape3D_flrxc")
 
 [node name="Camera3D" parent="." unique_id=2078728515 instance=ExtResource("2_qo7r5")]
-transform = Transform3D(1, 0, 0, 0, 0.6881326, 0.7255852, 0, -0.7255852, 0.6881326, 0, 57.762066, 53.436366)
+transform = Transform3D(1, 0, 0, 0, 0.6881326, 0.7255852, 0, -0.7255852, 0.6881326, 0, 72.27377, 67.199018)
 top_level = true
 fov = 50.0
 size = 92.152
