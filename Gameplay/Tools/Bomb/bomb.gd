@@ -9,16 +9,20 @@ func _ready() -> void:
 	pulse()
 	await get_tree().create_timer(timer).timeout
 	explosion()
-	
-	
-	
-	
-	
+		
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
+func find_health(body: Node) -> Node:
+	var node = body
+	while node != null:
+		var found = node.get_node_or_null("health")
+		if found != null:
+			return found
+		node = node.get_parent()
+	return null
 
 func explosion() -> void:
 	
@@ -27,7 +31,7 @@ func explosion() -> void:
 	$explosion_sfx.play()
 
 	for body in get_overlapping_bodies():
-		var health = body.get_node_or_null("health")
+		var health = find_health(body)
 		if health != null:
 			health.take_damage(damage)
 
