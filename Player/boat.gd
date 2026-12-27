@@ -1,16 +1,16 @@
 extends CharacterBody3D
 
 @export var turn_rate := 2.0
-@export var top_speed := 8.0
+@export var top_speed := 15.0
 @export var acceleration := 5.0
 
 @export var roll_degrees := 5.0
 @export var pitch_degrees := 5.0
-@export var bob_height := 0.2
+@export var bob_height := 0.3
 @export var wave_period := 3.0
 
-@export var turn_tilt_degrees := 20.0
-@export var tilt_speed := 1.0
+@export var turn_tilt_degrees := 30.0
+@export var tilt_speed := 6.0
 
 @export var bump_shake := 0.4
 @export var bump_shake_time := 0.25
@@ -99,11 +99,14 @@ func bounce_back() -> void:
 func _process(delta: float) -> void:
 	
 	var seconds := Time.get_ticks_msec() / 1000.0
-	var target_tilt := rudder_now * (speed / top_speed) * deg_to_rad(turn_tilt_degrees)
+	var target_tilt := rudder_now * (speed / top_speed) * -deg_to_rad(turn_tilt_degrees)
+	var throttle = speed / top_speed
+	
 	tilt = lerpf(tilt, target_tilt, minf(1.0, tilt_speed * delta))
 	model.rotation.z = sin(seconds * TAU / wave_period) * deg_to_rad(roll_degrees) + tilt
 	model.rotation.x = sin(seconds * TAU / (wave_period * 1.2)) * deg_to_rad(pitch_degrees)
-	model.position.y = model_height + sin(seconds * TAU / wave_period * 3) * bob_height
+	model.position.y = model_height + sin(seconds * TAU / wave_period * 3) * ((bob_height * throttle)+0.1)
+	
 	
 	wake.emitting = speed > top_speed * 0.06
 	

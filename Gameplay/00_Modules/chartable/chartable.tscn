@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://stwqer3kgva5"]
+
+[ext_resource type="Script" uid="uid://d21ov6yyiyj6o" path="res://Gameplay/00_Modules/chartable/chartable.gd" id="1_swky5"]
+[ext_resource type="Texture2D" uid="uid://dy3qs33fhhud0" path="res://UI/LogBook/LogBook.png" id="2_uymh7"]
+[ext_resource type="AudioStream" uid="uid://dr6luxepquynd" path="res://Audio/SFX/Logbook_01.ogg" id="3_s6bi3"]
+
+[node name="Chartable" type="Node3D" unique_id=849219413]
+script = ExtResource("1_swky5")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1557618565]
+pixel_size = 0.135
+billboard = 1
+texture = ExtResource("2_uymh7")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=696313499]
+stream = ExtResource("3_s6bi3")
+pitch_scale = 1.95

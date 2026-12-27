@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b1w10f3b50vwl"
-path="res://.godot/imported/sm_destructible_crate_01_a.001.fbx-8ee6bf0dd92c8634e96679eebf04ce6d.scn"
+uid="uid://dgjwn17f0pkd"
+path="res://.godot/imported/sm_island_tunnel_02_a.fbx-c2cfd3999cbd78b9b46370d5da6a4dbc.scn"
 
 [deps]
 
-source_file="res://Player/sm_destructible_crate_01_a.001.fbx"
-dest_files=["res://.godot/imported/sm_destructible_crate_01_a.001.fbx-8ee6bf0dd92c8634e96679eebf04ce6d.scn"]
+source_file="res://Environment/Terrain/sm_island_tunnel_02_a.fbx"
+dest_files=["res://.godot/imported/sm_island_tunnel_02_a.fbx-c2cfd3999cbd78b9b46370d5da6a4dbc.scn"]
 
 [params]
 

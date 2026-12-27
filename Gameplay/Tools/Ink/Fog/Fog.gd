@@ -1,10 +1,11 @@
 extends MeshInstance3D
 
 signal ink_changed(ink: float, max_ink: float)
+signal map_changed
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 15.0
+@export var sight := 25.0
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
@@ -74,6 +75,7 @@ func reveal(point: Vector3, radius := sight, free := false) -> void: #masking ou
 	if changed:
 		texture.update(image)
 		ink_changed.emit(ink, max_ink)
+		map_changed.emit()
 #-------------------------------------------------------------------#
 func is_charted (point: Vector3) -> bool:
 	

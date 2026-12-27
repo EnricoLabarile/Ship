@@ -5,7 +5,7 @@ extends CanvasLayer
 @onready var logbook = $LogBook
 @onready var menu = $Menu
 @onready var map = $Menu/Map
-@onready var ink_bar = $InkBar
+
 
 var hidden_by_pause = []
 
@@ -15,12 +15,9 @@ func _ready() -> void:
 
 func connect_to_fog() -> void:
 	var fog = get_tree().get_first_node_in_group("fog")
-	fog.ink_changed.connect(show_ink)
-	show_ink(fog.ink, fog.max_ink)
+
 	
-func show_ink(ink: float, max_ink: float) -> void:
-	ink_bar.max_value = max_ink
-	ink_bar.value = ink
+
 
 func toggle_menu() -> void:
 	menu.visible = not menu.visible
