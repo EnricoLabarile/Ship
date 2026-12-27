@@ -6,7 +6,7 @@ var shake_strength := 0.0
 var shake_duration := 0.0
 var shake_time_left := 0.0
 
-@export var lag_speed = 1.0
+@export var lag_speed = 2.0
 
 
 func _ready() -> void:
