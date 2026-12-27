@@ -9,6 +9,7 @@ signal map_changed
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
+@export var ink_always_on := true # true = the map is written whenever there is ink; false = only with Ink equipped and switched on
 
 @export var see_through = true
 @export var see_through_alpha = 0.90
@@ -43,11 +44,9 @@ func _physics_process(_delta: float) -> void:
 
 func reveal(point: Vector3, radius := sight, free := false) -> void: #masking out the fog
 	
-	if not free and Inventory.equipped != "Ink":
-		return
-	
-	if not free and not ink_tool_active:
-		return
+	if not free and not ink_always_on:
+		if Inventory.equipped != "Ink" or not ink_tool_active:
+			return
 	
 	var changed := false
 	var reach := int(ceil(radius / cell_size))

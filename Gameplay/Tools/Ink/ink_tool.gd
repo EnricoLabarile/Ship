@@ -6,6 +6,8 @@ extends ItemTool
 
 func use() -> bool:
 
+	if fog.ink_always_on: # the map is always being written: the button has nothing to switch
+		return false
 	
 
 	if fog.ink_tool_active != true:
