@@ -2507,6 +2507,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100.809, 0, 183.074)
 
 [node name="Chartable" parent="." unique_id=849219413 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 0, 208)
+location_name = "Abandoned Ship"
+
+[node name="Chartable2" parent="." unique_id=1218751257 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, 387.3689)
+location_name = "Lonely Atoll"
+
+[node name="Chartable3" parent="." unique_id=1748761907 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 0, 3.3688965)
+location_name = "Silent Tower"
 
 [node name="TeleportOffset" parent="." unique_id=58961980 instance=ExtResource("44_fb3d0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -524, 0, 0)

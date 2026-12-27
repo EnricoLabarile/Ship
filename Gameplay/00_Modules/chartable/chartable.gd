@@ -5,10 +5,21 @@ extends Node3D
 @export var reward := 50
 
 enum State {NOT_STARTED, ACTIVE, CHARTED, DONE}
+
 var state := State.ACTIVE
+
+ 
+
+@onready var text_1 : Label3D = $Node3D/Label3D_1
+@onready var text_2 : Label3D = $Node3D/Label3D_2
+
+@export var location_name : String = ""
+
 
 func is_charted () -> bool:
 	var fog = get_tree().get_first_node_in_group("fog")
+	
+	
 	
 	return fog.is_charted(global_position)
 
@@ -22,6 +33,7 @@ func on_map_changed () -> void:
 		
 	state = State.CHARTED
 	$AudioStreamPlayer3D.play()
+	text_animation()
 	
 func listen_to_fog() -> void:
 	
@@ -31,4 +43,17 @@ func listen_to_fog() -> void:
 func _ready() -> void:
 	listen_to_fog.call_deferred()
 	
+	$Sprite3D.visible = false
+	text_1.modulate = Color(1.0,1.0,1.0,0)
+	text_2.modulate = Color(1.0,1.0,1.0,0)
+	text_1.text = location_name
 	
+func text_animation () ->void:
+
+	var tween = create_tween()	
+	
+	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,1), 2)
+	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,1), 2)
+	
+	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,0), 5)
+	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,0), 5)

@@ -8,9 +8,30 @@
 script = ExtResource("1_swky5")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1557618565]
-pixel_size = 0.05
+pixel_size = 0.1
 billboard = 1
 texture = ExtResource("2_s6bi3")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=696313499]
 stream = ExtResource("3_s6bi3")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=75087705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
+
+[node name="Label3D_1" type="Label3D" parent="Node3D" unique_id=673152778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+pixel_size = 0.1
+billboard = 1
+render_priority = 5
+outline_modulate = Color(0, 0, 0, 0)
+text = "Location Name"
+outline_size = 0
+
+[node name="Label3D_2" type="Label3D" parent="Node3D" unique_id=677109617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16, 0)
+pixel_size = 0.2
+billboard = 1
+render_priority = 5
+outline_modulate = Color(0, 0, 0, 0)
+text = "DISCOVERED"
+outline_size = 0
