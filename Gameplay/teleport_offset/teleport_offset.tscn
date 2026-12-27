@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dqgfjcu1i52bp"]
+
+[ext_resource type="Script" uid="uid://c24no0n11jype" path="res://Gameplay/teleport_offset/teleport_offset.gd" id="1_6xvtr"]
+[ext_resource type="Texture2D" uid="uid://dsowxl02ca5gs" path="res://Gameplay/teleport_offset/t_teleport_offset.png" id="2_mgtsa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
+size = Vector3(2, 10, 200)
+
+[node name="TeleportOffset" type="Area3D" unique_id=58961980]
+script = ExtResource("1_6xvtr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1857628363]
+shape = SubResource("BoxShape3D_8ksrx")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=17884631]
+pixel_size = 0.1
+billboard = 1
+texture = ExtResource("2_mgtsa")
