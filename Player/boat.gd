@@ -3,6 +3,7 @@ extends CharacterBody3D
 @export var turn_rate := 2.0
 @export var top_speed := 15.0
 @export var acceleration := 5.0
+@export var turn_slowdown := 0.4
 
 @export var roll_degrees := 5.0
 @export var pitch_degrees := 5.0
@@ -62,7 +63,8 @@ func move(delta: float) -> void:
 	
 	if ui != null:
 		throttle = ui.throttle()
-	speed = move_toward(speed, top_speed * throttle, acceleration * delta)
+	var turn_share := 1.0 - absf(rudder_now) * turn_slowdown
+	speed = move_toward(speed, top_speed * throttle * turn_share, acceleration * delta)
 	boat_sfx.engine_revving(throttle, delta)
 	velocity = -transform.basis.z * speed
 	
