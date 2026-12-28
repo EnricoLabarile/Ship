@@ -1,9 +1,19 @@
 [gd_scene format=3 uid="uid://dxoreprjifm8o"]
 
-[ext_resource type="Texture2D" uid="uid://dsowxl02ca5gs" path="res://Gameplay/teleport_offset/t_teleport_offset.png" id="1_q8jbq"]
+[ext_resource type="Texture2D" uid="uid://dtjikk14texb2" path="res://Gameplay/sea_urchin/urchin_sting.png" id="1_q8jbq"]
 [ext_resource type="Script" uid="uid://cn0vtjfmuuwe7" path="res://Gameplay/sea_urchin/urchin_sting.gd" id="2_mctfc"]
 
-[node name="UrchinSting" type="Sprite3D" unique_id=2078648742]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
-texture = ExtResource("1_q8jbq")
+[sub_resource type="SphereShape3D" id="SphereShape3D_sting"]
+radius = 0.6
+
+[node name="UrchinSting" type="Area3D" unique_id=2078648742]
 script = ExtResource("2_mctfc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1190385521]
+shape = SubResource("SphereShape3D_sting")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1530274418]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0, 1, 0)
+pixel_size = 0.15
+texture_filter = 0
+texture = ExtResource("1_q8jbq")
