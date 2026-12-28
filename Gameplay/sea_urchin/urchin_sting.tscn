@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dxoreprjifm8o"]
+
+[ext_resource type="Texture2D" uid="uid://dsowxl02ca5gs" path="res://Gameplay/teleport_offset/t_teleport_offset.png" id="1_q8jbq"]
+[ext_resource type="Script" uid="uid://cn0vtjfmuuwe7" path="res://Gameplay/sea_urchin/urchin_sting.gd" id="2_mctfc"]
+
+[node name="UrchinSting" type="Sprite3D" unique_id=2078648742]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+texture = ExtResource("1_q8jbq")
+script = ExtResource("2_mctfc")

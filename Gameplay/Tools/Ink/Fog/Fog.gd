@@ -5,7 +5,7 @@ signal map_changed
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 20.0
+@export var sight := 40.0
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0

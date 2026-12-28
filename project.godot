@@ -13,7 +13,9 @@ config_version=5
 config/name="Ship"
 run/main_scene="uid://cro5eyonlede1"
 config/features=PackedStringArray("4.7", "Mobile")
-config/icon="res://icon.svg"
+boot_splash/use_filter=false
+boot_splash/image="uid://w1kqyar4lb16"
+config/icon="uid://w1kqyar4lb16"
 
 [autoload]
 

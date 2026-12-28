@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c1cc3qkbyru3e"]
+
+[ext_resource type="Texture2D" uid="uid://dn5hh5giexlp4" path="res://Gameplay/sea_urchin/sea_urchin.png" id="1_gfxsk"]
+[ext_resource type="Script" uid="uid://d24jjot5jhtgp" path="res://Gameplay/sea_urchin/sea_urchin.gd" id="1_uawxy"]
+[ext_resource type="PackedScene" uid="uid://dimm20qoiksx6" path="res://Gameplay/00_Modules/health/health.tscn" id="2_7wvgw"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="3_7g4cw"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_flrxc"]
+radius = 5.338773
+
+[node name="SeaUrchin" type="Area3D" unique_id=1228123227]
+script = ExtResource("1_uawxy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1422911663]
+shape = SubResource("SphereShape3D_flrxc")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1382056655]
+pixel_size = 0.15
+billboard = 1
+texture_filter = 0
+texture = ExtResource("1_gfxsk")
+script = ExtResource("3_7g4cw")
+bob_height = 1.0
+wave_period = 3.0
+
+[node name="health" parent="." unique_id=905183788 instance=ExtResource("2_7wvgw")]
+
+[node name="proj_spawner_1" type="Node3D" parent="." unique_id=252077885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.54848)
