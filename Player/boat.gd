@@ -16,6 +16,9 @@ extends CharacterBody3D
 @export var bump_shake := 0.4
 @export var bump_shake_time := 0.25
 
+@export var damage_shake := 2.0 #metres the camera jumps when the boat loses health
+@export var damage_shake_time := 0.4
+
 
 @onready var model: Node3D = $model
 @onready var wake: CPUParticles3D = $Wake
@@ -46,6 +49,7 @@ func _ready() -> void:
 	ui = get_tree().get_first_node_in_group("ui")
 	height = position.y
 	model_height = model.position.y
+	$Health.damaged.connect(on_damaged)
 
 func _physics_process(delta: float) -> void:
 	
@@ -118,6 +122,11 @@ func bounce_back(normal: Vector3) -> void:
 	
 	boat_sfx.bump()
 	Haptics.buzz()
+
+#whatever hurts the boat (fireball, sting, urchin...), its Health module says so and we end up here
+func on_damaged(_amount) -> void:
+	camera.shake(damage_shake, damage_shake_time)
+	Haptics.hurt() #after the shake: it replaces the shake's own vibration
 	
 func _process(delta: float) -> void:
 	
