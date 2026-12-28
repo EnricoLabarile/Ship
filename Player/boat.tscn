@@ -45,7 +45,7 @@ motion_mode = 1
 script = ExtResource("1_q2evh")
 
 [node name="anchor" parent="." unique_id=273438317 instance=ExtResource("3_e315l")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0077791214, 0.013856888, 0.0018672943)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8110657, 0)
 
 [node name="model" parent="." unique_id=1524552030 instance=ExtResource("3_04h86")]
 

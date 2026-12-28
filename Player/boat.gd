@@ -27,7 +27,7 @@ extends CharacterBody3D
 @onready var current: WaterCurrent = get_node_or_null("WaterCurrent")
 
 @onready var boat_sfx: boat_sfx = $boat_sfx
-@onready var anchor_hidden = true
+@onready var anchor_hidden = false
 
 #------------------------------------------
 var ui
