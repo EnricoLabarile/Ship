@@ -4,6 +4,7 @@ var enabled := true
 var strength := 1.0
 var min_gap_ms := 30
 var shake_to_vibration := 2.0
+var hurt_ms := 300 #how long the phone buzzes when the boat takes damage
 
 var last_vibration_ms := 0
 
@@ -28,5 +29,9 @@ func snap() -> void:
 func buzz() -> void:
 	vibrate(40, 0.15)
 	
+func hurt() -> void:
+	vibrate(hurt_ms, 1.0, true)
+	last_vibration_ms += hurt_ms #the wheel's and crank's light ticks wait until it's over, or they would cut it short
+
 func shake(shake_strength: float, duration: float) -> void:
 	vibrate(int(duration * 1000.0), shake_strength * shake_to_vibration)			
