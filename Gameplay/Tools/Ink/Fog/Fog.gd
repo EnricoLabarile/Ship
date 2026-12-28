@@ -5,11 +5,11 @@ signal map_changed
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 40.0
+@export var sight := 60.0
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
-@export var ink_always_on := false # true = the map is written whenever there is ink; false = only with Ink equipped and switched on
+@export var ink_always_on := true # true = the map is written whenever there is ink; false = only with Ink equipped and switched on
 
 @export var see_through = true
 @export var see_through_alpha = 0.90

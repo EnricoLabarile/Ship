@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://jqr0w2ums35b"]
+
+[ext_resource type="Texture2D" uid="uid://c33u75tlgpwju" path="res://Gameplay/people/coated_man.png" id="2_g6xlp"]
+
+[node name="CoatedMan" type="Node3D" unique_id=2129906866]
+
+[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=2007892656]
+pixel_size = 0.075
+billboard = 1
+texture_filter = 0
+texture = ExtResource("2_g6xlp")
