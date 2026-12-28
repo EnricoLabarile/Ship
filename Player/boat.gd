@@ -62,6 +62,8 @@ func steer(delta: float) -> void:
 func move(delta: float) -> void:	
 	var throttle := 0.0
 	
+	
+	
 	if ui != null:
 		throttle = ui.throttle()
 	var turn_share := 1.0 - absf(rudder_now) * turn_slowdown
@@ -91,22 +93,20 @@ func move(delta: float) -> void:
 	var touching := get_slide_collision_count() > 0
 	
 	if touching and not was_touching and speed > top_speed * 0.2:
-		bounce_back()
+		bounce_back(get_slide_collision(0).get_normal())
 		
-		
+	
 	was_touching = touching
 	
 	position.y = height
 	
 	RenderingServer.global_shader_parameter_set("boat_position", global_position)
 
-func bounce_back() -> void:
-	
-	var normal = Vector3.ZERO
+func bounce_back(normal: Vector3) -> void:
 	
 	camera.shake(bump_shake * speed / top_speed, bump_shake_time) #before changing speed: a negative speed would cancel the shake
 	
-	normal = get_slide_collision(0).get_normal(0)
+	
 	normal.y = 0.0
 	normal = normal.normalized()
 	

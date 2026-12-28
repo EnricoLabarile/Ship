@@ -14,7 +14,7 @@ func on_body_entered(body: Node3D) -> void:
 	if not body.is_in_group("player"):
 		return
 	if not Inventory.spend("Coin", cost):
-		body.bounce_back()
+		body.bounce_back(body.global_position - global_position)
 		return
 		
 	
