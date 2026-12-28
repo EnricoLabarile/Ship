@@ -60,7 +60,6 @@ vertical_alignment = 1
 visible = false
 
 [node name="collectible" parent="." unique_id=1992480564 instance=ExtResource("6_s01im")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
 visible = false
 monitoring = false
 item = ExtResource("7_imwty")
