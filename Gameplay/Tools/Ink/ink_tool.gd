@@ -2,23 +2,12 @@ class_name InkTool
 extends ItemTool
 
 @onready var fog = get_tree().get_first_node_in_group("fog")
+@onready var boat = get_tree().get_first_node_in_group("player")
 
 
+# One click writes the map once, around the boat. Sailing on writes nothing more until the next click.
 func use() -> bool:
-
-	if fog.ink_always_on: # the map is always being written: the button has nothing to switch
-		return false
-	
-
-	if fog.ink_tool_active != true:
-		fog.ink_tool_active = true
-		fog.sight = 25.0
-
-	else:
-			
-		fog.ink_tool_active = false
-		fog.sight = 15.0
-	
-	
-	
-	return true
+	var ink_before := Inventory.count(item.id)
+	fog.reveal(boat.global_position)
+	# no ink spent = nothing was written (no ink left, or this water is already on the map)
+	return Inventory.count(item.id) < ink_before

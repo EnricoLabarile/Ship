@@ -9,7 +9,7 @@ signal map_changed
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
-@export var ink_always_on := true # true = the map is written whenever there is ink; false = only with Ink equipped and switched on
+@export var ink_always_on := false # false = the map is written only when the ink tool is clicked; true = all the time, while there is ink
 
 @export var see_through = false
 @export var see_through_alpha = 0.90
@@ -18,7 +18,6 @@ var cells: int
 var image: Image
 var texture: ImageTexture
 var ink:= 0.0 
-var ink_tool_active = false
 
 func _ready() -> void:
 		
@@ -39,14 +38,11 @@ func _ready() -> void:
 func _physics_process(_delta: float) -> void:
 	
 	var camera = get_parent()
-	reveal(camera.boat.global_position)
+	if ink_always_on:
+		reveal(camera.boat.global_position)
 	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
 func reveal(point: Vector3, radius := sight, free := false) -> void: #masking out the fog
-	
-	if not free and not ink_always_on:
-		if Inventory.equipped != "Ink" or not ink_tool_active:
-			return
 	
 	var changed := false
 	var reach := int(ceil(radius / cell_size))
