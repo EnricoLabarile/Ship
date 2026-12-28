@@ -8,6 +8,9 @@
 [sub_resource type="SphereShape3D" id="SphereShape3D_flrxc"]
 radius = 5.338773
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_solid"]
+radius = 4.8
+
 [node name="SeaUrchin" type="Area3D" unique_id=1228123227]
 script = ExtResource("1_uawxy")
 
@@ -26,5 +29,39 @@ wave_period = 3.0
 
 [node name="health" parent="." unique_id=905183788 instance=ExtResource("2_7wvgw")]
 
-[node name="proj_spawner_1" type="Node3D" parent="." unique_id=252077885]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.54848)
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1764402915]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=903517264]
+shape = SubResource("SphereShape3D_solid")
+
+[node name="proj_spawner_1" type="Marker3D" parent="." unique_id=252077885]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 7.54848)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_2" type="Marker3D" parent="." unique_id=611204330]
+transform = Transform3D(-0.7071068, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, -0.7071068, 5.33758, 0, 5.33758)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_3" type="Marker3D" parent="." unique_id=611212249]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.54848, 0, 0)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_4" type="Marker3D" parent="." unique_id=611220168]
+transform = Transform3D(0.7071068, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071068, 5.33758, 0, -5.33758)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_5" type="Marker3D" parent="." unique_id=611228087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.54848)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_6" type="Marker3D" parent="." unique_id=611236006]
+transform = Transform3D(0.7071068, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071068, -5.33758, 0, -5.33758)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_7" type="Marker3D" parent="." unique_id=611243925]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -7.54848, 0, 0)
+gizmo_extents = 1.0
+
+[node name="proj_spawner_8" type="Marker3D" parent="." unique_id=611251844]
+transform = Transform3D(-0.7071068, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, -0.7071068, -5.33758, 0, 5.33758)
+gizmo_extents = 1.0
