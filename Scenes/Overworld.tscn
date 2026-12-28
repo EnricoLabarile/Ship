@@ -64,7 +64,7 @@ subdivide_depth = 127
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
 
 [node name="collectible" parent="00 Gameplay" unique_id=1390829835 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 228)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -352.85962, 3.0517578e-05, 29.0354)
 item = ExtResource("37_clfof")
 amount = 9999
 
@@ -88,7 +88,7 @@ amount = 55
 [node name="UserInterface" parent="00 Gameplay/Player" unique_id=581321119 instance=ExtResource("4_8lvve")]
 
 [node name="boat" parent="00 Gameplay/Player" unique_id=973731671 instance=ExtResource("3_7xrvl")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -52.75004, -0.43444157, 263.34146)
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -370.2056, -0.43444157, 27.598816)
 
 [node name="Pickup2" parent="00 Gameplay" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 96)

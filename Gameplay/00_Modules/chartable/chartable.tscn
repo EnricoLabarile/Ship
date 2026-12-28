@@ -7,6 +7,9 @@
 [ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/collectible/collectible.tscn" id="6_s01im"]
 [ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="7_imwty"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_8ksrx"]
+font_size = 26
+
 [node name="Chartable" type="Node3D" unique_id=849219413 groups=["chartable"]]
 script = ExtResource("1_swky5")
 
@@ -18,26 +21,40 @@ texture = ExtResource("2_s6bi3")
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=696313499]
 stream = ExtResource("3_s6bi3")
 
-[node name="Node3D" type="Node3D" parent="." unique_id=75087705]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
+[node name="Node" type="Node" parent="." unique_id=1746106821]
 
-[node name="Label3D_1" type="Label3D" parent="Node3D" unique_id=673152778]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
-pixel_size = 0.08
-billboard = 1
-render_priority = 5
-outline_modulate = Color(0, 0, 0, 0)
-text = "Location Name"
-outline_size = 0
+[node name="Location_Name" type="Label" parent="Node" unique_id=2125949646]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -131.5
+offset_top = 68.0
+offset_right = 131.5
+offset_bottom = 104.0
+grow_horizontal = 2
+size_flags_vertical = 8
+offset_transform_position = Vector2(0, 100)
+text = "Placeholder Location"
+label_settings = SubResource("LabelSettings_8ksrx")
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Label3D_2" type="Label3D" parent="Node3D" unique_id=677109617]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
-pixel_size = 0.05
-billboard = 1
-render_priority = 5
-outline_modulate = Color(0, 0, 0, 0)
+[node name="Discovered_Text" type="Label" parent="Node" unique_id=1508759239]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -79.5
+offset_top = 114.0
+offset_right = 79.5
+offset_bottom = 150.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+size_flags_vertical = 10
+offset_transform_position = Vector2(0, 35.15)
 text = "DISCOVERED"
-outline_size = 0
+label_settings = SubResource("LabelSettings_8ksrx")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="sm_chartable_flag_01_a" parent="." unique_id=2106309022 instance=ExtResource("4_vipea")]
 visible = false

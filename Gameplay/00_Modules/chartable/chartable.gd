@@ -10,8 +10,8 @@ var state := State.ACTIVE
 
  
 
-@onready var text_1 : Label3D = $Node3D/Label3D_1
-@onready var text_2 : Label3D = $Node3D/Label3D_2
+@onready var text_1 : Label = $Node/Location_Name
+@onready var text_2 : Label = $Node/Discovered_Text
 
 @export var location_name : String = ""
 
@@ -60,8 +60,8 @@ func text_animation () ->void:
 	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,1), 2)
 	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,1), 2)
 	
-	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,0), 5)
-	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,0), 5)
+	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,0), 3)
+	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,0), 3)
 
 func spawn_reward() -> void:
 	$collectible.visible = true

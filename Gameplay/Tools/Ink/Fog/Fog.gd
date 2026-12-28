@@ -9,7 +9,9 @@ signal map_changed
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
+
 @export var ink_always_on := false # false = the map is written only when the ink tool is clicked; true = all the time, while there is ink
+
 
 @export var see_through = false
 @export var see_through_alpha = 0.90
