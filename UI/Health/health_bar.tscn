@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://otv06i5233h8"]
+
+[ext_resource type="Script" uid="uid://l8o31wqm74jh" path="res://UI/Health/health_bar.gd" id="1_hbar"]
+[ext_resource type="Texture2D" uid="uid://dbcch6qy1m15h" path="res://UI/Health/t_ui_health_empty.png" id="2_empty"]
+[ext_resource type="Texture2D" uid="uid://od50lo7s52lt" path="res://UI/Health/t_ui_health_full.png" id="3_full"]
+
+[node name="HealthBar" type="Control" unique_id=1480226391]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 96.0
+offset_bottom = 32.0
+mouse_filter = 2
+script = ExtResource("1_hbar")
+
+[node name="Empty" type="TextureRect" parent="." unique_id=735190264]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 32.0
+mouse_filter = 2
+texture = ExtResource("2_empty")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Full" type="TextureRect" parent="." unique_id=2016457783]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 32.0
+mouse_filter = 2
+texture = ExtResource("3_full")
+expand_mode = 1
+stretch_mode = 1

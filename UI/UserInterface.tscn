@@ -12,6 +12,7 @@
 [ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="6_x8nsj"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="7_5t10l"]
 [ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="8_h7qub"]
+[ext_resource type="PackedScene" uid="uid://otv06i5233h8" path="res://UI/Health/health_bar.tscn" id="9_hbar"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b5cu7"]
 light_mode = 1
@@ -28,6 +29,12 @@ viewport_path = NodePath("MapView")
 [node name="UserInterface" type="CanvasLayer" unique_id=581321119 groups=["ui"]]
 layer = 110
 script = ExtResource("1_njdwo")
+
+[node name="HealthBar" parent="." unique_id=1480226391 instance=ExtResource("9_hbar")]
+offset_left = 16.0
+offset_top = 24.0
+offset_right = 112.0
+offset_bottom = 56.0
 
 [node name="SpeechBubble" parent="." unique_id=677448345 groups=["speech_bubble"] instance=ExtResource("2_ybch3")]
 visible = false
