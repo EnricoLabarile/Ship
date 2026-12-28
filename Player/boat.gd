@@ -2,8 +2,8 @@ extends CharacterBody3D
 
 @export var turn_rate := 2.0
 @export var top_speed := 15.0
-@export var acceleration := 15.0
-@export var turn_slowdown := 0.5
+@export var acceleration := 10.0
+@export var turn_slowdown := 0.3
 
 @export var roll_degrees := 5.0
 @export var pitch_degrees := 5.0
@@ -38,7 +38,8 @@ var tilt := 0.0
 
 var was_touching := false #needed for screenshake
 
-var bounce_speed = 7.0
+var bounce_speed = 10.0
+var bounce_vector = Vector3.ZERO
 
 func _ready() -> void:
 	
@@ -64,7 +65,10 @@ func move(delta: float) -> void:
 	if ui != null:
 		throttle = ui.throttle()
 	var turn_share := 1.0 - absf(rudder_now) * turn_slowdown
-	speed = move_toward(speed, top_speed * throttle * turn_share, acceleration * delta)
+	
+	if bounce_vector == Vector3.ZERO:
+		speed = move_toward(speed, top_speed * throttle * turn_share, acceleration * delta)
+	
 	boat_sfx.engine_revving(throttle, delta)
 	velocity = -transform.basis.z * speed
 	
@@ -77,7 +81,11 @@ func move(delta: float) -> void:
 	#---------------------------
 	if current != null:
 		velocity += current.push
-		
+	#---------------------------
+	velocity = velocity + bounce_vector
+	bounce_vector = bounce_vector.move_toward (Vector3.ZERO, acceleration * delta)
+	
+	#---------------------------
 	move_and_slide()		
 	
 	var touching := get_slide_collision_count() > 0
@@ -93,8 +101,21 @@ func move(delta: float) -> void:
 	RenderingServer.global_shader_parameter_set("boat_position", global_position)
 
 func bounce_back() -> void:
+	
+	var normal = Vector3.ZERO
+	
 	camera.shake(bump_shake * speed / top_speed, bump_shake_time) #before changing speed: a negative speed would cancel the shake
-	speed = -bounce_speed
+	
+	normal = get_slide_collision(0).get_normal(0)
+	normal.y = 0.0
+	normal = normal.normalized()
+	
+	var forward = -transform.basis.z
+	
+	bounce_vector = forward.bounce(normal) * bounce_speed
+	
+	speed = speed - 3.0
+	
 	boat_sfx.bump()
 	Haptics.buzz()
 	

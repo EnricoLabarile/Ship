@@ -83,12 +83,7 @@ amount = 55
 [node name="UserInterface" parent="00 Gameplay/Player" unique_id=581321119 instance=ExtResource("4_8lvve")]
 
 [node name="boat" parent="00 Gameplay/Player" unique_id=973731671 instance=ExtResource("3_7xrvl")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 13.706726, 0, 228.64761)
-
-[node name="Pickup" parent="00 Gameplay" unique_id=730319203 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 76)
-item = ExtResource("30_pkq3l")
-amount = 99
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -130.29327, -0.43444157, 408.6476)
 
 [node name="Pickup2" parent="00 Gameplay" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 96)
@@ -99,11 +94,6 @@ amount = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 68)
 item = ExtResource("31_3u5y8")
 amount = 2
-
-[node name="Pickup5" parent="00 Gameplay" unique_id=591624195 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 76)
-item = ExtResource("32_i233b")
-amount = 50
 
 [node name="Pickup4" parent="00 Gameplay" unique_id=1182598570 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 68)
@@ -258,9 +248,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -84, 0, -440)
 
 [node name="sm_island_spire_01_a3" parent="02 Landscape" unique_id=1529059732 instance=ExtResource("9_p68c8")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -176, 0, -436)
-
-[node name="sm_island_edge_16x16" parent="02 Landscape" unique_id=1532479845 instance=ExtResource("7_vd8s3")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -136, 0, 224)
 
 [node name="sm_island_edge_16x17" parent="02 Landscape" unique_id=1607208174 instance=ExtResource("7_vd8s3")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -360, 0, 368)
@@ -560,12 +547,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -176, 0, 448)
 
 [node name="sm_island_center_32x94" parent="02 Landscape/Terrain_Grid" unique_id=494440905 instance=ExtResource("4_d6kyl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 336)
-
-[node name="sm_island_center_32x95" parent="02 Landscape/Terrain_Grid" unique_id=729856594 instance=ExtResource("4_d6kyl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -112, 0, 240)
-
-[node name="sm_island_center_32x135" parent="02 Landscape/Terrain_Grid" unique_id=2066438695 instance=ExtResource("4_d6kyl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -144, 0, 256)
 
 [node name="sm_island_center_32x136" parent="02 Landscape/Terrain_Grid" unique_id=479746132 instance=ExtResource("4_d6kyl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -144, 0, 288)
@@ -901,7 +882,7 @@ transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 256, 0, 0)
 transform = Transform3D(-4.371139e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.371139e-08, 32, 0, -80)
 
 [node name="sm_island_edge_32x22" parent="02 Landscape/Terrain_Grid" unique_id=101879126 instance=ExtResource("4_s3goe")]
-transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 112, 0, -32)
+transform = Transform3D(-0.9999999, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.9999999, 112, 0, -32)
 
 [node name="sm_island_edge_32x48" parent="02 Landscape/Terrain_Grid" unique_id=402352615 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 192, 0, -112)
@@ -1023,6 +1004,9 @@ transform = Transform3D(-4.3711378e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4
 [node name="sm_island_edge_32x179" parent="02 Landscape/Terrain_Grid" unique_id=1060275274 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711378e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711378e-08, 208, 0, 368)
 
+[node name="sm_island_edge_32x180" parent="02 Landscape/Terrain_Grid" unique_id=600951545 instance=ExtResource("4_s3goe")]
+transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 304, 0, 384)
+
 [node name="sm_island_edge_32x184" parent="02 Landscape/Terrain_Grid" unique_id=496720725 instance=ExtResource("4_s3goe")]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 240, 0, 320)
 
@@ -1044,14 +1028,8 @@ transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4
 [node name="sm_island_edge_32x183" parent="02 Landscape/Terrain_Grid" unique_id=1442180349 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 304, 0, 496)
 
-[node name="sm_island_edge_32x195" parent="02 Landscape/Terrain_Grid" unique_id=1399112392 instance=ExtResource("4_s3goe")]
-transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 368, 0, 464)
-
 [node name="sm_island_edge_32x196" parent="02 Landscape/Terrain_Grid" unique_id=179609330 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 416, 0, 464)
-
-[node name="sm_island_edge_32x180" parent="02 Landscape/Terrain_Grid" unique_id=1232198244 instance=ExtResource("4_s3goe")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 240, 0, 352)
 
 [node name="sm_island_edge_32x123" parent="02 Landscape/Terrain_Grid" unique_id=319146969 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, -240, 0, 208)
@@ -1076,9 +1054,6 @@ transform = Transform3D(-4.371138e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.
 
 [node name="sm_island_edge_32x135" parent="02 Landscape/Terrain_Grid" unique_id=120797053 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, -48, -7.6293945e-06, 160)
-
-[node name="sm_island_edge_32x139" parent="02 Landscape/Terrain_Grid" unique_id=1318223904 instance=ExtResource("4_s3goe")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -96, 0, 208)
 
 [node name="sm_island_edge_32x140" parent="02 Landscape/Terrain_Grid" unique_id=386987647 instance=ExtResource("4_s3goe")]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -96, 0, 240)
@@ -1153,7 +1128,7 @@ transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 256,
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 256, 0, -48)
 
 [node name="sm_island_corner_out_16x106" parent="02 Landscape/Terrain_Grid" unique_id=700742815 instance=ExtResource("5_p68c8")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 240, 0, 368)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 272, 0, 400)
 
 [node name="sm_island_corner_out_16x127" parent="02 Landscape/Terrain_Grid" unique_id=1750561212 instance=ExtResource("5_p68c8")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 464, 0, 208)
@@ -1165,7 +1140,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 432,
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 432, 0, 368)
 
 [node name="sm_island_corner_out_16x130" parent="02 Landscape/Terrain_Grid" unique_id=28637613 instance=ExtResource("5_p68c8")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 352, 0, 464)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320, 0, 384)
 
 [node name="sm_island_corner_out_16x107" parent="02 Landscape/Terrain_Grid" unique_id=732751342 instance=ExtResource("5_p68c8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192, 0, 464)
@@ -1317,6 +1292,18 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -64,
 [node name="sm_island_corner_out_16x122" parent="02 Landscape/Terrain_Grid" unique_id=768261336 instance=ExtResource("5_p68c8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 96, 0, 416)
 
+[node name="sm_island_corner_out_16x139" parent="02 Landscape/Terrain_Grid" unique_id=77816845 instance=ExtResource("5_p68c8")]
+transform = Transform3D(-0.99999976, 0, 8.7422755e-08, 0, 1, 0, -8.7422755e-08, 0, -0.99999976, 320, 0, 416)
+
+[node name="sm_island_corner_out_16x140" parent="02 Landscape/Terrain_Grid" unique_id=1451045082 instance=ExtResource("5_p68c8")]
+transform = Transform3D(-0.99999994, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.99999994, 272, 0, 400)
+
+[node name="sm_island_corner_out_16x141" parent="02 Landscape/Terrain_Grid" unique_id=35173682 instance=ExtResource("5_p68c8")]
+transform = Transform3D(0.99999976, 0, 0, 0, 1, 0, 0, 0, 0.99999976, 352, 0, 416)
+
+[node name="sm_island_corner_out_16x142" parent="02 Landscape/Terrain_Grid" unique_id=1146255761 instance=ExtResource("5_p68c8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, 368)
+
 [node name="sm_island_edge_32x106" parent="02 Landscape/Terrain_Grid" unique_id=271581664 instance=ExtResource("4_s3goe")]
 transform = Transform3D(-4.3711378e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711378e-08, -224, 0, -56)
 
@@ -1354,7 +1341,10 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -160
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -160, 0, 160)
 
 [node name="sm_island_corner_out_16x51" parent="02 Landscape/Terrain_Grid" unique_id=1760195194 instance=ExtResource("5_p68c8")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -160, 0, 160)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -160, 0, 160)
+
+[node name="sm_island_corner_out_16x97" parent="02 Landscape/Terrain_Grid" unique_id=1194480493 instance=ExtResource("5_p68c8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -144, 0, 240)
 
 [node name="sm_island_corner_out_16x20" parent="02 Landscape/Terrain_Grid" unique_id=1149031731 instance=ExtResource("5_p68c8")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 48, 0, -16)
@@ -1409,9 +1399,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -288
 
 [node name="sm_island_corner_out_16x96" parent="02 Landscape/Terrain_Grid" unique_id=1813440739 instance=ExtResource("5_p68c8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -192, 0, 208)
-
-[node name="sm_island_corner_out_16x97" parent="02 Landscape/Terrain_Grid" unique_id=517710391 instance=ExtResource("5_p68c8")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -144, 0, 224)
 
 [node name="sm_island_corner_out_16x95" parent="02 Landscape/Terrain_Grid" unique_id=1515833218 instance=ExtResource("5_p68c8")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -288, 0, 208)
@@ -1522,10 +1509,10 @@ transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -416, 0, 256)
 
 [node name="sm_island_corner_in_32x58" parent="02 Landscape/Terrain_Grid" unique_id=505968018 instance=ExtResource("6_vd8s3")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -112, 0, 176)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -112, 0, 176)
 
 [node name="sm_island_corner_in_32x77" parent="02 Landscape/Terrain_Grid" unique_id=921773466 instance=ExtResource("6_vd8s3")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -112, 0, 208)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -112, 0, 240)
 
 [node name="sm_island_corner_in_32x80" parent="02 Landscape/Terrain_Grid" unique_id=1365277842 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -240, 0, 224)
@@ -1610,6 +1597,24 @@ transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4
 
 [node name="sm_island_corner_in_32x108" parent="02 Landscape/Terrain_Grid" unique_id=1975045955 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(-4.3711385e-08, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, -4.3711385e-08, 336, 0, 480)
+
+[node name="sm_island_corner_in_32x115" parent="02 Landscape/Terrain_Grid" unique_id=659256831 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 256, 0, 384)
+
+[node name="sm_island_corner_in_32x116" parent="02 Landscape/Terrain_Grid" unique_id=1273584316 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(-0.9999999, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.9999999, 304, 0, 400)
+
+[node name="sm_island_corner_in_32x119" parent="02 Landscape/Terrain_Grid" unique_id=976051109 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 336, 0, 400)
+
+[node name="sm_island_corner_in_32x120" parent="02 Landscape/Terrain_Grid" unique_id=2001037533 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 368, 0, 448)
+
+[node name="sm_island_corner_in_32x118" parent="02 Landscape/Terrain_Grid" unique_id=2089705506 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 256, 0, 352)
+
+[node name="sm_island_corner_in_32x117" parent="02 Landscape/Terrain_Grid" unique_id=1158252279 instance=ExtResource("6_vd8s3")]
+transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 336, 0, 432)
 
 [node name="sm_island_corner_in_32x100" parent="02 Landscape/Terrain_Grid" unique_id=520302342 instance=ExtResource("6_vd8s3")]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 176, 0, 448)
@@ -2088,9 +2093,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 312)
 [node name="sm_island_center_16x36" parent="02 Landscape/Terrain_Grid" unique_id=769820678 instance=ExtResource("9_5di4m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104, 0, 152)
 
-[node name="sm_island_center_16x44" parent="02 Landscape/Terrain_Grid" unique_id=1243959719 instance=ExtResource("9_5di4m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 232)
-
 [node name="sm_island_center_16x45" parent="02 Landscape/Terrain_Grid" unique_id=37885064 instance=ExtResource("9_5di4m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, 296)
 
@@ -2121,6 +2123,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88, 0.00012207031, -216)
 [node name="sm_island_center_16x24" parent="02 Landscape/Terrain_Grid" unique_id=1002193204 instance=ExtResource("9_5di4m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -72)
 
+[node name="sm_island_center_16x44" parent="02 Landscape/Terrain_Grid" unique_id=439000461 instance=ExtResource("9_5di4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, 248)
+
+[node name="sm_island_center_16x66" parent="02 Landscape/Terrain_Grid" unique_id=1698104181 instance=ExtResource("9_5di4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, 264)
+
+[node name="sm_island_center_16x67" parent="02 Landscape/Terrain_Grid" unique_id=827514643 instance=ExtResource("9_5di4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 264)
+
 [node name="sm_island_center_16x25" parent="02 Landscape/Terrain_Grid" unique_id=711419757 instance=ExtResource("9_5di4m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -72)
 
@@ -2144,9 +2155,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -120
 
 [node name="sm_island_corner_in_16x17" parent="02 Landscape/Terrain_Grid" unique_id=501175490 instance=ExtResource("9_36n5q")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 40, 0, -24)
-
-[node name="sm_island_corner_in_16x24" parent="02 Landscape/Terrain_Grid" unique_id=1567292834 instance=ExtResource("9_36n5q")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -152, 0, 232)
 
 [node name="sm_island_corner_in_16x25" parent="02 Landscape/Terrain_Grid" unique_id=988604992 instance=ExtResource("9_36n5q")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -72, 0, 344)
@@ -2185,7 +2193,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 40, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 80)
 
 [node name="SeaImp6" parent="02 Landscape/Terrain_Grid" unique_id=784719558 instance=ExtResource("23_56v6n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 232, 0, 424)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 416)
 
 [node name="sm_island_edge_16x18" parent="02 Landscape/Terrain_Grid" unique_id=1400921114 instance=ExtResource("7_vd8s3")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -88, 0, 336)
@@ -2197,7 +2205,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, 344)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 152, 0, 304)
 
 [node name="sm_island_edge_16x23" parent="02 Landscape/Terrain_Grid" unique_id=108426406 instance=ExtResource("7_vd8s3")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 192, 0, 264)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 192, 0, 264)
+
+[node name="sm_island_edge_16x30" parent="02 Landscape/Terrain_Grid" unique_id=1937501175 instance=ExtResource("7_vd8s3")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 352, 0, 456)
+
+[node name="sm_island_edge_16x31" parent="02 Landscape/Terrain_Grid" unique_id=1913343289 instance=ExtResource("7_vd8s3")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 352, 0, 424)
 
 [node name="sm_island_edge_16x21" parent="02 Landscape/Terrain_Grid" unique_id=2054967138 instance=ExtResource("7_vd8s3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96, 0, 264)
@@ -2208,7 +2222,13 @@ transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 
 [node name="sm_island_tunnel_01_a" parent="02 Landscape/Terrain_Grid" unique_id=355017327 instance=ExtResource("22_wnas4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 176, 0, 192)
 
-[node name="sm_island_tunnel_01_a3" parent="02 Landscape/Terrain_Grid" unique_id=2012809940 instance=ExtResource("22_wnas4")]
+[node name="sm_island_tunnel_01_a5" parent="02 Landscape/Terrain_Grid" unique_id=2012809940 instance=ExtResource("22_wnas4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -96, 0, 208)
+
+[node name="sm_island_tunnel_01_a6" parent="02 Landscape/Terrain_Grid" unique_id=701051130 instance=ExtResource("22_wnas4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -96, 0, 208)
+
+[node name="sm_island_tunnel_01_a3" parent="02 Landscape/Terrain_Grid" unique_id=1529233152 instance=ExtResource("22_wnas4")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 160, 0, 416)
 
 [node name="sm_island_tunnel_01_a4" parent="02 Landscape/Terrain_Grid" unique_id=743556206 instance=ExtResource("22_wnas4")]
@@ -2328,6 +2348,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 464, 0, 336)
 [node name="sm_island_center_64x73" parent="02 Landscape/Terrain_Grid" unique_id=745670147 instance=ExtResource("29_bmuyg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 496, 0, 400)
 
+[node name="sm_island_corner_in_16x24" parent="02 Landscape/Terrain_Grid" unique_id=1048829600 instance=ExtResource("9_36n5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, 248)
+
+[node name="sm_island_corner_in_16x26" parent="02 Landscape/Terrain_Grid" unique_id=676066167 instance=ExtResource("9_36n5q")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 280, 0, 392)
+
+[node name="sm_island_corner_in_16x27" parent="02 Landscape/Terrain_Grid" unique_id=144616962 instance=ExtResource("9_36n5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280, 0, 376)
+
 [node name="sm_island_center_64x74" parent="02 Landscape/Terrain_Grid" unique_id=1105941234 instance=ExtResource("29_bmuyg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448, 0, 496)
 
@@ -2387,10 +2416,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 92, 
 
 [node name="03 Buildings" type="Node" parent="." unique_id=1815822542]
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="03 Buildings" unique_id=1644838569]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 269.5, 0, -244.5)
-size = Vector3(28, 1, 8)
-
 [node name="CSGBox3D5" type="CSGBox3D" parent="03 Buildings" unique_id=829401348]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 53.5, 11.5, 57.5)
 size = Vector3(12, 8, 20)
@@ -2425,10 +2450,6 @@ size = Vector3(16, 8, 16)
 
 [node name="CSGBox3D16" type="CSGBox3D" parent="03 Buildings" unique_id=1437459598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 3.5, 61.5)
-size = Vector3(12, 8, 12)
-
-[node name="CSGBox3D17" type="CSGBox3D" parent="03 Buildings" unique_id=1990978486]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 269.5, 3.5, -262.5)
 size = Vector3(12, 8, 12)
 
 [node name="CSGBox3D7" type="CSGBox3D" parent="03 Buildings" unique_id=846721965]
@@ -2503,15 +2524,33 @@ transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 176,
 max_health = 1
 
 [node name="Store" parent="." unique_id=2022078235 instance=ExtResource("39_8xaa7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100.809, 0, 183.074)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88.809, 0, 183.074)
 
 [node name="Chartable" parent="." unique_id=849219413 instance=ExtResource("42_1iq14")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 0, 208)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148, 0, 188)
 location_name = "Abandoned Ship"
+
+[node name="Chartable4" parent="." unique_id=885291517 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 416)
+
+[node name="Chartable5" parent="." unique_id=141087740 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 176, 0, 104)
 
 [node name="Chartable2" parent="." unique_id=1218751257 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, 387.3689)
 location_name = "Lonely Atoll"
+
+[node name="Chartable9" parent="." unique_id=716939710 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 316, 0, 447.3689)
+
+[node name="Chartable6" parent="." unique_id=698857709 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -336, 0, 27.368896)
+
+[node name="Chartable8" parent="." unique_id=1634392601 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -400.6311)
+
+[node name="Chartable7" parent="." unique_id=157049270 instance=ExtResource("42_1iq14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -352, 0, 319.3689)
 
 [node name="Chartable3" parent="." unique_id=1748761907 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 0, 3.3688965)
@@ -2524,3 +2563,6 @@ offset = 1023
 [node name="TeleportOffset2" parent="." unique_id=1493651027 instance=ExtResource("44_fb3d0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 524, 4, 0)
 offset = -1023
+
+[node name="sm_island_edge_16x16" parent="." unique_id=153431958 instance=ExtResource("7_vd8s3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -152, 0, 240)

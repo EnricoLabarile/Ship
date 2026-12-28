@@ -34,12 +34,17 @@ func on_map_changed () -> void:
 	state = State.CHARTED
 	$AudioStreamPlayer3D.play()
 	text_animation()
+	spawn_reward()
+	
+	$sm_chartable_flag_01_a.visible = true
 	
 func listen_to_fog() -> void:
 	
 	var fog = get_tree().get_first_node_in_group("fog")
 	fog.map_changed.connect(on_map_changed)
-
+	
+	
+	
 func _ready() -> void:
 	listen_to_fog.call_deferred()
 	
@@ -57,3 +62,7 @@ func text_animation () ->void:
 	
 	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,0), 5)
 	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,0), 5)
+
+func spawn_reward() -> void:
+	$collectible.visible = true
+	$collectible.monitoring = true

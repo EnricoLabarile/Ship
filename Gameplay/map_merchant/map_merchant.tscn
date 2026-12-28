@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bbwmm82y44rou"]
+
+[ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="1_cwdlu"]
+[ext_resource type="Script" uid="uid://csndmfnes8rw2" path="res://Gameplay/map_merchant/map_merchant_dialogue.gd" id="2_4u1ll"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8ksrx"]
+
+[node name="MapMerchant" type="Node3D" unique_id=742190046]
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1229061106]
+mesh = SubResource("BoxMesh_8ksrx")
+
+[node name="Dialogue" parent="." unique_id=2147096036 instance=ExtResource("1_cwdlu")]
+script = ExtResource("2_4u1ll")

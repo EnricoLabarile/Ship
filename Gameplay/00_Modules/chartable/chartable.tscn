@@ -3,8 +3,11 @@
 [ext_resource type="Script" uid="uid://d21ov6yyiyj6o" path="res://Gameplay/00_Modules/chartable/chartable.gd" id="1_swky5"]
 [ext_resource type="Texture2D" uid="uid://dkujbs3obuppw" path="res://Gameplay/00_Modules/chartable/t_chartable_icon_01.png" id="2_s6bi3"]
 [ext_resource type="AudioStream" uid="uid://c7228gagvf4do" path="res://Audio/SFX/Magic_02.ogg" id="3_s6bi3"]
+[ext_resource type="PackedScene" uid="uid://ctf68eb4be54h" path="res://Gameplay/00_Modules/chartable/sm_chartable_flag_01_a.fbx" id="4_vipea"]
+[ext_resource type="PackedScene" uid="uid://cif5miukfpfm3" path="res://Gameplay/collectible/collectible.tscn" id="6_s01im"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="7_imwty"]
 
-[node name="Chartable" type="Node3D" unique_id=849219413]
+[node name="Chartable" type="Node3D" unique_id=849219413 groups=["chartable"]]
 script = ExtResource("1_swky5")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1557618565]
@@ -19,8 +22,8 @@ stream = ExtResource("3_s6bi3")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
 
 [node name="Label3D_1" type="Label3D" parent="Node3D" unique_id=673152778]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
-pixel_size = 0.1
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+pixel_size = 0.08
 billboard = 1
 render_priority = 5
 outline_modulate = Color(0, 0, 0, 0)
@@ -28,10 +31,20 @@ text = "Location Name"
 outline_size = 0
 
 [node name="Label3D_2" type="Label3D" parent="Node3D" unique_id=677109617]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16, 0)
-pixel_size = 0.2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+pixel_size = 0.05
 billboard = 1
 render_priority = 5
 outline_modulate = Color(0, 0, 0, 0)
 text = "DISCOVERED"
 outline_size = 0
+
+[node name="sm_chartable_flag_01_a" parent="." unique_id=2106309022 instance=ExtResource("4_vipea")]
+visible = false
+
+[node name="collectible" parent="." unique_id=1992480564 instance=ExtResource("6_s01im")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
+visible = false
+monitoring = false
+item = ExtResource("7_imwty")
+amount = 50
