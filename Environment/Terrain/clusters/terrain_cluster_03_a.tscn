@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bpbveqs6g4yok"]
+
+[ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="2_syw4b"]
+
+[node name="TerrainCluster03A" type="Node3D" unique_id=339635070]
+
+[node name="sm_island_corner_out_16x143" parent="." unique_id=57969125 instance=ExtResource("2_syw4b")]
+transform = Transform3D(0.99999964, 0, 0, 0, 1, 0, 0, 0, 0.99999964, 0, 0, 0)
+
+[node name="sm_island_corner_out_16x146" parent="." unique_id=1545891839 instance=ExtResource("2_syw4b")]
+transform = Transform3D(-4.3711374e-08, 0, -0.99999964, 0, 1, 0, 0.99999964, 0, -4.3711374e-08, 0, 0, 0)
+
+[node name="sm_island_corner_out_16x144" parent="." unique_id=1173076949 instance=ExtResource("2_syw4b")]
+transform = Transform3D(-4.3711374e-08, 0, 0.99999964, 0, 1, 0, -0.99999964, 0, -4.3711374e-08, 0, 0, 0)
+
+[node name="sm_island_corner_out_16x145" parent="." unique_id=1106771945 instance=ExtResource("2_syw4b")]
+transform = Transform3D(-0.99999964, 0, -8.742275e-08, 0, 1, 0, 8.742275e-08, 0, -0.99999964, 0, 0, 0)

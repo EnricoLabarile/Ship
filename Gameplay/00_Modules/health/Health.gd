@@ -46,9 +46,10 @@ func take_damage(amount:int) -> void:
 		if free_parent:
 			drop_loot()
 			get_parent().queue_free()
-			#get_parent().queue_free()
+			
 	else:
 		blink()
+		
 		
 
 func _ready() -> void:

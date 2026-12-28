@@ -19,12 +19,12 @@ shape = SubResource("SphereShape3D_flrxc")
 debug_color = Color(0, 0.6, 0.69803923, 1)
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1382056655]
-pixel_size = 0.15
+pixel_size = 0.125
 billboard = 1
 texture_filter = 0
 texture = ExtResource("1_gfxsk")
 script = ExtResource("3_7g4cw")
-bob_height = 1.0
+bob_height = 0.1
 wave_period = 3.0
 
 [node name="health" parent="." unique_id=905183788 instance=ExtResource("2_7wvgw")]

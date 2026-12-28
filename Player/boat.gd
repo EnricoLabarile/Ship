@@ -29,7 +29,7 @@ extends CharacterBody3D
 @onready var boat_sfx: boat_sfx = $boat_sfx
 @onready var anchor_hidden = true
 
-
+#------------------------------------------
 var ui
 var speed := 0.0
 var height := 0.0
@@ -43,13 +43,14 @@ var was_touching := false #needed for screenshake
 
 var bounce_speed = 10.0
 var bounce_vector = Vector3.ZERO
-
+#------------------------------------------
 func _ready() -> void:
 	
 	ui = get_tree().get_first_node_in_group("ui")
 	height = position.y
 	model_height = model.position.y
-	$Health.damaged.connect(on_damaged)
+	$Health.damaged.connect(on_damaged)	
+	$Health.died.connect(GameManager.on_player_died)
 
 func _physics_process(delta: float) -> void:
 	

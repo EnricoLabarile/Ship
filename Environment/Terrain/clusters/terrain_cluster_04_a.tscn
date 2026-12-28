@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cicsmh2rgrcq7"]
+
+[ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="1_cap1t"]
+[ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="3_2ugmh"]
+[ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_0f3wu"]
+
+[node name="TerrainCluster03A" type="Node3D" unique_id=339635070]
+
+[node name="sm_island_corner_out_16x143" parent="." unique_id=57969125 instance=ExtResource("1_cap1t")]
+transform = Transform3D(0.99999964, 0, 0, 0, 1, 0, 0, 0, 0.99999964, 32, 0, -16)
+
+[node name="sm_island_corner_out_16x146" parent="." unique_id=1545891839 instance=ExtResource("1_cap1t")]
+transform = Transform3D(-4.3711374e-08, 0, -0.99999964, 0, 1, 0, 0.99999964, 0, -4.3711374e-08, 32, 0, 16)
+
+[node name="sm_island_corner_out_16x144" parent="." unique_id=1173076949 instance=ExtResource("1_cap1t")]
+transform = Transform3D(-4.3711374e-08, 0, 0.99999964, 0, 1, 0, -0.99999964, 0, -4.3711374e-08, -32, 0, -16)
+
+[node name="sm_island_corner_out_16x145" parent="." unique_id=1106771945 instance=ExtResource("1_cap1t")]
+transform = Transform3D(-0.99999964, 0, -8.742275e-08, 0, 1, 0, 8.742275e-08, 0, -0.99999964, -32, 0, 16)
+
+[node name="sm_island_edge_32x16" parent="." unique_id=1962682569 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, 0)
+
+[node name="sm_island_edge_32x17" parent="." unique_id=934033872 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 0, -16)
+
+[node name="sm_island_edge_32x18" parent="." unique_id=70095620 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16, 0, -16)
+
+[node name="sm_island_edge_32x19" parent="." unique_id=329475062 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -32, 0, 0)
+
+[node name="sm_island_edge_32x21" parent="." unique_id=350286286 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -16, 0, 16)
+
+[node name="sm_island_edge_32x22" parent="." unique_id=452444776 instance=ExtResource("4_0f3wu")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 16, 0, 16)
+
+[node name="sm_island_center_32x32" parent="." unique_id=1873573700 instance=ExtResource("3_2ugmh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 0)
+
+[node name="sm_island_center_32x33" parent="." unique_id=984331685 instance=ExtResource("3_2ugmh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0)
