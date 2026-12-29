@@ -58,6 +58,17 @@ operator = 3
 [sub_resource type="VisualShaderNodeProximityFade" id="VisualShaderNodeProximityFade_a8smx"]
 default_input_values = [0, 0.2]
 
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_amfjw"]
+parameter_name = "Distance_Fade"
+default_value_enabled = true
+default_value = 0.2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_u22vj"]
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_drasy"]
+parameter_name = "Offset"
+default_value_enabled = true
+
 [sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_amfjw"]
 input_name = "vertex"
 
@@ -241,7 +252,7 @@ nodes/fragment/15/position = Vector2(-40, 140)
 nodes/fragment/16/node = SubResource("VisualShaderNodeMix_amfjw")
 nodes/fragment/16/position = Vector2(560, 220)
 nodes/fragment/17/node = SubResource("VisualShaderNodeFloatParameter_av45e")
-nodes/fragment/17/position = Vector2(-1080, 640)
+nodes/fragment/17/position = Vector2(-1072, 640)
 nodes/fragment/18/node = SubResource("VisualShaderNodeLinearSceneDepth_a8smx")
 nodes/fragment/18/position = Vector2(240, 672)
 nodes/fragment/19/node = SubResource("VisualShaderNodeFloatOp_av45e")
@@ -256,4 +267,10 @@ nodes/fragment/23/node = SubResource("VisualShaderNodeFloatOp_csbif")
 nodes/fragment/23/position = Vector2(663.7756, 676.5197)
 nodes/fragment/24/node = SubResource("VisualShaderNodeProximityFade_a8smx")
 nodes/fragment/24/position = Vector2(592, 928)
-nodes/fragment/connections = PackedInt32Array(5, 0, 7, 1, 6, 0, 7, 0, 7, 0, 8, 0, 8, 2, 9, 1, 8, 0, 9, 0, 9, 0, 10, 0, 11, 0, 2, 2, 10, 0, 12, 0, 12, 0, 2, 0, 13, 0, 12, 2, 13, 0, 15, 2, 10, 0, 15, 0, 15, 0, 14, 0, 14, 0, 16, 0, 2, 0, 16, 1, 11, 0, 14, 2, 17, 0, 10, 1, 18, 0, 19, 0, 16, 0, 20, 1, 20, 0, 0, 0, 21, 0, 20, 2, 16, 0, 22, 0, 22, 0, 20, 0, 19, 0, 23, 0, 24, 0, 21, 0)
+nodes/fragment/25/node = SubResource("VisualShaderNodeFloatParameter_amfjw")
+nodes/fragment/25/position = Vector2(224, 928)
+nodes/fragment/26/node = SubResource("VisualShaderNodeFloatOp_u22vj")
+nodes/fragment/26/position = Vector2(864, 960)
+nodes/fragment/27/node = SubResource("VisualShaderNodeFloatParameter_drasy")
+nodes/fragment/27/position = Vector2(496, 1312)
+nodes/fragment/connections = PackedInt32Array(5, 0, 7, 1, 6, 0, 7, 0, 7, 0, 8, 0, 8, 2, 9, 1, 8, 0, 9, 0, 9, 0, 10, 0, 11, 0, 2, 2, 10, 0, 12, 0, 12, 0, 2, 0, 13, 0, 12, 2, 13, 0, 15, 2, 10, 0, 15, 0, 15, 0, 14, 0, 14, 0, 16, 0, 2, 0, 16, 1, 11, 0, 14, 2, 17, 0, 10, 1, 18, 0, 19, 0, 16, 0, 20, 1, 20, 0, 0, 0, 21, 0, 20, 2, 16, 0, 22, 0, 22, 0, 20, 0, 19, 0, 23, 0, 25, 0, 24, 0, 24, 0, 26, 0, 27, 0, 26, 1, 26, 0, 21, 0)
