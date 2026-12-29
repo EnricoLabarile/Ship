@@ -8,7 +8,7 @@ void vertex() {
 POSITION = vec4(VERTEX.xy * 2.0, 0.5, 1.0);
 }
 
-uniform sampler2D fog_tex : filter_linear;
+uniform sampler2D charted_mask : filter_linear;
 uniform float world_size = 512.0;
 uniform float cell_size = 4.0;
 
@@ -20,10 +20,10 @@ uniform float fog_brightness : hint_range(0.0, 5.0) = 1.0;
 uniform float fog_contrast : hint_range(0.2, 4.0) = 1.0;
 uniform bool use_remap = false;
 
-//values to define a radius around the boat (with no fog)
-uniform vec2 boat_spot = vec2(100000.0, 10000.0);
-uniform float boat_sight = 20.0;
-uniform float boat_edge : hint_range(0.5,20.0) = 4.0;
+//Lookout Area: the circle with no fog that follows the boat (radius 0 = off)
+uniform vec2 lookout_center = vec2(100000.0, 10000.0);
+uniform float lookout_radius = 20.0;
+uniform float lookout_edge : hint_range(0.5,20.0) = 4.0;
 
 vec3 water_point(vec2 uv,mat4 inv_projection, mat4 inv_view) 
 {
@@ -39,10 +39,10 @@ return a + (b-a) * t;
 float cell_fog(vec2 cell) {
 	
 	vec2 cell_middle = (cell + 0.5) * cell_size;
-	return step(boat_sight, distance(cell_middle, boat_spot));
+	return step(lookout_radius, distance(cell_middle, lookout_center));
 }
 
-float boat_hole(vec2 point) {
+float lookout_mask(vec2 point) {
 	vec2 place = point / cell_size - 0.5;
 	vec2 cell = floor(place);
 	vec2 blend = fract(place);
@@ -59,8 +59,8 @@ ALBEDO = fog_color.rgb;
 vec3 water = water_point(SCREEN_UV, INV_PROJECTION_MATRIX, INV_VIEW_MATRIX);
 vec2 map_uv = (water.xz + world_size / 2.0) / world_size;
 
-float amount = texture (fog_tex, map_uv).r;
-amount *= boat_hole(water.xz);
+float amount = texture (charted_mask, map_uv).r;
+amount *= lookout_mask(water.xz);
 if (use_remap) {
 	vec3 scene = texture(screen_tex, SCREEN_UV).rgb;
 	float light = max(dot(scene, vec3(0.299, 0.587, 0.114)), 0.001);
@@ -76,8 +76,8 @@ if (use_remap) {
 
 
 
-/*ALPHA = texture(fog_tex, map_uv).r;*/
-/*ALPHA *= smoothstep(boat_sight - boat_edge, boat_sight, distance(water.xz, boat_spot));*/
+/*ALPHA = texture(charted_mask, map_uv).r;*/
+/*ALPHA *= smoothstep(lookout_radius - lookout_edge, lookout_radius, distance(water.xz, lookout_center));*/
 /*ALPHA *= fog_strength;*/
 
 }

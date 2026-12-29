@@ -5,7 +5,8 @@ signal map_changed
 
 @export var world_size := 1024.0
 @export var cell_size := 4.0
-@export var sight := 30.0
+@export var charted_radius := 30.0 # Charted Area: how far one use of the ink clears the fog, for good (metres)
+@export var lookout_radius := 0.0 # Lookout Area: the clear circle that follows the boat (metres); 0 = off, it was 25
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0
@@ -29,10 +30,10 @@ func _ready() -> void:
 	texture = ImageTexture.create_from_image(image)
 	
 	var fog_material: ShaderMaterial = material_override
-	fog_material.set_shader_parameter("fog_tex", texture)
+	fog_material.set_shader_parameter("charted_mask", texture)
 	fog_material.set_shader_parameter("world_size", world_size)
 	
-	fog_material.set_shader_parameter("boat_sight", sight - 5.0) # sight radius is small when we run out of ink
+	fog_material.set_shader_parameter("lookout_radius", lookout_radius)
 	
 	if see_through :
 		fog_material.set_shader_parameter("fog_strength", see_through_alpha)
@@ -42,9 +43,9 @@ func _physics_process(_delta: float) -> void:
 	var camera = get_parent()
 	if ink_always_on:
 		reveal(camera.boat.global_position)
-	material_override.set_shader_parameter("boat_spot", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
+	material_override.set_shader_parameter("lookout_center", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
-func reveal(point: Vector3, radius := sight, free := false) -> void: #masking out the fog
+func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #masking out the fog
 	
 	var changed := false
 	var reach := int(ceil(radius / cell_size))
