@@ -27,7 +27,7 @@ func toggle_menu() -> void:
 	else:
 		show_hidden_again()
 	var fog = get_tree().get_first_node_in_group("fog")
-	map.material.set_shader_parameter("fog_tex", fog.texture)
+	map.material.set_shader_parameter("charted_mask", fog.texture)
 	
 	Haptics.buzz()
 	Sfx.ui_logbook()
