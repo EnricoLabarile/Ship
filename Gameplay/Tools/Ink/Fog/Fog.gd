@@ -6,7 +6,7 @@ signal map_changed
 @export var world_size := 1024.0
 @export var cell_size := 4.0
 @export var charted_radius := 30.0 # Charted Area: how far one use of the ink clears the fog, for good (metres)
-@export var lookout_radius := 8.0 # Lookout Area: the clear circle that follows the boat (metres); 8 = just the boat, 0 = off
+@export var lookout_radius := 0.0 # Lookout Area: the clear circle that follows the boat (metres); 0 = off, 8 = just the boat, it was 25
 
 @export var max_ink := 500.0
 @export var ink_per_cell := 1.0

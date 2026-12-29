@@ -24,7 +24,7 @@ shader_parameter/fog_brightness = 1.42000006745
 shader_parameter/fog_contrast = 1.91000008420523
 shader_parameter/use_remap = true
 shader_parameter/lookout_center = Vector2(100000, 10000)
-shader_parameter/lookout_radius = 8.0
+shader_parameter/lookout_radius = 0.0
 shader_parameter/lookout_edge = 4.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_8ksrx"]
