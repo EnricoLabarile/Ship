@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://g40au4wbco4l" path="res://Gameplay/00_Modules/health/Health.gd" id="6_gsd6c"]
 [ext_resource type="Script" uid="uid://bqa06wtc2d1ad" path="res://Gameplay/00_Modules/current/Current.gd" id="7_4lmxn"]
 [ext_resource type="Script" uid="uid://dgfbpgpce8vlq" path="res://Player/boat_sfx.gd" id="8_apfdx"]
+[ext_resource type="Script" path="res://Gameplay/Tools/Ink/ink_tank.gd" id="11_tank"]
 [ext_resource type="AudioStream" uid="uid://bpdaqfg03lvsk" path="res://Audio/SFX/Boat_Bump_01.ogg" id="9_e585q"]
 [ext_resource type="AudioStream" uid="uid://381qysqdxo5o" path="res://Audio/SFX/Engine_Revving_02.ogg" id="10_e585q"]
 
@@ -79,6 +80,9 @@ color_ramp = SubResource("Gradient_1baf1")
 script = ExtResource("6_gsd6c")
 free_parent = false
 metadata/_custom_type_script = "uid://g40au4wbco4l"
+
+[node name="InkTank" type="Node" parent="." unique_id=1204417733 groups=["ink_tank"]]
+script = ExtResource("11_tank")
 
 [node name="WaterCurrent" type="Node" parent="." unique_id=2077147769]
 script = ExtResource("7_4lmxn")

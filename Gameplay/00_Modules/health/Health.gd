@@ -37,6 +37,14 @@ func drop_loot() -> void:
 func take_damage(amount:int) -> void:
 	if health <= 0:
 		return
+	
+	# only the boat has an InkTank: while there is ink in it, a hit spills some and costs no heart
+	var tank = get_parent().get_node_or_null("InkTank")
+	if tank != null and tank.spill():
+		damaged.emit(0) # same shake and vibration as a real hit
+		blink()
+		return
+	
 	health -= amount
 	damaged.emit(amount)
 	

@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Gameplay/Tools/Ink/ink_buyer.gd" id="1_buyer"]
+[ext_resource type="Texture2D" uid="uid://ceqxclsd8ud5n" path="res://Gameplay/Tools/Ink/t_ink_bottle.png" id="2_icon"]
+[ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="3_sound"]
+[ext_resource type="PackedScene" uid="uid://b2t2nuqywndbb" path="res://Gameplay/collectible/sm_boat_collectible_base_01.fbx" id="4_base"]
+[ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="5_bob"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_buyer"]
+radius = 3.0
+
+[node name="InkBuyer" type="Area3D"]
+script = ExtResource("1_buyer")
+
+[node name="Shape" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_buyer")
+
+[node name="Icon" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7451754, 0)
+pixel_size = 0.075
+billboard = 1
+render_priority = 4
+texture = ExtResource("2_icon")
+
+[node name="Label" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0061067, 5.896725)
+pixel_size = 0.1
+billboard = 1
+text = "Sell ink"
+font_size = 22
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_sound")
+
+[node name="MessageTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="sm_boat_collectible_base_01" parent="." instance=ExtResource("4_base")]
+script = ExtResource("5_bob")

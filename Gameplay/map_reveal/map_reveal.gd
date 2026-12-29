@@ -8,5 +8,5 @@ func _ready() -> void:
 
 func reveal_map() -> void:
 	var fog = get_tree().get_first_node_in_group("fog")
-	fog.reveal(global_position, radius, true)
+	fog.reveal(global_position, radius)
 	

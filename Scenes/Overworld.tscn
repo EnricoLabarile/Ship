@@ -34,7 +34,6 @@
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="32_i233b"]
 [ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="34_2en6p"]
 [ext_resource type="PackedScene" uid="uid://54ro8sktf2qs" path="res://Environment/Flora/sm_pine_02_a.fbx" id="36_iostd"]
-[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="37_clfof"]
 [ext_resource type="PackedScene" uid="uid://bl0ttoaa78sw" path="res://Environment/Terrain/sm_island_arch_blocker_destructible.fbx" id="37_mxriq"]
 [ext_resource type="PackedScene" uid="uid://dimm20qoiksx6" path="res://Gameplay/00_Modules/health/health.tscn" id="38_8xaa7"]
 [ext_resource type="PackedScene" uid="uid://cruka80a7kuk7" path="res://Gameplay/store/store.tscn" id="39_8xaa7"]
@@ -66,11 +65,6 @@ subdivide_depth = 127
 [node name="World_Origin" type="Node3D" unique_id=1164691668]
 
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
-
-[node name="collectible" parent="00 Gameplay" unique_id=1390829835 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.85962, 3.0517578e-05, 209.0354)
-item = ExtResource("37_clfof")
-amount = 9999
 
 [node name="collectible3" parent="00 Gameplay" unique_id=1113117324 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 240)

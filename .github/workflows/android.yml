@@ -1,13 +1,16 @@
 name: Android build
 on:
   push:
-    branches: [main]
+    branches: [main, ink-tank]
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: android, cancel-in-progress: true }
+concurrency: { group: "android-${{ github.ref_name }}", cancel-in-progress: true }
 env:
   GODOT_VERSION: 4.7.2
+  # each branch has its own release, so the test game never replaces the real one
+  RELEASE: ${{ github.ref_name == 'main' && 'android-latest' || format('android-{0}', github.ref_name) }}
+  TITLE: ${{ github.ref_name == 'main' && 'Ship' || format('Ship ({0})', github.ref_name) }}
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -55,6 +58,11 @@ jobs:
             "$ANDROID_SDK_ROOT" "$JAVA_HOME" > ~/.config/godot/editor_settings-$V.tres
       - name: Give every build a higher version number
         run: sed -i 's/^version\/code=.*/version\/code=${{ github.run_number }}/' export_presets.cfg
+      - name: Give the test game its own name and id, so it installs next to the real one
+        if: github.ref_name != 'main'
+        run: |
+          sed -i 's/^package\/unique_name=.*/package\/unique_name="com.enricolabarile.ship.inktank"/' export_presets.cfg
+          sed -i 's/^package\/name=.*/package\/name="SHIP Ink"/' export_presets.cfg
       - name: Export
         env:
           GODOT_ANDROID_KEYSTORE_DEBUG_PATH: ${{ github.workspace }}/debug-key/debug.keystore
@@ -64,27 +72,27 @@ jobs:
           mkdir -p build/android
           ./godot-bin --headless --path . --import || true
           ./godot-bin --headless --path . --export-debug "Android" build/android/ship.apk
-      - name: Put the APK on the release "android-latest"
+      - name: Put the APK on its release
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          gh release view android-latest >/dev/null 2>&1 || \
-            gh release create android-latest --prerelease --title "Android (latest build)" \
+          gh release view "$RELEASE" >/dev/null 2>&1 || \
+            gh release create "$RELEASE" --prerelease --target "$GITHUB_SHA" --title "$TITLE: Android (latest build)" \
               --notes "The newest Android build of the game."
-          gh release upload android-latest build/android/ship.apk --clobber
+          gh release upload "$RELEASE" build/android/ship.apk --clobber
 
 
       - name: Tell my phone the APK is ready
         run: |
           curl -s \
-            -H "Title: Ship: APK ready" \
-            -H "Click: https://github.com/EnricoLabarile/Ship/releases/tag/android-latest" \
+            -H "Title: $TITLE: APK ready" \
+            -H "Click: https://github.com/EnricoLabarile/Ship/releases/tag/$RELEASE" \
             -d "Build ${{ github.run_number }} is ready to install." \
             ntfy.sh/ship-enrico-k7q2x9
       - name: Tell my phone the build failed
         if: failure()
         run: |
           curl -s \
-            -H "Title: Ship: build failed" \
+            -H "Title: $TITLE: build failed" \
             -H "Tags: warning" \
             -d "Build ${{ github.run_number }} failed." \
             ntfy.sh/ship-enrico-k7q2x9

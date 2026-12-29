@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bs1552p70h660" path="res://Gameplay/00_Modules/dialogue/dialogue.tscn" id="2_5clb2"]
 [ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="2_fnx01"]
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="2_i1vuw"]
-[ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="3_0esun"]
+[ext_resource type="PackedScene" path="res://Gameplay/Tools/Ink/ink_buyer.tscn" id="3_0esun"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="4_5clb2"]
 [ext_resource type="PackedScene" uid="uid://b40amnc8x2lb3" path="res://Gameplay/map_reveal/map_reveal.tscn" id="7_o2h5t"]
 
@@ -31,6 +31,7 @@ script = ExtResource("2_fnx01")
 
 [node name="Dialogue" parent="sm_boat_store_01_a" unique_id=2147096036 instance=ExtResource("2_5clb2")]
 lines = Array[String](["Welcome! Have a look at what I have available.
+I also buy ink: bring me your tank!
 "])
 
 [node name="CollisionShape3D" parent="sm_boat_store_01_a/Dialogue" index="0" unique_id=850531709]
@@ -43,11 +44,8 @@ item = ExtResource("2_i1vuw")
 amount = 5
 cost = 10
 
-[node name="item2" parent="." unique_id=1654472713 instance=ExtResource("1_ugj6f")]
+[node name="InkBuyer" parent="." unique_id=1654472713 instance=ExtResource("3_0esun")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 22.480118)
-item = ExtResource("3_0esun")
-amount = 50
-cost = 5
 
 [node name="item3" parent="." unique_id=249627031 instance=ExtResource("1_ugj6f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 22.480118)
