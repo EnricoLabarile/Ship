@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://m7778rcni3b1" path="res://Gameplay/Tools/item_data/bomb.tres" id="2_i1vuw"]
 [ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="3_0esun"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="4_5clb2"]
+[ext_resource type="Resource" uid="uid://2mukkqkv5fcy" path="res://Gameplay/Tools/item_data/coin.tres" id="6_qun25"]
 [ext_resource type="PackedScene" uid="uid://b40amnc8x2lb3" path="res://Gameplay/map_reveal/map_reveal.tscn" id="7_o2h5t"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8ksrx"]
@@ -45,9 +46,11 @@ cost = 10
 
 [node name="item2" parent="." unique_id=1654472713 instance=ExtResource("1_ugj6f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 22.480118)
-item = ExtResource("3_0esun")
-amount = 50
-cost = 5
+item = ExtResource("6_qun25")
+amount = 5
+cost = 100
+trade_item = ExtResource("3_0esun")
+infinite = true
 
 [node name="item3" parent="." unique_id=249627031 instance=ExtResource("1_ugj6f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 22.480118)
