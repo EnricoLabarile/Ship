@@ -2,5 +2,11 @@
 
 [resource]
 cull_mode = 1
-diffuse_mode = 2
+depth_draw_mode = 1
+diffuse_mode = 3
 specular_mode = 2
+ao_light_affect = 1.0
+subsurf_scatter_strength = 1.0
+texture_repeat = false
+stencil_flags = 2
+stencil_outline_thickness = 0.13

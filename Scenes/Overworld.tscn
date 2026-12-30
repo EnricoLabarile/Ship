@@ -69,7 +69,7 @@ subdivide_depth = 127
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
 
 [node name="collectible" parent="00 Gameplay" unique_id=1390829835 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.859619, 3.0517578e-05, 221.0354)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -360.85962, 3.0517578e-05, 329.0354)
 item = ExtResource("37_clfof")
 amount = 0
 
@@ -94,7 +94,7 @@ amount = 55
 [node name="UserInterface" parent="00 Gameplay/Player" unique_id=581321119 instance=ExtResource("4_8lvve")]
 
 [node name="boat" parent="00 Gameplay/Player" unique_id=973731671 instance=ExtResource("3_7xrvl")]
-transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -26.205597, -0.43444157, 219.59882)
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -382.2056, -0.43444157, 331.59882)
 
 [node name="Pickup2" parent="00 Gameplay" unique_id=755606663 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 96)
@@ -2580,7 +2580,7 @@ transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 176,
 max_health = 1
 
 [node name="Store" parent="." unique_id=2022078235 instance=ExtResource("39_8xaa7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88.809, 0, 183.074)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.191, 0, 239.074)
 
 [node name="Chartable" parent="." unique_id=849219413 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148, 0, 188)
@@ -2609,9 +2609,6 @@ location_name = "Lost Sea"
 
 [node name="Chartable8" parent="." unique_id=1634392601 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -400.6311)
-
-[node name="Chartable7" parent="." unique_id=157049270 instance=ExtResource("42_1iq14")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -352, 0, 319.3689)
 
 [node name="Chartable3" parent="." unique_id=1748761907 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 0, 3.3688965)
@@ -2717,3 +2714,6 @@ transform = Transform3D(0.8535533, 0.14644663, 0.49999994, 0.1464466, 0.8535533,
 [node name="MapReveal" parent="." unique_id=1072914356 instance=ExtResource("52_qultg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 8, 376)
 radius = 20.0
+
+[node name="MapReveal2" parent="." unique_id=1982762021 instance=ExtResource("52_qultg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -368, 4, 316)

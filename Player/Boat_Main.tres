@@ -2,26 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://dk8tnt5xbopau" path="res://Common/Textures/t_palette_01.png" id="1_qqq5g"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xdu5m"]
-render_priority = 1
-transparency = 1
-shading_mode = 0
-albedo_color = Color(0, 0, 0, 1)
-grow = true
-grow_amount = 1.0
-stencil_mode = 3
-stencil_flags = 1
-stencil_compare = 5
-metadata/_stencil_owned = true
-
 [resource]
-next_pass = SubResource("StandardMaterial3D_xdu5m")
 diffuse_mode = 3
 specular_mode = 2
 albedo_color = Color(0.83889705, 0.83889705, 0.838897, 1)
 albedo_texture = ExtResource("1_qqq5g")
 metallic_specular = 0.0
 ao_light_affect = 1.0
-stencil_mode = 1
 stencil_flags = 2
 stencil_outline_thickness = 1.0
