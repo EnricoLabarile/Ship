@@ -67,7 +67,7 @@ func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #m
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				
-				if not free and not Inventory.count("Ink") >= max_ink:
+				if not free and Inventory.count("Ink") >= max_ink:
 					continue
 				
 				if not free:

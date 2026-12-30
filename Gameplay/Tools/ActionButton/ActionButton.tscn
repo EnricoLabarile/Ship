@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://ci7sma0eujnrf" path="res://Gameplay/Tools/Bomb/bomb_tool.gd" id="4_mt1qh"]
 [ext_resource type="Resource" uid="uid://b7kxxjawvjty5" path="res://Gameplay/Tools/item_data/hook.tres" id="6_i46rx"]
 [ext_resource type="Script" uid="uid://ptwga3osyyod" path="res://Gameplay/Tools/Ink/ink_tool.gd" id="7_jgnqu"]
+[ext_resource type="Material" uid="uid://crykl5nm54npv" path="res://Player/ink_tank/m_ink.tres" id="8_htf60"]
 [ext_resource type="Resource" uid="uid://bexcdxmy6s1c6" path="res://Gameplay/Tools/item_data/ink.tres" id="8_i8bsq"]
 
 [node name="ActionButton" type="Control" unique_id=695293437]
@@ -51,5 +52,6 @@ item = ExtResource("6_i46rx")
 
 [node name="InkTool" type="Node" parent="." unique_id=1591852071]
 script = ExtResource("7_jgnqu")
+ink_material = ExtResource("8_htf60")
 item = ExtResource("8_i8bsq")
 cooldown_time = 0.05
