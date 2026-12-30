@@ -71,7 +71,7 @@ subdivide_depth = 127
 [node name="collectible" parent="00 Gameplay" unique_id=1390829835 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.85962, 3.0517578e-05, 377.0354)
 item = ExtResource("37_clfof")
-amount = 9999
+amount = 0
 
 [node name="collectible3" parent="00 Gameplay" unique_id=1113117324 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 240)

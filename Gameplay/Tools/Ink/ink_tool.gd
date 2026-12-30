@@ -10,4 +10,4 @@ func use() -> bool:
 	var ink_before := Inventory.count(item.id)
 	fog.reveal(boat.global_position)
 	# no ink spent = nothing was written (no ink left, or this water is already on the map)
-	return Inventory.count(item.id) < ink_before
+	return Inventory.count(item.id) > ink_before

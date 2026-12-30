@@ -45,6 +45,10 @@ func _physics_process(_delta: float) -> void:
 		reveal(camera.boat.global_position)
 	material_override.set_shader_parameter("lookout_center", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
+
+
+
+
 func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #masking out the fog
 	
 	var changed := false
@@ -63,9 +67,11 @@ func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #m
 				continue
 			if image.get_pixel(x, z).r > 0.0: 
 				
-				if not free and not Inventory.use_one("Ink"): #if ink is too low, skip drawing the current cell (that belongs to the fog)
+				if not free and not Inventory.count("Ink") >= max_ink:
 					continue
 				
+				if not free:
+					Inventory.add("Ink", 1)
 				
 				image.set_pixel(x, z, Color.BLACK)
 				changed = true
