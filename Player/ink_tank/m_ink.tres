@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://crykl5nm54npv"]
+
+[ext_resource type="Shader" uid="uid://crhbecflokvgr" path="res://Player/ink_tank/ink.tres" id="1_1s0ov"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1s0ov")
+shader_parameter/Color = Color(0, 0, 0, 1)
