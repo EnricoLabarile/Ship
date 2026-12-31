@@ -2586,8 +2586,23 @@ transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 176,
 max_health = 1
 
 [node name="Store" parent="." unique_id=2022078235 instance=ExtResource("39_8xaa7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -343.191, 0, 99.074005)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -271.191, 0, 231.074)
 frozen_in_fog = true
+
+[node name="item1" parent="Store/FogSensor" parent_id_path=PackedInt32Array(2022078235, 382393716) index="1" unique_id=1992480564]
+trade_item = ExtResource("37_clfof")
+infinite = true
+
+[node name="item2" parent="Store/FogSensor" parent_id_path=PackedInt32Array(2022078235, 382393716) index="2" unique_id=1654472713]
+item = ExtResource("30_pkq3l")
+amount = 1
+
+[node name="item3" parent="Store/FogSensor" parent_id_path=PackedInt32Array(2022078235, 382393716) index="3" unique_id=249627031]
+item = ExtResource("30_pkq3l")
+amount = 5
+cost = 10
+trade_item = ExtResource("37_clfof")
+infinite = true
 
 [node name="Store2" parent="." unique_id=1300365534 instance=ExtResource("39_8xaa7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -359.191, 0, 231.074)
@@ -2743,5 +2758,7 @@ radius = 20.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -372, 4, 332)
 radius = 20.0
 
+[editable path="Store"]
+[editable path="Store/FogSensor/Dialogue"]
 [editable path="Store2"]
 [editable path="Store2/FogSensor/Dialogue"]
