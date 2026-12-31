@@ -28,6 +28,8 @@ stream = ExtResource("2_2ll8l")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.102137804, 1.0061067, 5.896725)
 pixel_size = 0.1
 billboard = 1
+render_priority = 1
+outline_render_priority = 0
 text = "pickup"
 font_size = 22
 
