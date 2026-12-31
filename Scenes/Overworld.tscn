@@ -2581,6 +2581,24 @@ max_health = 1
 
 [node name="Store" parent="." unique_id=2022078235 instance=ExtResource("39_8xaa7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -355.191, 0, 239.074)
+frozen_in_fog = true
+
+[node name="Store2" parent="." unique_id=1300365534 instance=ExtResource("39_8xaa7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -275.191, 0, 239.074)
+
+[node name="item1" parent="Store2/FogSensor" parent_id_path=PackedInt32Array(1300365534, 382393716) index="1" unique_id=1992480564]
+item = ExtResource("31_3u5y8")
+amount = 10
+cost = 250
+trade_item = ExtResource("37_clfof")
+infinite = true
+
+[node name="item3" parent="Store2/FogSensor" parent_id_path=PackedInt32Array(1300365534, 382393716) index="3" unique_id=249627031]
+item = ExtResource("31_3u5y8")
+amount = 20
+cost = 500
+trade_item = ExtResource("37_clfof")
+infinite = true
 
 [node name="Chartable" parent="." unique_id=849219413 instance=ExtResource("42_1iq14")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148, 0, 188)
@@ -2717,3 +2735,6 @@ radius = 20.0
 
 [node name="MapReveal2" parent="." unique_id=1982762021 instance=ExtResource("52_qultg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -368, 4, 316)
+
+[editable path="Store2"]
+[editable path="Store2/FogSensor/Dialogue"]

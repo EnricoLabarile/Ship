@@ -17,10 +17,7 @@ var state := State.ACTIVE
 
 
 func is_charted () -> bool:
-	var fog = get_tree().get_first_node_in_group("fog")
-	
-	
-	
+	var fog = get_tree().get_first_node_in_group("fog")	
 	return fog.is_charted(global_position)
 
 func on_map_changed () -> void:

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dbypt5mp7twih"]
+
+[ext_resource type="Script" uid="uid://lebok10ujfws" path="res://Gameplay/00_Modules/fog_sensor/fog_sensor.gd" id="1_gv1fh"]
+
+[node name="FogSensor" type="Node3D" unique_id=382393716]
+script = ExtResource("1_gv1fh")

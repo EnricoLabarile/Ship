@@ -66,7 +66,7 @@ near = 0.101
 script = ExtResource("4_qf1ll")
 
 [node name="Wake" type="CPUParticles3D" parent="." unique_id=1009850584]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.236, 1.5519948)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57023257, 1.5519948)
 amount = 20
 lifetime = 3.0
 mesh = SubResource("QuadMesh_8ksrx")
