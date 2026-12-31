@@ -19,6 +19,7 @@ radius = 1.6713867
 height = 5.6220016
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxc"]
+render_priority = 1
 transparency = 1
 shading_mode = 0
 disable_specular_occlusion = true

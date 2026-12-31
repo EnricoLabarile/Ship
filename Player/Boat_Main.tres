@@ -10,4 +10,4 @@ albedo_texture = ExtResource("1_qqq5g")
 metallic_specular = 0.0
 ao_light_affect = 1.0
 stencil_flags = 2
-stencil_outline_thickness = 1.0
+stencil_outline_thickness = 1.545
