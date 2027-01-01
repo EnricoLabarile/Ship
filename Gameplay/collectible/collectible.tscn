@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://1kvq06o85mfb" path="res://Gameplay/collectible/collectible.gd" id="1_xknad"]
 [ext_resource type="AudioStream" uid="uid://cs6gt16djw4w0" path="res://Audio/SFX/Dot_01.ogg" id="2_2ll8l"]
+[ext_resource type="PackedScene" uid="uid://dbypt5mp7twih" path="res://Gameplay/00_Modules/fog_sensor/fog_sensor.tscn" id="2_jplp1"]
 [ext_resource type="PackedScene" uid="uid://b2t2nuqywndbb" path="res://Gameplay/collectible/sm_boat_collectible_base_01.fbx" id="3_2ll8l"]
 [ext_resource type="Script" uid="uid://ctfdmaqm6i4jr" path="res://Gameplay/00_Modules/bobbing/bobbing.gd" id="4_up1ed"]
 
@@ -10,6 +11,8 @@ radius = 3.0
 
 [node name="collectible" type="Area3D" unique_id=1992480564]
 script = ExtResource("1_xknad")
+
+[node name="FogSensor" parent="." unique_id=382393716 instance=ExtResource("2_jplp1")]
 
 [node name="shape" type="CollisionShape3D" parent="." unique_id=558365618]
 shape = SubResource("SphereShape3D_8ksrx")
