@@ -45,17 +45,12 @@ func _physics_process(_delta: float) -> void:
 		reveal(camera.boat.global_position)
 	material_override.set_shader_parameter("lookout_center", Vector2(camera.boat.global_position.x, camera.boat.global_position.z))
 
-
-
-
-
 func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #masking out the fog
 	
 	var changed := false
 	var reach := int(ceil(radius / cell_size))
 	var center_x := int((point.x + world_size / 2.0) / cell_size)
 	var center_z := int((point.z + world_size / 2.0) / cell_size)
-	
 	
 	#----------I do not understand this properly, I need more explaining----
 	for x in range(center_x - reach, center_x + reach + 1):
@@ -80,6 +75,27 @@ func reveal(point: Vector3, radius := charted_radius, free := false) -> void: #m
 		texture.update(image)
 		ink_changed.emit(ink, max_ink)
 		map_changed.emit()
+
+func has_fog_near(point: Vector3, radius := charted_radius) -> bool: 
+	
+	
+	var reach := int(ceil(radius / cell_size))
+	var center_x := int((point.x + world_size / 2.0) / cell_size)
+	var center_z := int((point.z + world_size / 2.0) / cell_size)
+	
+	#----------I do not understand this properly, I need more explaining----
+	for x in range(center_x - reach, center_x + reach + 1):
+		for z in range(center_z - reach, center_z + reach + 1):
+			if x < 0 or z < 0 or x >= cells or z >= cells:
+				continue
+			var middle := Vector2(x + 0.5, z + 0.5) * cell_size - Vector2(world_size, world_size) / 2.0
+			if middle.distance_to(Vector2(point.x, point.z)) > radius:
+				continue
+			if image.get_pixel(x, z).r > 0.0: 
+				return true
+
+	return false
+	
 #-------------------------------------------------------------------#
 func is_charted (point: Vector3) -> bool:
 	
