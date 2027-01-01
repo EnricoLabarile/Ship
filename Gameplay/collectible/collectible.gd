@@ -23,16 +23,16 @@ func on_body_entered(body: Node3D) -> void:
 	
 	Inventory.add(item.id, amount)
 	
-	if Inventory.equipped == "":
+	if Inventory.equipped == "" and item.equippable:
 		Inventory.equip(item.id)
 	
 	#------------------------------
 	var pitch =	randf_range(0.8, 1.2)
-	$AudioStreamPlayer.pitch_scale = pitch
+	$FogSensor/AudioStreamPlayer.pitch_scale = pitch
 	
-	$AudioStreamPlayer.play()	
+	$FogSensor/AudioStreamPlayer.play()	
 	
-	await $AudioStreamPlayer.finished
+	await $FogSensor/AudioStreamPlayer.finished
 	#------------------------------
 	if not infinite:
 		queue_free()
@@ -41,13 +41,13 @@ func on_body_entered(body: Node3D) -> void:
 	
 func _ready() -> void:
 	if item != null:
-		$icon.texture = item.icon
-	$Area3D.body_entered.connect(on_body_entered)
+		$FogSensor/icon.texture = item.icon
+	$FogSensor/Area3D.body_entered.connect(on_body_entered)
 	
 	if cost == 0:
-		$PriceTag.hide()
+		$FogSensor/PriceTag.hide()
 	else:
 		
-		$PriceTag.text = str(cost) + " " + trade_item.id
+		$FogSensor/PriceTag.text = str(cost) + " " + trade_item.id
 	
 	

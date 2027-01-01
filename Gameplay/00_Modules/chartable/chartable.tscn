@@ -60,7 +60,5 @@ vertical_alignment = 1
 visible = false
 
 [node name="collectible" parent="." unique_id=1992480564 instance=ExtResource("6_s01im")]
-visible = false
-monitoring = false
 item = ExtResource("7_imwty")
 amount = 50
