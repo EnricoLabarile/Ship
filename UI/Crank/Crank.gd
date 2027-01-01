@@ -3,7 +3,7 @@ extends Control
 @export var max_angle := 0.8
 @export var sensitivity := 0.05
 
-@export var snap_zone := 0.10	
+@export var snap_zone := 0.05	
 
 @export var spring_stiffness = 160.0
 @export var spring_damping = 9.0
@@ -38,6 +38,7 @@ func _gui_input(event: InputEvent) -> void:
 		if snapped_now and not was_snapped:
 			Haptics.snap()
 			Sfx.ui_crank()
+			
 		elif not snapped_now:
 			Haptics.buzz()
 			
@@ -56,7 +57,7 @@ func snapped_angle() -> float:
 	
 func _physics_process(delta: float) -> void:
 	
-	if dragging:
+	if dragging or snapped_angle() == max_angle:
 		return
 		
 	var distance = lever_angle + max_angle
