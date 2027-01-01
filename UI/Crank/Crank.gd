@@ -5,6 +5,11 @@ extends Control
 
 @export var snap_zone := 0.10	
 
+@export var spring_stiffness = 160.0
+@export var spring_damping = 9.0
+@export var lever_speed = 0.0
+
+
 @onready var lever: TextureRect = $Lever
 
 var lever_angle := 0.0
@@ -19,8 +24,10 @@ func _ready() -> void:
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		dragging = event.pressed
+		lever_speed = 0.0
 		if not event.pressed:
 			lever_angle = snapped_angle()
+			was_snapped = true
 	elif event is InputEventScreenDrag and dragging:
 		lever_angle += event.relative.x * sensitivity
 		lever_angle = clampf(lever_angle, -max_angle, max_angle)
@@ -46,3 +53,16 @@ func snapped_angle() -> float:
 	if lever_angle < -max_angle + zone:
 		return -max_angle
 	return lever_angle
+	
+func _physics_process(delta: float) -> void:
+	
+	if dragging:
+		return
+		
+	var distance = lever_angle + max_angle
+	var pull = -spring_stiffness * distance - spring_damping * lever_speed
+	
+	lever_speed += pull * delta
+	lever_angle += lever_speed * delta
+	lever.rotation = lever_angle
+	
