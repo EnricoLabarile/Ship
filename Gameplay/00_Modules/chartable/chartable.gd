@@ -31,7 +31,6 @@ func on_map_changed () -> void:
 	state = State.CHARTED
 	$AudioStreamPlayer3D.play()
 	text_animation()
-	spawn_reward()
 	
 	$sm_chartable_flag_01_a.visible = true
 	
@@ -59,7 +58,3 @@ func text_animation () ->void:
 	
 	tween.tween_property(text_1, "modulate", Color(1.0,1.0,1.0,0), 3)
 	tween.parallel().tween_property(text_2, "modulate", Color(1.0,1.0,1.0,0), 3)
-
-func spawn_reward() -> void:
-	$collectible.visible = true
-	$collectible.monitoring = true

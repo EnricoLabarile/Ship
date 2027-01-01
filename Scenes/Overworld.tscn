@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://mxv28tiarbdj" path="res://Environment/Terrain/sm_island_center_32x32.fbx" id="4_d6kyl"]
 [ext_resource type="PackedScene" uid="uid://bsqxdeghi8utq" path="res://Environment/Terrain/sm_island_edge_32x16.fbx" id="4_s3goe"]
 [ext_resource type="PackedScene" uid="uid://cq2pet7g7tagx" path="res://Environment/Cloud/clouds.tscn" id="5_1pd6u"]
-[ext_resource type="PackedScene" uid="uid://dbypt5mp7twih" path="res://Gameplay/00_Modules/fog_sensor/fog_sensor.tscn" id="5_girja"]
 [ext_resource type="PackedScene" uid="uid://d02tx3eaktsyh" path="res://Environment/Terrain/sm_island_corner_out_16x16.fbx" id="5_p68c8"]
 [ext_resource type="PackedScene" uid="uid://ej51a83cgjnk" path="res://Environment/Terrain/sm_island_corner_in_32x32.fbx" id="6_vd8s3"]
 [ext_resource type="PackedScene" uid="uid://4ckd2aes8hrm" path="res://Environment/Terrain/sm_island_edge_16x16.fbx" id="7_vd8s3"]
@@ -90,10 +89,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -392.85962, 3.0517578e-05, 33
 item = ExtResource("37_clfof")
 amount = 0
 
-[node name="FogSensor" parent="00 Gameplay" unique_id=382393716 instance=ExtResource("5_girja")]
+[node name="collectible5" parent="00 Gameplay" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -320, 0, 336)
-
-[node name="collectible5" parent="00 Gameplay/FogSensor" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
 item = ExtResource("31_3u5y8")
 
 [node name="Player" type="Node" parent="00 Gameplay" unique_id=2043020583]

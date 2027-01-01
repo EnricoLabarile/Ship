@@ -7,3 +7,4 @@
 script = ExtResource("2_0i8rh")
 id = "Coin"
 icon = ExtResource("1_ybxcj")
+equippable = false
