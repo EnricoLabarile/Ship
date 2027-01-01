@@ -9,25 +9,15 @@
 [sub_resource type="SphereShape3D" id="SphereShape3D_8ksrx"]
 radius = 3.0
 
-[node name="collectible" type="Area3D" unique_id=1992480564]
+[node name="collectible" type="Node3D" unique_id=1635759258]
 script = ExtResource("1_xknad")
 
 [node name="FogSensor" parent="." unique_id=382393716 instance=ExtResource("2_jplp1")]
 
-[node name="shape" type="CollisionShape3D" parent="." unique_id=558365618]
-shape = SubResource("SphereShape3D_8ksrx")
-debug_color = Color(0, 11.708, 13.469, 0.42)
-
-[node name="icon" type="Sprite3D" parent="." unique_id=1544543097]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7451754, 0)
-pixel_size = 0.075
-billboard = 1
-render_priority = 4
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=792715801]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="FogSensor" unique_id=792715801]
 stream = ExtResource("2_2ll8l")
 
-[node name="PriceTag" type="Label3D" parent="." unique_id=1907457582]
+[node name="PriceTag" type="Label3D" parent="FogSensor" unique_id=1907457582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.102137804, 1.0061067, 5.896725)
 pixel_size = 0.1
 billboard = 1
@@ -36,5 +26,17 @@ outline_render_priority = 0
 text = "pickup"
 font_size = 22
 
-[node name="sm_boat_collectible_base_01" parent="." unique_id=48087131 instance=ExtResource("3_2ll8l")]
+[node name="Area3D" type="Area3D" parent="FogSensor" unique_id=1932183605]
+
+[node name="shape" type="CollisionShape3D" parent="FogSensor/Area3D" unique_id=558365618]
+shape = SubResource("SphereShape3D_8ksrx")
+debug_color = Color(0, 11.708, 13.469, 0.42)
+
+[node name="sm_boat_collectible_base_01" parent="FogSensor" unique_id=48087131 instance=ExtResource("3_2ll8l")]
 script = ExtResource("4_up1ed")
+
+[node name="icon" type="Sprite3D" parent="FogSensor" unique_id=1544543097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7451754, 0)
+pixel_size = 0.075
+billboard = 1
+render_priority = 4

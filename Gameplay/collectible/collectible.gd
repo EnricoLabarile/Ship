@@ -1,5 +1,5 @@
 class_name Collectible
-extends Area3D
+extends Node3D
 
 @export var item: ItemData
 @export var amount := 1
@@ -42,7 +42,7 @@ func on_body_entered(body: Node3D) -> void:
 func _ready() -> void:
 	if item != null:
 		$icon.texture = item.icon
-	body_entered.connect(on_body_entered)
+	$Area3D.body_entered.connect(on_body_entered)
 	
 	if cost == 0:
 		$PriceTag.hide()

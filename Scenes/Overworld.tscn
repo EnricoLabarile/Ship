@@ -91,9 +91,9 @@ item = ExtResource("37_clfof")
 amount = 0
 
 [node name="FogSensor" parent="00 Gameplay" unique_id=382393716 instance=ExtResource("5_girja")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -320, 0, 336)
 
-[node name="collectible2" parent="00 Gameplay/FogSensor" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -320.85962, 3.0517578e-05, 337.0354)
+[node name="collectible5" parent="00 Gameplay/FogSensor" unique_id=1992480564 instance=ExtResource("29_rrpuu")]
 item = ExtResource("31_3u5y8")
 
 [node name="Player" type="Node" parent="00 Gameplay" unique_id=2043020583]
