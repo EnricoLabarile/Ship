@@ -12,6 +12,7 @@ func refresh() -> void:
 	if Inventory.is_found(item.id):
 		icon.texture = item.icon
 		icon.modulate = Color.WHITE
+
 	elif item.icon_locked != null:
 		icon.texture = item.icon_locked
 		icon.modulate = Color.WHITE

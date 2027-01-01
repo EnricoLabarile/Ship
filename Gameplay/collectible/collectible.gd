@@ -22,6 +22,10 @@ func on_body_entered(body: Node3D) -> void:
 		
 	
 	Inventory.add(item.id, amount)
+	
+	if Inventory.equipped == "":
+		Inventory.equip(item.id)
+	
 	#------------------------------
 	var pitch =	randf_range(0.8, 1.2)
 	$AudioStreamPlayer.pitch_scale = pitch
