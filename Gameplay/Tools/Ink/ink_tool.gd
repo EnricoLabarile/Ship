@@ -7,7 +7,7 @@ extends ItemTool
 @onready var boat = get_tree().get_first_node_in_group("player")
 @onready var fog_absorb_anim = boat.get_node("fog_absorb_sprite")
 
-@export var fog_absorb_time = 1.0
+@export var fog_absorb_time = 0.5
 var is_absorbing = false
 var fog_absorb_radius = 0.0
 var fog_absorb_point = Vector3.ZERO

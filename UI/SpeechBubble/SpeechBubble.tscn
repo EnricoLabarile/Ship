@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://di00aq0342xsl"]
 
 [ext_resource type="Script" uid="uid://dy5oldgi2tvmp" path="res://UI/SpeechBubble/speech_bubble.gd" id="1_hohhw"]
+[ext_resource type="Texture2D" uid="uid://c5576boq0a4j8" path="res://UI/SpeechBubble/t_continue_button.png" id="2_issap"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eujr1"]
 content_margin_left = 0.0
@@ -48,3 +49,11 @@ layout_mode = 2
 text = "body cvcvcxvvvvvvvvvvvvvvvvvvv"
 label_settings = SubResource("LabelSettings_flrxc")
 autowrap_mode = 3
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1815046983]
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_enabled = true
+offset_transform_position = Vector2(76.61, -26.865)
+mouse_filter = 1
+texture_normal = ExtResource("2_issap")

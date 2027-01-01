@@ -28,6 +28,7 @@ script = ExtResource("1_kq057")
 [node name="FogSensor" parent="." unique_id=382393716 instance=ExtResource("2_4pwtn")]
 
 [node name="Dialogue" parent="FogSensor" unique_id=2147096036 instance=ExtResource("2_5clb2")]
+speaker_name = "Vendor"
 lines = Array[String](["Welcome! Have a look at what I have available.
 "])
 
