@@ -8,6 +8,7 @@ extends ItemTool
 @onready var fog_absorb_anim = boat.get_node("fog_absorb_sprite")
 
 @export var fog_absorb_time = 1.0 # seconds of holding the button to reach the biggest circle
+@export var fog_absorb_fade_time = 0.3 # seconds for the absorb animation to fade in
 var is_absorbing = false
 var fog_absorb_radius = 0.0
 var fog_absorb_point = Vector3.ZERO
@@ -29,6 +30,7 @@ func use() -> bool:
 	fog_absorb_radius = 0.0
 	is_absorbing = true
 	
+	fog_absorb_anim.modulate.a = 0.0 # starts invisible, _process fades it in
 	fog_absorb_anim.show()
 	fog_absorb_anim.play("default")
 	
@@ -60,6 +62,8 @@ func _process(delta: float) -> void:
 		
 	fog_absorb_radius += (fog.charted_radius / fog_absorb_time * delta) 
 	fog_absorb_radius = minf(fog_absorb_radius, fog.charted_radius)
+	
+	fog_absorb_anim.modulate.a = minf(fog_absorb_anim.modulate.a + delta / fog_absorb_fade_time, 1.0)
 	
 	fog_absorb_point = boat.global_position # the circle stays round the boat, also while she sails
 	fog.reveal(fog_absorb_point, fog_absorb_radius)
