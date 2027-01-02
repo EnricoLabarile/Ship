@@ -11,6 +11,7 @@ extends Node
 @export var clear_radius := 0.0     # metres round the boat with no clouds at the start
 
 var clouds: Array[MeshInstance3D] = []
+var materials: Array[StandardMaterial3D] = []   # the copies of shadow_material, one per picture
 var drift: Node3D          # all the clouds are inside it: moving it moves them all
 var wrap_wait := 0.0       # seconds left before checking who left the map
 
@@ -73,7 +74,6 @@ func _ready() -> void:
 	if shadow_material == null:
 		push_error("Clouds: no Shadow Material in the Inspector")
 		return
-	var materials: Array[StandardMaterial3D] = []
 	for texture in cloud_textures:
 		materials.append(make_material(texture))
 	drift = Node3D.new()
@@ -89,6 +89,9 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if drift == null:
 		return
+	# the copies follow the colour of m_cloud_shadow.tres, so it can be changed while the game runs
+	for material in materials:
+		material.albedo_color = shadow_material.albedo_color
 	drift.position += CurrentManager.direction * speed * delta
 	wrap_wait -= delta
 	if wrap_wait <= 0.0:
