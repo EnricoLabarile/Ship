@@ -1,13 +1,13 @@
 extends Node
 
 @export var cloud_textures: Array[Texture2D] = []   # the pictures (PNG with transparency)
-@export var cloud_count := 64       # how many clouds over the whole map
-@export var size_min := 20.0         # metres: the smallest cloud, a side
-@export var size_max := 30.0         # metres: the biggest
-@export var height := 25.0           # metres above the sea
+@export var cloud_count := 256       # how many clouds over the whole map
+@export var size_min := 60.0         # metres: the smallest cloud, a side
+@export var size_max := 70.0         # metres: the biggest
+@export var height := 8.0           # metres above the sea
 @export var speed := 1.0             # metres a second they drift
 @export var world_size := 1024.0     # metres: the map's side (as world_size in Fog.gd)
-@export var clear_radius := 20.0     # metres round the boat with no clouds at the start
+@export var clear_radius := 0.0     # metres round the boat with no clouds at the start
 @export var shadows_on := true       # false = no shadows
 
 var clouds: Array[MeshInstance3D] = []
@@ -29,7 +29,7 @@ func make_material(texture: Texture2D) -> StandardMaterial3D:
 	material.albedo_texture = texture
 	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	material.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
+	material.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR
 	material.render_priority = 4
 	return material
 	
@@ -37,8 +37,8 @@ func make_material(texture: Texture2D) -> StandardMaterial3D:
 func make_shadow_material(texture: Texture2D) -> StandardMaterial3D:
 	var material := StandardMaterial3D.new()
 	material.albedo_texture = texture
-	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
-	material.alpha_scissor_threshold = 0.3
+	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	
 	return material
 
 #One cloud: a flat square, random size and turn, with an invisible copy that only casts the shadow.
@@ -47,7 +47,7 @@ func make_cloud(material: StandardMaterial3D, shadow_material: StandardMaterial3
 	var plane := PlaneMesh.new()
 	plane.size = Vector2(side, side)
 	var cloud := MeshInstance3D.new()
-	cloud.mesh = plane
+	#cloud.mesh = plane
 	cloud.material_override = material
 	cloud.position = random_place()
 	cloud.rotation.y = 0.0
