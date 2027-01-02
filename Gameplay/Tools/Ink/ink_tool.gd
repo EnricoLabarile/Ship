@@ -7,15 +7,18 @@ extends ItemTool
 @onready var boat = get_tree().get_first_node_in_group("player")
 @onready var fog_absorb_anim = boat.get_node("fog_absorb_sprite")
 
-@export var fog_absorb_time = 0.5
+@export var fog_absorb_time = 1.0 # seconds of holding the button to reach the biggest circle
 var is_absorbing = false
 var fog_absorb_radius = 0.0
 var fog_absorb_point = Vector3.ZERO
 
 
 
-# One click writes the map once, around the boat. Sailing on writes nothing more until the next click.
+# Pressing the button starts sucking the fog in; the circle grows in _process while the button is held.
 func use() -> bool:
+	
+	if is_absorbing:
+		return false
 	
 	if Inventory.count(item.id) >= fog.max_ink:
 		return false
@@ -23,7 +26,6 @@ func use() -> bool:
 	if not fog.has_fog_near(boat.global_position):
 		return false
 	
-	fog_absorb_point = boat.global_position
 	fog_absorb_radius = 0.0
 	is_absorbing = true
 	
@@ -35,6 +37,13 @@ func use() -> bool:
 	
 	return true
 	
+
+# The finger left the button, the circle is at its biggest or the tank is full.
+func stop_use() -> void:
+	is_absorbing = false
+	fog_absorb_anim.stop()
+	fog_absorb_anim.hide()
+
 
 func update_ink_tank() -> void:
 	ink_material.set_shader_parameter("Fill_Amount", Inventory.count(item.id)/fog.max_ink)
@@ -50,16 +59,15 @@ func _process(delta: float) -> void:
 		return
 		
 	fog_absorb_radius += (fog.charted_radius / fog_absorb_time * delta) 
+	fog_absorb_radius = minf(fog_absorb_radius, fog.charted_radius)
 	
-	if fog_absorb_radius >= fog.charted_radius:
-		
-		fog_absorb_radius = fog.charted_radius
-		is_absorbing = false
-		
-		fog_absorb_anim.stop()
-		fog_absorb_anim.hide()
-		
+	fog_absorb_point = boat.global_position # the circle stays round the boat, also while she sails
 	fog.reveal(fog_absorb_point, fog_absorb_radius)
+	
+	Haptics.absorb(fog_absorb_radius / fog.charted_radius)
+	
+	if fog_absorb_radius >= fog.charted_radius or Inventory.count(item.id) >= fog.max_ink:
+		stop_use()
 	
 
 		
