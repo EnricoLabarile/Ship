@@ -24,13 +24,15 @@ func toggle_menu() -> void:
 	get_tree().paused = menu.visible
 	if get_tree().paused:
 		hide_what_cannot_run()
+		Sfx.ui_logbook(false)
 	else:
 		show_hidden_again()
+		Sfx.ui_logbook(true)
 	var fog = get_tree().get_first_node_in_group("fog")
 	map.material.set_shader_parameter("charted_mask", fog.texture)
 	
 	Haptics.buzz()
-	Sfx.ui_logbook()
+
 
 func rudder() -> float:
 	return wheel.rudder()

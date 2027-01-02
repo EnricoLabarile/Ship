@@ -14,9 +14,11 @@ func is_in_fog() -> bool:
 
 func set_active(active: bool) -> void:
 	visible = active
+	
 
 	if active:
 		process_mode = Node.PROCESS_MODE_INHERIT
+		
 	else:
 		process_mode = Node.PROCESS_MODE_DISABLED
 

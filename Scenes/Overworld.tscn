@@ -70,12 +70,6 @@ subdivide_depth = 127
 
 [node name="00 Gameplay" type="Node" parent="." unique_id=1287414146]
 
-[node name="collectible4" parent="00 Gameplay" unique_id=1609923009 instance=ExtResource("29_rrpuu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1196785, 3.0517578e-05, 377.0354)
-item = ExtResource("37_clfof")
-amount = -500
-cost = -50
-
 [node name="collectible3" parent="00 Gameplay" unique_id=1113117324 instance=ExtResource("29_rrpuu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 240)
 item = ExtResource("30_pkq3l")
@@ -2597,7 +2591,7 @@ transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 80, 
 max_health = 1
 
 [node name="sm_island_arch_blocker_destructible4" parent="." unique_id=1439566541 instance=ExtResource("37_mxriq")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -320, -0.7598152, 215.2752)
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -320, -0.7598152, 207.2752)
 
 [node name="health" parent="sm_island_arch_blocker_destructible4" unique_id=536271256 instance=ExtResource("38_8xaa7")]
 max_health = 1
@@ -2791,10 +2785,6 @@ transform = Transform3D(1.3113416e-07, -0.70710677, -0.70710677, 0, 0.70710677, 
 
 [node name="sm_giant_tree_root_03_a" parent="." unique_id=784370603 instance=ExtResource("51_qultg")]
 transform = Transform3D(0.8535533, 0.14644663, 0.49999994, 0.1464466, 0.8535533, -0.49999994, -0.49999997, 0.5, 0.70710677, 140, -8, 260)
-
-[node name="MapReveal" parent="." unique_id=1072914356 instance=ExtResource("52_qultg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 8, 376)
-radius = 20.0
 
 [node name="MapReveal2" parent="." unique_id=1982762021 instance=ExtResource("52_qultg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 4, 336)
