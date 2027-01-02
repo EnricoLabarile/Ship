@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c8wq3nmt5ydk1"]
+
+[ext_resource type="Texture2D" uid="uid://8y3ahjnkc2a5" path="res://Environment/Cloud/cloud_1.png" id="1_cloud"]
+
+[resource]
+render_priority = 4
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 0.5)
+albedo_texture = ExtResource("1_cloud")
