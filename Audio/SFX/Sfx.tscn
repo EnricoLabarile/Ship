@@ -5,6 +5,9 @@
 [ext_resource type="AudioStream" uid="uid://c68l7dg62hm4b" path="res://Audio/Pixabay/pixabay_book_opening.ogg" id="3_1juvx"]
 [ext_resource type="AudioStream" uid="uid://droxted1vxtxw" path="res://Audio/SFX/UI_Crank_01.ogg" id="4_1juvx"]
 [ext_resource type="AudioStream" uid="uid://ckhwn27ug1ige" path="res://Audio/SFX/Glow_01.ogg" id="5_1wlif"]
+[ext_resource type="AudioStream" uid="uid://vplkkkm8nrbm" path="res://Audio/AI-SFX/Ink_Absorb_01.ogg" id="6_ink"]
+[ext_resource type="AudioStream" uid="uid://dgyjj5h73xi33" path="res://Audio/AI-SFX/Sea_Ambience_Loop_01.ogg" id="7_sea"]
+[ext_resource type="AudioStream" uid="uid://dru08igorqccp" path="res://Audio/AI-SFX/Dialogue_Blip_01.ogg" id="8_blip"]
 
 [node name="Sfx" type="Node" unique_id=547465271]
 process_mode = 3
@@ -23,3 +26,17 @@ pitch_scale = 0.7
 
 [node name="Revealed" type="AudioStreamPlayer" parent="." unique_id=946650605]
 stream = ExtResource("5_1wlif")
+
+[node name="Ink_Absorb_01" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_ink")
+volume_db = -6.0
+
+[node name="Sea_Ambience_01" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_sea")
+volume_db = -12.0
+autoplay = true
+
+[node name="Dialogue_Blip_01" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_blip")
+volume_db = -8.0
+max_polyphony = 3

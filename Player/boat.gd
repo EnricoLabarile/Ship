@@ -77,6 +77,7 @@ func move(delta: float) -> void:
 		speed = move_toward(speed, top_speed * throttle * turn_share, acceleration * delta)
 	
 	boat_sfx.engine_revving(throttle, delta)
+	boat_sfx.wake(clampf(speed / top_speed, 0.0, 1.0))
 	velocity = -transform.basis.z * speed
 	
 	#--------------------------

@@ -4,6 +4,7 @@ signal finished
 
 @export var letters_per_second := 30.0
 @export var screen_margin := 8.0
+@export var letters_per_blip := 2 # a dialogue sound every this many letters
 
 var lines: Array[String] = []
 var line_index := 0
@@ -87,5 +88,10 @@ func _process(delta: float) -> void:
 		return
 	follow_speaker()
 	var total := text_label.get_total_character_count()
+	var letters_before := int(letters_shown)
 	letters_shown = minf(letters_shown + letters_per_second * delta, total)
 	text_label.visible_characters = int(letters_shown)
+	
+	#a new letter just appeared: one sound every letters_per_blip
+	if int(letters_shown) > letters_before and int(letters_shown) % letters_per_blip == 0:
+		Sfx.dialogue_blip()

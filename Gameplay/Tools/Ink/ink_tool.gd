@@ -30,6 +30,8 @@ func use() -> bool:
 	fog_absorb_anim.show()
 	fog_absorb_anim.play("default")
 	
+	Sfx.ink_absorb()
+	
 	
 	return true
 	
