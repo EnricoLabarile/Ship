@@ -14,6 +14,7 @@
 [ext_resource type="AudioStream" uid="uid://bpdaqfg03lvsk" path="res://Audio/SFX/Boat_Bump_01.ogg" id="9_e585q"]
 [ext_resource type="AudioStream" uid="uid://381qysqdxo5o" path="res://Audio/SFX/Engine_Revving_02.ogg" id="10_e585q"]
 [ext_resource type="Texture2D" uid="uid://b15cv6uw7rcdk" path="res://Player/ink_tank/t_fog_absorb.png" id="14_04h86"]
+[ext_resource type="Texture2D" uid="uid://dbpnswounnt3m" path="res://Player/wake_front/t_wake_front_01.png" id="15_gwsat"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
 radius = 1.6713867
@@ -260,6 +261,84 @@ animations = [{
 "speed": 30.0
 }]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ty0ir"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cs6xd"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sks1"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5bk2j"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5n22"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_woj6l"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2eem6"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qesma"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ueotw"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mo4he"]
+atlas = ExtResource("15_gwsat")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_flrxc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ty0ir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cs6xd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sks1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5bk2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5n22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_woj6l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2eem6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qesma")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ueotw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mo4he")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
 [node name="boat" type="CharacterBody3D" unique_id=973731671 groups=["player"]]
 motion_mode = 1
 script = ExtResource("1_q2evh")
@@ -329,3 +408,13 @@ sprite_frames = SubResource("SpriteFrames_8ksrx")
 frame = 29
 frame_progress = 1.0
 speed_scale = 0.5
+
+[node name="wake_front_1" type="AnimatedSprite3D" parent="." unique_id=1030041382]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 0, 0, -0.09645367)
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+pixel_size = 0.15
+texture_filter = 0
+render_priority = 1
+sprite_frames = SubResource("SpriteFrames_flrxc")
+frame_progress = 0.6218383
+speed_scale = 2.0

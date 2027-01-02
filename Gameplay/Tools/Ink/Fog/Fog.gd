@@ -8,7 +8,7 @@ signal map_changed
 @export var charted_radius := 25.0 # Charted Area: how far one use of the ink clears the fog, for good (metres)
 @export var lookout_radius := 0.0 # Lookout Area: the clear circle that follows the boat (metres); 0 = off, 8 = just the boat, it was 25
 
-@export var max_ink := 1500.0
+@export var max_ink := 1000.0
 @export var ink_per_cell := 1.0
 
 @export var ink_always_on := false # false = the map is written only when the ink tool is clicked; true = all the time, while there is ink

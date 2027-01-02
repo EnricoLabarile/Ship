@@ -46,6 +46,9 @@ var bounce_vector = Vector3.ZERO
 #------------------------------------------
 func _ready() -> void:
 	
+	$wake_front_1.play()
+	
+	
 	ui = get_tree().get_first_node_in_group("ui")
 	height = position.y
 	model_height = model.position.y
@@ -67,7 +70,7 @@ func steer(delta: float) -> void:
 func move(delta: float) -> void:	
 	var throttle := 0.0
 	
-	
+	update_front_wake()
 	
 	if ui != null:
 		throttle = ui.throttle()
@@ -153,3 +156,10 @@ func toggle_anchor() -> void:
 	else:
 		$anchor.hide()
 		anchor_hidden = false
+
+func update_front_wake () -> void:
+	
+	$wake_front_1.modulate = Color(1.0, 1.0, 1.0, speed/8	)
+	$wake_front_1.speed_scale = speed/8
+
+	
