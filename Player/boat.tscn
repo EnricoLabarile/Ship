@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://dgfbpgpce8vlq" path="res://Player/boat_sfx.gd" id="8_apfdx"]
 [ext_resource type="AudioStream" uid="uid://bpdaqfg03lvsk" path="res://Audio/SFX/Boat_Bump_01.ogg" id="9_e585q"]
 [ext_resource type="AudioStream" uid="uid://381qysqdxo5o" path="res://Audio/SFX/Engine_Revving_02.ogg" id="10_e585q"]
-[ext_resource type="AudioStream" uid="uid://jf73hkvg4hpp" path="res://Audio/AI-SFX/Boat_Wake_Loop_01.ogg" id="11_wake"]
 [ext_resource type="Texture2D" uid="uid://b15cv6uw7rcdk" path="res://Player/ink_tank/t_fog_absorb.png" id="14_04h86"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_flrxc"]
@@ -316,11 +315,6 @@ stream = ExtResource("9_e585q")
 
 [node name="Boat_Engine_Revving" type="AudioStreamPlayer" parent="boat_sfx" unique_id=758587272]
 stream = ExtResource("10_e585q")
-
-[node name="Boat_Wake" type="AudioStreamPlayer" parent="boat_sfx"]
-stream = ExtResource("11_wake")
-volume_db = -80.0
-autoplay = true
 
 [node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1336132668]
 current = true
