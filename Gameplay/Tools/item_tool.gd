@@ -16,6 +16,11 @@ func use() -> bool:
 	return false
 
 
+# The finger left the button. Tools that work while it's held (the ink) rewrite this, the others ignore it.
+func stop_use() -> void:
+	pass
+
+
 func try_use() -> bool:
 	if not is_ready():
 		return false

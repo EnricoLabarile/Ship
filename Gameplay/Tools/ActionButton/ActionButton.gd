@@ -5,6 +5,8 @@ extends Control
 
 var pulse_tween = create_tween()
 
+var held_tool: ItemTool # the tool in use while the finger stays on the button
+
 
 # Looks through the children for the tool whose item is the one in hand.
 func find_equipped_tool() -> ItemTool:
@@ -41,7 +43,17 @@ func press_animation() -> void: # button animation, squash (only when the tool d
 	tween.parallel().tween_property($Picture, "position", Vector2(0.0, 0.0), 0.05)
 #---------------------------------------------
 
+# The finger left the button (or the button got hidden, e.g. the logbook opened): tell the tool.
+func release_tool() -> void:
+	if held_tool == null:
+		return
+	held_tool.stop_use()
+	held_tool = null
+
+
 func _gui_input(event: InputEvent) -> void:
+	if event is InputEventScreenTouch and not event.pressed:
+		release_tool()
 	if event is InputEventScreenTouch and event.pressed:
 		blink_animation()
 		var equipped_tool := find_equipped_tool()
@@ -49,6 +61,7 @@ func _gui_input(event: InputEvent) -> void:
 			return
 		if not equipped_tool.try_use():
 			return
+		held_tool = equipped_tool
 		Sfx.ui_click()
 		press_animation()
 		Haptics.snap()
@@ -56,6 +69,7 @@ func _gui_input(event: InputEvent) -> void:
 
 func _ready() -> void:
 	Inventory.equipped_changed.connect(refresh_icon)
+	hidden.connect(release_tool)
 	refresh_icon()
 
 func icon_tool_busy(on:bool) -> void:
